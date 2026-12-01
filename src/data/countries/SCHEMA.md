@@ -77,6 +77,26 @@ we get this?" sentence ("The single person discount cuts" … "a quarter of this
 `hideRules` lists built-in rule ids that don't fit the country (e.g. `electricity-slab` where
 tariffs aren't slab-based).
 
+### bySize / byHousehold — official spending by household size (optional)
+When the household says who lives there (adults, children), typical ranges and thresholds are
+scaled from the household type's own household (`single` = 1 adult, `youngpro` = 2 adults,
+`suburban` = 2 adults + 2 children) to theirs (src/engine/household.js). Where official statistics
+give spending by household size, list them here and they're used as ratios between sizes:
+```jsonc
+"bySize": {        // by number of people (US BLS Consumer Expenditure Surveys)
+  "groceries": { "values": { "1": 282, "2": 521, "3": 644, "4": 743 }, "source": "…" }
+},
+"byHousehold": {   // by make-up, key "adults+children" (UK ONS Family Spending)
+  "groceries": { "values": { "1+0": 174.63, "2+0": 317.2, "2+1": 353.6, "2+2": 425.97 }, "source": "…" }
+}
+```
+Monthly amounts in local money. Both the household type's own household and the user's must be
+listed for a field to use them. Everything else is scaled with the OECD-modified equivalence scale
+(first adult 1.0, each additional adult 0.5, each child 0.3) and shown as an estimate; school fees
+scale per child; one-per-home bills (insurance, car loan, giving…) don't scale. Housing costs (rent
+or mortgage, maintenance, home insurance, the country's own housing bills) never scale: they depend on
+the home and the city more than on household size.
+
 ### profiles.*.ranges — `[low, high]` typical monthly amount for each existing input field
 `income` (monthly take-home pay), `rent`, `homeIns`, `electricity`, `waterGas`, `internet`, `fuel`,
 `transit`, `carIns`, `carLoan`, `school`, `groceries`, `dining`, `misc`, `medical`, `homeHelp`,

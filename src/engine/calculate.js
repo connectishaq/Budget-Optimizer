@@ -2,7 +2,7 @@
 // UI modules call computeBudget() once per change and render from the result.
 
 import { RULES, highAprCards, localRules } from './rules.js';
-import { PROFILES, benchmarkFor } from './profiles.js';
+import { PROFILES, benchmarkFor, groupLabel } from './profiles.js';
 import { countryData } from './countries.js';
 import { SUB_KINDS, subKind } from './subscriptions.js';
 import { t } from '../i18n/index.js';
@@ -152,11 +152,13 @@ export function paybackMonths(upfront, monthly) {
  */
 export function evaluatePlan(state, totals, fmt = plainFmt) {
   const profile = PROFILES[state.profile] ? state.profile : 'suburban';
-  const B = benchmarkFor(state.country, profile, totals.income);
+  const B = benchmarkFor(state.country, profile, totals.income, state.household || null);
   const C = countryData(state.country);
   const hidden = new Set(C.hideRules || []);
+  // "Typical for {group}": the household when it's known, else the household type
+  const P = { get name() { return PROFILES[profile].name; }, get group() { return groupLabel({ ...state, profile }); } };
   const ctx = {
-    v: totals.values, profile, P: PROFILES[profile], B, C, country: state.country, currency: state.currency,
+    v: totals.values, profile, P, B, C, country: state.country, currency: state.currency,
     income: totals.income, debts: totals.debts, subs: totals.subs, fmt
   };
   const val = (x) => (typeof x === 'function' ? x(ctx) : x);
@@ -508,7 +510,7 @@ export function computeBudget(state, fmt = plainFmt) {
   // limits that fit the income, on top of the ideas. Switched-on limits count
   // in the plan's savings like ideas do.
   const balance = totals.income > 0 && totals.income - (totals.spend - ideaSavings) < totals.income * SAVE_TARGET
-    ? balancePlan(totals, state.country, state.profile, plan)
+    ? balancePlan(totals, state.country, state.profile, plan, state.household || null)
     : null;
   if (balance) settleBalance(balance, totals, state.plan?.committed);
   const limitSavings = balance ? balance.cut : 0;

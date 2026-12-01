@@ -2180,3 +2180,4 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 - [EIA Today in Energy: 2024 retail gasoline prices (Jan 7, 2025)](https://www.eia.gov/todayinenergy/detail.php?id=64164): fuel (2024 regular average $3.30/gal)
 - [Federal Reserve G.19 Consumer Credit (6 Nov 2026)](https://www.federalreserve.gov/releases/g19/current/): card APR default (accounts assessed interest 22.36%, Q3 2026, preliminary)
 - [Child Care Aware of America, Child Care in America: 2025 Price & Supply](https://info.childcareaware.org/price-and-supply-2025): school/childcare context (national average $13,184 a year, infant/preschool)
+- [BLS Consumer Expenditure Surveys 2025, Table 1400: size of consumer unit (xlsx)](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-size-2025.xlsx): typical amounts by household size: groceries (1–4 people), electricity, natural gas, water and phone (1, 2 and 4 people)

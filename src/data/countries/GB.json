@@ -52,6 +52,18 @@
       "note": "Draught-proofing and radiator reflector kit; estimate."
     }
   },
+  "byHousehold": {
+    "note": "Monthly spending by household make-up, key \"adults+children\" (our calculation: ONS weekly average x 52 / 12). Used only as ratios between households, to scale the typical ranges (src/engine/household.js).",
+    "groceries": {
+      "values": {
+        "1+0": 174.63,
+        "2+0": 317.2,
+        "2+1": 353.6,
+        "2+2": 425.97
+      },
+      "source": "ONS Family Spending FYE 2025, food and non-alcoholic drinks, working-age households: one adult £40.30, couple £73.20, two adults and one child £81.60, two adults and two children £98.30 a week"
+    }
+  },
   "profiles": {
     "single": {
       "ranges": {

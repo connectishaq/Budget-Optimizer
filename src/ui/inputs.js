@@ -3,12 +3,13 @@
 // that change (subtotals, hints, dynamic rows) are touched. The wizard moves
 // these same group elements into its steps, so there is one set of inputs.
 
-import { getState, setState, replaceState } from '../state.js';
-import { PROFILES, typicalRange, sampleFor, newId, benchmarkFor } from '../engine/profiles.js';
+import { getState, setState, replaceState, hasData } from '../state.js';
+import { PROFILES, sampleFor, newId, benchmarkFor, groupLabel } from '../engine/profiles.js';
+import { LIMITS, REFERENCE, normalizeHousehold, profileFor, householdStyle, shownHousehold, fieldsNotApplying, CHILD_PRESETS, whoLabel } from '../engine/household.js';
 import { countryData } from '../engine/countries.js';
 import { PAY_FREQUENCIES, toMonthly, fromMonthly, localFields, hiddenFields, CUSTOM_CATEGORY } from '../engine/calculate.js';
 import { CURRENCIES, parseAmount, decimalSeparator, moneyNice } from '../utils/format.js';
-import { $, icon, esc, setText, setAttr, toast } from './dom.js';
+import { $, icon, esc, setText, setHTML, setAttr, toast } from './dom.js';
 import { helpBtn, HELP, nextHelpId } from './help.js';
 import { t, has } from '../i18n/index.js';
 import { SUB_KINDS, subKind } from '../engine/subscriptions.js';
@@ -29,6 +30,7 @@ function group(id, icon, extra = {}) {
 }
 
 export const GROUPS = [
+  group('household', 'users', { custom: 'household' }),
   group('income', 'wallet', { fields: [
     field('income', 'wallet', { help: true })
   ] }),
@@ -79,8 +81,17 @@ export const extraPresets = () => EXTRA_PRESET_KEYS.map((k) => t(`inputs.presets
 
 /** One-tap suggestions for the once-a-year list (inputs.presets.yearly.<key>). */
 export const YEARLY_PRESET_KEYS = ['festivals', 'weddings', 'schoolBooks', 'carService', 'insurance', 'travel', 'homeRepairs'];
-/** The suggestion names in the active language. */
-export const yearlyPresets = () => YEARLY_PRESET_KEYS.map((k) => t(`inputs.presets.yearly.${k}`));
+/** The suggestion names in the active language (school costs only for homes with children). */
+export const yearlyPresets = (household = null) => YEARLY_PRESET_KEYS
+  .filter((k) => !(household && household.children === 0 && CHILD_PRESETS.includes(k)))
+  .map((k) => t(`inputs.presets.yearly.${k}`));
+
+/**
+ * A budget with no bills in it yet (income alone doesn't count): the household
+ * counters start at one adult, and leaving the first step confirms them.
+ * Budgets that already have bills keep an unknown household until it's set.
+ */
+export const freshBudget = (s) => !hasData({ ...s, values: { ...s.values, income: 0 } });
 
 /** The income box's label for a pay frequency (monthly keeps the original wording). */
 const incomeLabel = (freq) => (freq === 'monthly' ? t('inputs.fields.income.label') : t(`inputs.payFrequency.fieldLabel.${freq}`));
@@ -148,9 +159,27 @@ const housingQuestion = () => `
     <p id="housingAskMsg" class="mt-3 text-sm empty:hidden"></p>
   </div>`;
 
+/** One plus/minus counter: adults, children or people who earn. */
+const counter = (key) => `
+  <div class="flex items-center justify-between gap-4">
+    <div class="min-w-0">
+      <p id="hh-${key}-label" class="label">${esc(t(`inputs.household.${key}`))}</p>
+      <p class="mt-0.5 text-xs muted">${esc(t(`inputs.household.${key}Hint`))}</p>
+    </div>
+    <div class="flex shrink-0 items-center gap-2" role="group" aria-labelledby="hh-${key}-label">
+      <button type="button" class="btn btn-secondary h-11 w-11 rounded-full px-0" data-hh="${key}" data-d="-1" aria-label="${esc(t(`inputs.household.less.${key}`))}">${icon('minus', 'icon-sm')}</button>
+      <output id="hh-${key}" class="w-9 text-center text-lg font-semibold tabular-nums text-slate-900 dark:text-white" aria-live="polite"></output>
+      <button type="button" class="btn btn-secondary h-11 w-11 rounded-full px-0" data-hh="${key}" data-d="1" aria-label="${esc(t(`inputs.household.more.${key}`))}">${icon('plus', 'icon-sm')}</button>
+    </div>
+  </div>`;
+
 function groupCard(g, index, collapsed) {
   let body;
-  if (g.list === 'debts') {
+  if (g.custom === 'household') {
+    // The budget style the counters picked; "Change" shows the dropdown under it
+    body = `<div class="space-y-5">${counter('adults')}${counter('children')}<div class="border-t border-slate-100 pt-5 dark:border-slate-800">${counter('earners')}</div></div>
+      <div class="mt-4 flex items-center justify-between gap-3 rounded-lg bg-slate-50 px-3 dark:bg-slate-800/60"><p id="hhStyle" class="min-w-0 py-2 text-sm text-slate-700 dark:text-slate-300"></p><button type="button" id="hhStyleChange" class="min-h-11 shrink-0 px-1 text-sm link" aria-expanded="false" aria-controls="profileField">${esc(t('inputs.household.styleChange'))}</button></div>`;
+  } else if (g.list === 'debts') {
     body = `<div id="debtRows" class="space-y-3"></div>
        <div class="mt-3 flex flex-wrap gap-2">
          <button type="button" class="btn btn-ghost" data-add="card">${icon('plus', 'icon-sm')}${esc(t('inputs.debts.addCard'))}</button>
@@ -381,7 +410,7 @@ function renderRows(force = false) {
     yearlyBox.__sig = ySig;
     yearlyBox.innerHTML = s.yearly.length ? s.yearly.map(yearlyRow).join('') : `<p class="text-sm muted">${esc(t('inputs.chips.empty'))}</p>`;
   }
-  renderChips('yearlyChips', 'yearlyChipsLabel', yearlyPresets(), s.yearly, 'yearly', force);
+  renderChips('yearlyChips', 'yearlyChipsLabel', yearlyPresets(s.household), s.yearly, 'yearly', force);
   const extraBox = $('extraRows');
   const xSig = listSignature(s.extras);
   if (force || extraBox.__sig !== xSig) {
@@ -420,7 +449,7 @@ export function syncInputs() {
   });
   $('payFrequency').value = s.payFrequency;
   renderRows(true);
-  $('profile').value = s.profile;
+  syncProfileSelect(s);
   $('incomeCurrency').value = s.currency;
   document.querySelectorAll('input[name="period"]').forEach((r) => { r.checked = r.value === s.period; });
 }
@@ -429,18 +458,23 @@ export function syncInputs() {
 export function renderInputs(state, result, view) {
   const { values, subsTotal, debtPayments, yearly, yearlyMonthly, extras, extrasMonthly } = result.totals;
   const subtotal = (fields) => fields.reduce((a, f) => a + (values[f] || 0), 0);
-  const B = benchmarkFor(state.country, state.profile, result.totals.income);
-  const who = PROFILES[state.profile];
+  const B = benchmarkFor(state.country, state.profile, result.totals.income, state.household);
+  const who = { group: groupLabel(state) };
   const nice = (n) => moneyNice(n, state.currency);
+  const notApplying = fieldsNotApplying(state);
+  renderHousehold(state);
 
   document.querySelectorAll('[data-symbol]').forEach((el) => setText(el, view.symbol));
   // The country picker or a loaded month can change it too
   if ($('incomeCurrency').value !== state.currency) $('incomeCurrency').value = state.currency;
+  // The household counters pick the budget style too
+  syncProfileSelect(state);
 
   for (const g of GROUPS) {
     const el = document.querySelector(`[data-sub="${g.id}"]`);
     let txt;
-    if (g.id === 'income') txt = values.income ? `${view.m(values.income)}${view.per}` : t('inputs.subtitle.startHere');
+    if (g.custom === 'household') txt = state.household ? householdSummary(state.household) : t('inputs.subtitle.notSet');
+    else if (g.id === 'income') txt = values.income ? `${view.m(values.income)}${view.per}` : t('inputs.subtitle.startHere');
     else if (g.id === 'savings') txt = values.emergencyFund ? t('inputs.subtitle.saved', { amount: view.raw(values.emergencyFund) }) : t('inputs.subtitle.optional');
     else if (g.list === 'debts') txt = state.debts.length ? t('inputs.subtitle.added', { amount: `${view.m(debtPayments)}${view.per}`, count: state.debts.length }) : t('inputs.subtitle.optional');
     else if (g.list === 'extras') txt = state.extras.length ? t('inputs.subtitle.added', { amount: `${withSign('+', view.m(extrasMonthly))}${view.per}`, count: state.extras.length }) : t('inputs.subtitle.optional');
@@ -457,7 +491,7 @@ export function renderInputs(state, result, view) {
     for (const f of g.fields) {
       // A general box the country's own bill replaces (e.g. India's society maintenance)
       const wrap = document.querySelector(`[data-field-wrap="${f.key}"]`);
-      if (wrap) wrap.hidden = hiddenFields(state.country).includes(f.key);
+      if (wrap) wrap.hidden = hiddenFields(state.country).includes(f.key) || notApplying.includes(f.key);
       if (f.balance) {
         // Totals like the emergency fund have no typical range, only errors
         const err = errors.get(`f-${f.key}`);
@@ -467,9 +501,12 @@ export function renderInputs(state, result, view) {
         continue;
       }
       // Fields without benchmarks yet (maintenance) only get their help text
-      const range = typicalRange(state.profile, f.key, state.country, result.totals.income);
+      const range = B.ranges[f.key] || null;
       const rangeTxt = !range ? '' : range[1] === 0 ? t('inputs.typical.nothing') : t('inputs.typical.range', { min: nice(range[0]), max: nice(range[1]) });
-      setText($(`tip-${f.key}`), range ? t('inputs.typical.tip', { help: HELP[f.key], group: who.group, range: rangeTxt, approx: B.approximate ? t('inputs.typical.approximate') : '' }) : HELP[f.key]);
+      const approx = B.approximate ? t('inputs.typical.approximate') : B.estimates.has(f.key) ? t('inputs.typical.scaled') : '';
+      // Rent isn't scaled to the household, so say why its range stays the same
+      const housingNote = state.household && f.key === 'rent' ? ` ${t('inputs.typical.rentNote')}` : '';
+      setText($(`tip-${f.key}`), range ? t('inputs.typical.tip', { help: HELP[f.key], group: who.group, range: rangeTxt, approx }) + housingNote : HELP[f.key]);
 
       // Inline status: validation error wins, otherwise "higher than typical"
       const input = $(`f-${f.key}`);
@@ -493,6 +530,12 @@ export function renderInputs(state, result, view) {
   const freq = state.payFrequency;
   setText(document.querySelector('label[for="f-income"]'), incomeLabel(freq));
   setText($('f-income-month'), freq !== 'monthly' && values.income > 0 ? t('inputs.payFrequency.perMonth', { amount: view.raw(values.income) }) : '');
+  // Combined pay of everyone who earns; with two or more earners, says how many
+  const earners = state.household?.earners;
+  setText($('f-income-help'), earners >= 2 ? t('inputs.fields.income.helpEarners', { count: earners }) : t('inputs.fields.income.help'));
+  // Without children, the family group's blurb doesn't mention school
+  const familyBlurb = document.querySelector('details[data-group="family"] .group-blurb');
+  setText(familyBlurb, notApplying.includes('school') ? t('inputs.groups.family.blurbNoChildren') : t('inputs.groups.family.blurb'));
 
   // The country's own bills: typical range in the "?" and "higher than typical"
   for (const lf of localFields(state.country)) {
@@ -543,6 +586,60 @@ export function renderInputs(state, result, view) {
   }
 }
 
+/** "2 adults and 2 children · 2 earners". */
+function householdSummary(h) {
+  const who = whoLabel(h);
+  return h.earners == null ? who : `${who} · ${t('inputs.household.earnersCount', { count: h.earners })}`;
+}
+
+let styleOpen = false; // the budget style dropdown, shown after "Change"
+
+/** True when the budget style is the one the counters picked (not changed by hand). */
+const autoStyle = (s) => !!s.household && s.profile === profileFor(s.household);
+
+/**
+ * The dropdown: "Automatic: Couple" first when the household is known, then
+ * the household types for fine-tuning. Old budgets (no household) keep their type.
+ */
+function syncProfileSelect(s) {
+  const sel = $('profile');
+  const auto = sel.querySelector('option[value="auto"]');
+  auto.hidden = !s.household;
+  auto.disabled = !s.household;
+  if (s.household) setText(auto, t('inputs.household.styleAuto', { style: t(`inputs.household.styles.${householdStyle(s.household)}`) }));
+  const value = autoStyle(s) ? 'auto' : s.profile;
+  if (sel.value !== value) sel.value = value;
+}
+
+/** "Budget style: Shared or large household · Change", and the dropdown when asked for. */
+function renderStyle(state) {
+  const name = autoStyle(state) ? t(`inputs.household.styles.${householdStyle(state.household)}`) : PROFILES[state.profile].name;
+  setHTML($('hhStyle'), t('inputs.household.styleLine_html', { style: esc(name) }));
+  setText($('hhStyleChange'), t(styleOpen ? 'inputs.household.styleHide' : 'inputs.household.styleChange'));
+  setAttr($('hhStyleChange'), 'aria-expanded', String(styleOpen));
+  $('profileField').hidden = !styleOpen;
+  // In the steps the card holds only the dropdown, so it goes with it
+  const card = $('settingsCard');
+  card.hidden = card.classList.contains('in-wizard-settings') && !styleOpen;
+}
+
+/** The counters: the household, or what it starts at before it's set. */
+function renderHousehold(state) {
+  renderStyle(state);
+  const h = shownHousehold(state, freshBudget(state));
+  for (const key of ['adults', 'children', 'earners']) {
+    const out = $(`hh-${key}`);
+    if (!out) continue;
+    const v = h[key];
+    setText(out, v == null ? '–' : String(v));
+    const max = key === 'earners' ? h.adults + h.children : LIMITS[key][1];
+    const min = key === 'earners' ? 0 : LIMITS[key][0];
+    out.closest('[role="group"]').querySelectorAll('[data-hh]').forEach((b) => {
+      b.disabled = Number(b.dataset.d) < 0 ? v == null || v <= min : v != null && v >= max;
+    });
+  }
+}
+
 /** Keeps each row's type and tip in step with its name, and the by-type summary. */
 function renderSubKinds(state, result, view) {
   for (const s of state.subscriptions) {
@@ -557,7 +654,7 @@ function renderSubKinds(state, result, view) {
   const box = $('subSummary');
   box.hidden = !(subsTotal > 0);
   if (box.hidden) return;
-  const B = benchmarkFor(state.country, state.profile, income);
+  const B = benchmarkFor(state.country, state.profile, income, state.household);
   const limit = income * B.categoryShare.subscriptions;
   const rows = Object.entries(subsByKind).sort((a, b) => b[1] - a[1]).map(([k, amt]) =>
     `<li class="flex justify-between gap-3"><span class="flex items-center gap-2">${icon(SUB_KINDS[k].icon, 'icon-sm text-slate-400')}${esc(SUB_KINDS[k].label)}</span><span class="tabular-nums">${esc(view.m(amt))}</span></li>`).join('');
@@ -637,6 +734,11 @@ export function initInputs() {
 
   document.addEventListener('click', (e) => {
     if (!e.target.closest('[data-group]')) return;
+    const counterBtn = e.target.closest('[data-hh]');
+    if (counterBtn) {
+      changeHousehold(counterBtn.dataset.hh, Number(counterBtn.dataset.d));
+      return;
+    }
     const hb = e.target.closest('[data-housing]');
     if (hb) {
       const yes = hb.dataset.housing === 'yes';
@@ -687,7 +789,15 @@ export function initInputs() {
   });
 
   // Settings card
-  $('profile').addEventListener('change', (e) => setState((st) => { st.profile = e.target.value; }));
+  // "Automatic" goes back to the style the counters picked
+  $('profile').addEventListener('change', (e) => setState((st) => {
+    st.profile = e.target.value === 'auto' && st.household ? profileFor(st.household) : PROFILES[e.target.value] ? e.target.value : st.profile;
+  }));
+  $('hhStyleChange').addEventListener('click', () => {
+    styleOpen = !styleOpen;
+    renderStyle(getState());
+    if (styleOpen) requestAnimationFrame(() => $('profile').focus());
+  });
   $('incomeCurrency').addEventListener('change', (e) => setState((st) => { st.currency = e.target.value; }));
   document.querySelectorAll('input[name="period"]').forEach((r) =>
     r.addEventListener('change', () => setState((st) => { st.period = r.value; }))
@@ -700,6 +810,29 @@ export function initInputs() {
   });
 
   syncInputs();
+}
+
+/** One tap on a counter. The first tap also confirms the other counters as shown. */
+export function changeHousehold(key, d) {
+  setState((st) => {
+    const h = { ...shownHousehold(st, freshBudget(st)) };
+    if (key === 'earners') h.earners = h.earners == null ? (d > 0 ? 1 : null) : h.earners + d;
+    else h[key] = Math.min(LIMITS[key][1], Math.max(LIMITS[key][0], h[key] + d));
+    if (h.earners != null) h.earners = Math.min(h.adults + h.children, Math.max(0, h.earners));
+    st.household = normalizeHousehold(h);
+    // Typical amounts start from the household type that fits best
+    st.profile = profileFor(st.household);
+  });
+}
+
+/** Confirms the household the counters show, for a budget with no bills yet (leaving the first step without tapping them). */
+export function confirmHousehold() {
+  const st = getState();
+  if (st.household || !freshBudget(st)) return;
+  setState((x) => {
+    x.household = normalizeHousehold(shownHousehold(x, true));
+    x.profile = profileFor(x.household);
+  });
 }
 
 export function loadSample() {
@@ -718,6 +851,8 @@ export function loadSample() {
     local: sample.local,
     custom: [],
     housingFree: null,
+    // The example's own household (two adults and two children for the family example)
+    household: { ...(REFERENCE[st.profile] || REFERENCE.suburban), earners: st.profile === 'single' ? 1 : 2 },
     plan: { committed: {}, pct: {}, sort: st.plan.sort },
     goals: st.goals.length ? st.goals : [
       { id: newId('g'), name: t('inputs.sample.goalHoliday'), target: Math.round((inc * 0.4) / roundTo) * roundTo, saved: 0 },

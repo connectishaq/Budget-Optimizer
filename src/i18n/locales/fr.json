@@ -523,7 +523,8 @@
       },
       "family": {
         "title": "Alimentation, famille et loisirs",
-        "blurb": "École, courses, restaurants et shopping."
+        "blurb": "École, courses, restaurants et shopping.",
+        "blurbNoChildren": "Courses, restaurants et shopping."
       },
       "care": {
         "title": "Santé, aide et dons",
@@ -544,12 +545,20 @@
       "savings": {
         "title": "Épargne de précaution",
         "blurb": "Facultatif. L’argent déjà mis de côté."
+      },
+      "household": {
+        "title": "Votre foyer"
       }
     },
     "fields": {
       "income": {
         "label": "Salaire net mensuel",
-        "help": "Après impôts. Le montant qui arrive sur votre compte bancaire."
+        "help": "Après impôts : le total des salaires nets de toutes les personnes de votre foyer qui ont un revenu.",
+        "helpEarners": {
+          "one": "Après impôts : le salaire net de la {count} personne qui a un revenu.",
+          "many": "Après impôts : additionnez les salaires nets des {count} personnes qui ont un revenu.",
+          "other": "Après impôts : additionnez les salaires nets des {count} personnes qui ont un revenu."
+        }
       },
       "rent": {
         "label": "Loyer ou crédit immobilier"
@@ -702,14 +711,17 @@
         "one": "{amount} · {count} ajouté",
         "many": "{amount} · {count} ajoutés",
         "other": "{amount} · {count} ajoutés"
-      }
+      },
+      "notSet": "Pas encore indiqué"
     },
     "typical": {
       "nothing": "généralement rien",
       "range": "généralement de {min} à {max} par mois",
       "tip": "{help} Pour {group}, c’est {range}{approx}.",
       "higher": "Plus élevé que d’habitude pour {group} (généralement jusqu’à {max})",
-      "approximate": " (une estimation, calculée à partir de vos revenus car nous n’avons pas encore de chiffres pour votre pays)"
+      "approximate": " (une estimation, calculée à partir de vos revenus car nous n’avons pas encore de chiffres pour votre pays)",
+      "scaled": " (une estimation, ajustée à la taille de votre foyer)",
+      "rentNote": "Le loyer dépend davantage de votre logement et de votre ville que de la taille de votre foyer."
     },
     "toast": {
       "removed": "{name} supprimé",
@@ -749,6 +761,52 @@
       "type": "Type",
       "need": "Dépense obligatoire",
       "want": "Petit plaisir"
+    },
+    "household": {
+      "adults": "Adultes",
+      "adultsHint": "18 ans ou plus, vous compris",
+      "children": "Enfants",
+      "childrenHint": "Moins de 18 ans",
+      "earners": "Combien de personnes ont un revenu ?",
+      "earnersHint": "Facultatif. Toutes les personnes qui rapportent de l’argent, vous compris.",
+      "less": {
+        "adults": "Un adulte de moins",
+        "children": "Un enfant de moins",
+        "earners": "Une personne avec revenu de moins"
+      },
+      "more": {
+        "adults": "Un adulte de plus",
+        "children": "Un enfant de plus",
+        "earners": "Une personne avec revenu de plus"
+      },
+      "adultsCount": {
+        "one": "{count} adulte",
+        "many": "{count} adultes",
+        "other": "{count} adultes"
+      },
+      "childrenCount": {
+        "one": "{count} enfant",
+        "many": "{count} enfants",
+        "other": "{count} enfants"
+      },
+      "earnersCount": {
+        "one": "{count} personne avec revenu",
+        "many": "{count} personnes avec revenu",
+        "other": "{count} personnes avec revenu"
+      },
+      "adultsAndChildren": "{adults} et {children}",
+      "alone": "une personne seule",
+      "of": "un foyer de {who}",
+      "styleLine_html": "Profil de budget : <strong>{style}</strong>",
+      "styleChange": "Modifier",
+      "styleHide": "Masquer",
+      "styleAuto": "Automatique : {style}",
+      "styles": {
+        "alone": "Personne seule",
+        "couple": "Couple",
+        "family": "Famille avec enfants",
+        "shared": "Colocation ou grand foyer"
+      }
     }
   },
   "wizard": {
@@ -759,9 +817,13 @@
     "showAllInputs": "Afficher toutes les saisies",
     "hideInputs": "Masquer les saisies",
     "steps": {
+      "0": {
+        "title": "Qui vit chez vous ?",
+        "sub": "Nous comparons vos dépenses à celles de foyers semblables et ne vous posons que les questions qui vous concernent."
+      },
       "1": {
         "title": "Quels sont vos revenus ?",
-        "sub": "Votre salaire net après impôts, plus les primes ou heures supplémentaires de l’année. Vous pourrez le modifier à tout moment."
+        "sub": "Le total des salaires nets de toutes les personnes qui ont un revenu, plus les primes ou heures supplémentaires de l’année. Vous pourrez le modifier à tout moment."
       },
       "2": {
         "title": "Où va votre argent ?",
@@ -797,13 +859,16 @@
         "title": "De grosses dépenses une fois par an ?",
         "sub": "Fêtes, livres scolaires, réparations de la voiture… Réparties sur l’année, elles ne vous prennent plus par surprise. Passez si vous n’en avez pas."
       }
-    }
+    },
+    "optional": "Facultatif",
+    "skipStep": "Passer cette étape",
+    "needed_html": "<strong>Nécessaire :</strong> votre foyer, vos revenus et vos dépenses mensuelles. <strong>Facultatif :</strong> santé et dons, dépenses annuelles, crédits et abonnements, et objectifs. Vous pouvez passer ces étapes."
   },
   "help": {
     "ariaLabel": "Que signifie « {label} » ?",
     "sheetTitle": "Aide",
     "text": {
-      "profile": "Choisissez le foyer qui ressemble le plus au vôtre. Nous comparons vos dépenses à celles de foyers similaires, pour que les conseils collent à votre vie.",
+      "profile": "Choisi automatiquement selon les personnes qui vivent chez vous. Il détermine les montants habituels et les conseils affichés. Ne le modifiez que si un autre profil vous correspond mieux.",
       "currency": "Change le symbole monétaire et les montants « habituels » auxquels nous comparons vos dépenses.",
       "period": "Affiche chaque montant par mois ou par an. Vos chiffres ne changent pas, seul l’affichage change.",
       "income": "L’argent qui arrive sur votre compte bancaire chaque mois, après impôts. Utilisez votre salaire net, pas votre salaire brut.",
@@ -1238,14 +1303,14 @@
     "wizard": {
       "stepsLabel": "Étapes",
       "steps": {
-        "income_html": "<span class=\"dot\">1</span>Vos revenus",
-        "bills_html": "<span class=\"dot\">2</span>Vos dépenses",
-        "loans_html": "<span class=\"dot\">3</span>Crédits &amp; abonnements",
-        "goals_html": "<span class=\"dot\">4</span>Vos objectifs",
-        "results_html": "<span class=\"dot\">5</span>Vos résultats"
+        "household_html": "<span class=\"dot\">1</span>Votre foyer",
+        "income_html": "<span class=\"dot\">2</span>Vos revenus",
+        "bills_html": "<span class=\"dot\">3</span>Vos dépenses",
+        "loans_html": "<span class=\"dot\">4</span>Crédits &amp; abonnements",
+        "goals_html": "<span class=\"dot\">5</span>Vos objectifs",
+        "results_html": "<span class=\"dot\">6</span>Vos résultats"
       },
       "startOver": "Recommencer",
-      "skip": "Aller aux résultats",
       "progressLabel": "Votre progression",
       "note_html": "Vos revenus nous permettent de calculer votre note santé et ce qu’il vous reste. Vous pourrez les ajouter plus tard. Appuyez de nouveau sur <strong>Suivant</strong> pour continuer sans eux.",
       "back": "Retour",
@@ -1269,8 +1334,7 @@
     },
     "inputs": {
       "title": "Tous vos chiffres",
-      "who": "Pour qui est ce budget ?",
-      "householdType": "Type de foyer",
+      "householdType": "Profil de budget",
       "profiles": {
         "single": "Célibataire locataire en ville",
         "suburban": "Famille de 4 en périphérie",
@@ -1508,7 +1572,9 @@
       "q7": "Quel doit être le montant de mon épargne de précaution ?",
       "a7": "Un repère courant est de 3 à 6 mois de dépenses obligatoires. Visez le haut de la fourchette si votre foyer n’a qu’un seul revenu, un salaire variable ou des personnes à charge. L’outil montre combien de temps vous tiendriez aujourd’hui et combien de temps il faut pour atteindre chaque niveau.",
       "q8": "Puis-je utiliser des roupies et d’autres devises ?",
-      "a8": "Oui. Choisissez votre pays en haut de la page et le calculateur utilise sa devise, les montants habituels des foyers et des conseils locaux. Vous pouvez passer entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR et NGN, et les montants en roupies s’affichent en lakhs et crores. Pour les autres pays, les montants habituels sont calculés en part de vos revenus."
+      "a8": "Oui. Choisissez votre pays en haut de la page et le calculateur utilise sa devise, les montants habituels des foyers et des conseils locaux. Vous pouvez passer entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR et NGN, et les montants en roupies s’affichent en lakhs et crores. Pour les autres pays, les montants habituels sont calculés en part de vos revenus.",
+      "q9": "Quelles étapes dois-je remplir ?",
+      "a9": "Trois étapes sont nécessaires : qui vit chez vous, vos revenus et vos dépenses mensuelles. Santé et dons, dépenses annuelles, crédits et abonnements, et objectifs d’épargne sont marqués Facultatif et ont chacun un bouton Passer cette étape. Voir mes résultats est présent à chaque étape : vous pouvez vous arrêter quand vous voulez. Les dépenses qui ne concernent pas votre foyer, comme les frais de scolarité sans enfant, ne sont pas demandées."
     },
     "glossary": {
       "title": "Les mots de l’argent, expliqués simplement",
@@ -1565,7 +1631,7 @@
       "name": "SpendMath",
       "description": "Un outil de budget familial confidentiel, dans votre navigateur, qui vous guide dans vos dépenses, propose des moyens simples de dépenser moins, note la santé de votre budget, planifie vos objectifs et le remboursement de vos dettes, et montre comment votre épargne pourrait grandir.",
       "featureList": [
-        "Configuration guidée étape par étape",
+        "Configuration guidée pas à pas, adaptée à votre foyer",
         "Idées d’économies en langage simple",
         "Note santé du budget",
         "Répartition de votre argent (50/30/20)",
@@ -1595,7 +1661,9 @@
       "q7": "Quel doit être le montant de mon épargne de précaution ?",
       "a7": "Un repère courant est de 3 à 6 mois de dépenses obligatoires. Visez le haut de la fourchette si votre foyer n’a qu’un seul revenu, un salaire variable ou des personnes à charge. L’outil montre combien de temps vous tiendriez aujourd’hui et combien de temps il faut pour atteindre chaque niveau.",
       "q8": "Puis-je utiliser des roupies et d’autres devises ?",
-      "a8": "Oui. Choisissez votre pays en haut de la page et le calculateur utilise sa devise, les montants habituels des foyers et des conseils locaux. Vous pouvez passer entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR et NGN, et les montants en roupies s’affichent en lakhs et crores. Pour les autres pays, les montants habituels sont calculés en part de vos revenus."
+      "a8": "Oui. Choisissez votre pays en haut de la page et le calculateur utilise sa devise, les montants habituels des foyers et des conseils locaux. Vous pouvez passer entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR et NGN, et les montants en roupies s’affichent en lakhs et crores. Pour les autres pays, les montants habituels sont calculés en part de vos revenus.",
+      "q9": "Quelles étapes dois-je remplir ?",
+      "a9": "Trois étapes sont nécessaires : qui vit chez vous, vos revenus et vos dépenses mensuelles. Santé et dons, dépenses annuelles, crédits et abonnements, et objectifs d’épargne sont marqués Facultatif et ont chacun un bouton Passer cette étape. Voir mes résultats est présent à chaque étape : vous pouvez vous arrêter quand vous voulez. Les dépenses qui ne concernent pas votre foyer, comme les frais de scolarité sans enfant, ne sont pas demandées."
     }
   },
   "dashboard": {
@@ -1627,6 +1695,20 @@
       "earnSpend": {
         "month": "Vous gagnez {income} et dépensez {spend} par mois.",
         "year": "Vous gagnez {income} et dépensez {spend} par an."
+      },
+      "household": {
+        "earnSpend": {
+          "month": "Pour {who}, vous gagnez {income} et dépensez {spend} par mois.",
+          "year": "Pour {who}, vous gagnez {income} et dépensez {spend} par an."
+        },
+        "overspend": {
+          "month": "Pour {who}, vous gagnez {income} mais dépensez {spend} par mois, soit {gap} de plus que ce que vous gagnez.",
+          "year": "Pour {who}, vous gagnez {income} mais dépensez {spend} par an, soit {gap} de plus que ce que vous gagnez."
+        },
+        "spendOnly": {
+          "month": "Pour {who}, vous dépensez {spend} par mois pour les dépenses saisies.",
+          "year": "Pour {who}, vous dépensez {spend} par an pour les dépenses saisies."
+        }
       }
     },
     "optimizedSub": {
@@ -1669,7 +1751,11 @@
       "typical": "Habituel : {pct} des revenus",
       "higher": "Plus élevé que d’habitude (environ {pct})",
       "nothingFor": "Rien de saisi pour : {list}.",
-      "basisIncomeApprox": "Part de vos revenus, comparée à un profil type « {profile} » (une estimation, car nous n’avons pas encore de chiffres pour votre pays)."
+      "basisIncomeApprox": "Part de vos revenus, comparée à un profil type « {profile} » (une estimation, car nous n’avons pas encore de chiffres pour votre pays).",
+      "basisHousehold": "Part de vos revenus, comparée à l’habitude. Les montants sous chaque barre sont ceux habituels pour {who}.",
+      "typicalFor": "Habituel pour votre foyer : {min} à {max}",
+      "typicalAbove": "Au-dessus de l’habituel pour votre foyer ({min} à {max})",
+      "estimate": "(estimation)"
     },
     "mobile": {
       "saveYear": "Vous pourriez économiser chaque année",
@@ -1679,6 +1765,11 @@
       "save": "Ce que vous pourriez économiser chaque mois",
       "extra": "Ce que vous pourriez économiser en plus chaque mois",
       "short": "Ce qui vous manque chaque mois"
+    },
+    "perPerson": {
+      "month": "{total} par mois · {each} par personne",
+      "year": "{total} par an · {each} par personne",
+      "each": "{each} par personne"
     }
   },
   "common": {
@@ -1816,7 +1907,8 @@
         "other": "Afficher {count} postes de plus"
       },
       "showFewer": "Afficher moins de postes"
-    }
+    },
+    "saveAmount": "Économisez {amount}"
   },
   "goals": {
     "bucket": {

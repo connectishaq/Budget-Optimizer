@@ -514,7 +514,8 @@
       },
       "family": {
         "title": "Essen, Familie & Freizeit",
-        "blurb": "Schule, Lebensmittel, Essen gehen und Shopping."
+        "blurb": "Schule, Lebensmittel, Essen gehen und Shopping.",
+        "blurbNoChildren": "Lebensmittel, Essen gehen und Shopping."
       },
       "care": {
         "title": "Gesundheit, Hilfe & Spenden",
@@ -535,12 +536,19 @@
       "savings": {
         "title": "Notgroschen",
         "blurb": "Freiwillig. Geld, das du schon zurückgelegt hast."
+      },
+      "household": {
+        "title": "Dein Haushalt"
       }
     },
     "fields": {
       "income": {
         "label": "Monatliches Nettoeinkommen",
-        "help": "Nach Steuern. Der Betrag, der auf deinem Konto ankommt."
+        "help": "Nach Steuern: das gemeinsame Nettoeinkommen aller in deinem Haushalt, die Geld verdienen.",
+        "helpEarners": {
+          "one": "Nach Steuern: das Nettoeinkommen der {count} Person, die verdient.",
+          "other": "Nach Steuern: Zähl das Nettoeinkommen aller {count} Personen zusammen, die verdienen."
+        }
       },
       "rent": {
         "label": "Miete oder Kreditrate"
@@ -692,14 +700,17 @@
       "added": {
         "one": "{amount} · {count} hinzugefügt",
         "other": "{amount} · {count} hinzugefügt"
-      }
+      },
+      "notSet": "Noch nicht angegeben"
     },
     "typical": {
       "nothing": "meist nichts",
       "range": "meist {min} bis {max} im Monat",
       "tip": "{help} Für {group} sind das {range}{approx}.",
       "higher": "Höher als üblich für {group} (meist bis zu {max})",
-      "approximate": " (ein grober Richtwert, aus deinem Einkommen berechnet, weil wir für dein Land noch keine Zahlen haben)"
+      "approximate": " (ein grober Richtwert, aus deinem Einkommen berechnet, weil wir für dein Land noch keine Zahlen haben)",
+      "scaled": " (eine Schätzung, auf deine Haushaltsgröße umgerechnet)",
+      "rentNote": "Die Miete hängt mehr von deiner Wohnung und deiner Stadt ab als von der Haushaltsgröße."
     },
     "toast": {
       "removed": "{name} entfernt",
@@ -739,6 +750,49 @@
       "type": "Art",
       "need": "Pflichtausgabe",
       "want": "Extra"
+    },
+    "household": {
+      "adults": "Erwachsene",
+      "adultsHint": "Ab 18 Jahren, dich eingeschlossen",
+      "children": "Kinder",
+      "childrenHint": "Unter 18",
+      "earners": "Wie viele Personen verdienen Geld?",
+      "earnersHint": "Freiwillig. Alle, die Geld nach Hause bringen, du eingeschlossen.",
+      "less": {
+        "adults": "Einen Erwachsenen weniger",
+        "children": "Ein Kind weniger",
+        "earners": "Eine verdienende Person weniger"
+      },
+      "more": {
+        "adults": "Einen Erwachsenen mehr",
+        "children": "Ein Kind mehr",
+        "earners": "Eine verdienende Person mehr"
+      },
+      "adultsCount": {
+        "one": "{count} Erwachsener",
+        "other": "{count} Erwachsene"
+      },
+      "childrenCount": {
+        "one": "{count} Kind",
+        "other": "{count} Kinder"
+      },
+      "earnersCount": {
+        "one": "{count} Person verdient",
+        "other": "{count} Personen verdienen"
+      },
+      "adultsAndChildren": "{adults} und {children}",
+      "alone": "eine allein lebende Person",
+      "of": "einen Haushalt ({who})",
+      "styleLine_html": "Budget-Stil: <strong>{style}</strong>",
+      "styleChange": "Ändern",
+      "styleHide": "Ausblenden",
+      "styleAuto": "Automatisch: {style}",
+      "styles": {
+        "alone": "Allein lebend",
+        "couple": "Paar",
+        "family": "Familie mit Kindern",
+        "shared": "WG oder großer Haushalt"
+      }
     }
   },
   "wizard": {
@@ -749,9 +803,13 @@
     "showAllInputs": "Alle Eingaben zeigen",
     "hideInputs": "Eingaben ausblenden",
     "steps": {
+      "0": {
+        "title": "Wer wohnt bei dir?",
+        "sub": "Wir vergleichen deine Rechnungen mit ähnlichen Haushalten und fragen nur nach Rechnungen, die für dich passen."
+      },
       "1": {
         "title": "Wie hoch ist dein Einkommen?",
-        "sub": "Dein Nettoverdienst nach Steuern, plus Boni oder Überstunden im Laufe des Jahres. Du kannst es jederzeit ändern."
+        "sub": "Das gemeinsame Nettoeinkommen aller, die verdienen, plus Boni oder Überstunden im Laufe des Jahres. Du kannst es jederzeit ändern."
       },
       "2": {
         "title": "Wohin geht dein Geld?",
@@ -787,13 +845,16 @@
         "title": "Große Kosten einmal im Jahr?",
         "sub": "Feste, Schulbücher, Autoreparaturen … Aufs Jahr verteilt, erwischen sie dich nicht mehr kalt. Überspringen, wenn keine."
       }
-    }
+    },
+    "optional": "Freiwillig",
+    "skipStep": "Schritt überspringen",
+    "needed_html": "<strong>Nötig:</strong> dein Haushalt, dein Einkommen und deine monatlichen Rechnungen. <strong>Freiwillig:</strong> Gesundheit und Spenden, jährliche Kosten, Kredite und Abos sowie Ziele. Diese kannst du überspringen."
   },
   "help": {
     "ariaLabel": "Was bedeutet „{label}“?",
     "sheetTitle": "Hilfe",
     "text": {
-      "profile": "Wähle den Haushalt, der deinem am ähnlichsten ist. Wir vergleichen deine Rechnungen mit ähnlichen Haushalten, damit die Tipps zu deinem Leben passen.",
+      "profile": "Wird automatisch danach gewählt, wer bei dir wohnt. Er bestimmt, welche üblichen Beträge und Tipps du siehst. Ändere ihn nur, wenn ein anderer Stil besser zu dir passt.",
       "currency": "Ändert das Währungssymbol und die „üblichen“ Beträge, mit denen wir deine Rechnungen vergleichen.",
       "period": "Zeigt alle Beträge pro Monat oder pro Jahr. Deine Zahlen bleiben gleich, nur die Anzeige ändert sich.",
       "income": "Das Geld, das jeden Monat nach Steuern auf deinem Konto ankommt. Nimm dein Netto, nicht dein Bruttogehalt.",
@@ -1209,14 +1270,14 @@
     "wizard": {
       "stepsLabel": "Schritte",
       "steps": {
-        "income_html": "<span class=\"dot\">1</span>Dein Einkommen",
-        "bills_html": "<span class=\"dot\">2</span>Deine Rechnungen",
-        "loans_html": "<span class=\"dot\">3</span>Kredite &amp; Abos",
-        "goals_html": "<span class=\"dot\">4</span>Deine Ziele",
-        "results_html": "<span class=\"dot\">5</span>Dein Ergebnis"
+        "household_html": "<span class=\"dot\">1</span>Dein Haushalt",
+        "income_html": "<span class=\"dot\">2</span>Dein Einkommen",
+        "bills_html": "<span class=\"dot\">3</span>Deine Rechnungen",
+        "loans_html": "<span class=\"dot\">4</span>Kredite &amp; Abos",
+        "goals_html": "<span class=\"dot\">5</span>Deine Ziele",
+        "results_html": "<span class=\"dot\">6</span>Dein Ergebnis"
       },
       "startOver": "Neu anfangen",
-      "skip": "Zum Ergebnis springen",
       "progressLabel": "Dein Fortschritt",
       "note_html": "Mit deinem Einkommen können wir deine Finanz-Punktzahl und das übrige Geld berechnen. Du kannst es später eintragen. Drück noch einmal auf <strong>Weiter</strong>, um ohne fortzufahren.",
       "back": "Zurück",
@@ -1240,8 +1301,7 @@
     },
     "inputs": {
       "title": "Alle deine Zahlen",
-      "who": "Für wen ist dieses Budget?",
-      "householdType": "Haushaltstyp",
+      "householdType": "Budget-Stil",
       "profiles": {
         "single": "Single zur Miete in der Stadt",
         "suburban": "Vierköpfige Familie am Stadtrand",
@@ -1479,7 +1539,9 @@
       "q7": "Wie groß sollte mein Notgroschen sein?",
       "a7": "Eine gängige Faustregel sind 3 bis 6 Monate an Pflichtausgaben. Peile das obere Ende an, wenn dein Haushalt nur ein Einkommen hat, dein Einkommen schwankt oder Menschen auf dich angewiesen sind. Das Tool zeigt, wie lange dein Polster jetzt reicht und wie lange es dauert, jede Stufe zu erreichen.",
       "q8": "Kann ich Rupien und andere Währungen nutzen?",
-      "a8": "Ja. Wähl oben auf der Seite dein Land, dann nutzt der Rechner dessen Währung, typische Haushaltsbeträge und Tipps für dein Land. Du kannst zwischen USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR und NGN wechseln, und Rupien-Beträge werden in Lakh und Crore angezeigt. Für andere Länder berechnen wir typische Beträge als Anteile an deinem Einkommen."
+      "a8": "Ja. Wähl oben auf der Seite dein Land, dann nutzt der Rechner dessen Währung, typische Haushaltsbeträge und Tipps für dein Land. Du kannst zwischen USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR und NGN wechseln, und Rupien-Beträge werden in Lakh und Crore angezeigt. Für andere Länder berechnen wir typische Beträge als Anteile an deinem Einkommen.",
+      "q9": "Welche Schritte muss ich ausfüllen?",
+      "a9": "Nötig sind drei Schritte: wer bei dir wohnt, dein Einkommen und deine monatlichen Rechnungen. Gesundheit und Spenden, jährliche Kosten, Kredite und Abos sowie Sparziele sind als „Freiwillig“ markiert und haben jeweils einen Button „Schritt überspringen“. „Ergebnis anzeigen“ gibt es bei jedem Schritt, du kannst also jederzeit aufhören. Rechnungen, die für deinen Haushalt nicht passen, etwa Schulgebühren ohne Kinder, werden nicht abgefragt."
     },
     "glossary": {
       "title": "Geldbegriffe einfach erklärt",
@@ -1536,7 +1598,7 @@
       "name": "SpendMath",
       "description": "Ein privates Haushaltsbudget-Tool im Browser, das dich durch deine Rechnungen führt, einfache Spartipps gibt, die Gesundheit deines Budgets bewertet, Ziele und Schuldentilgung plant und zeigt, wie Ersparnisse wachsen könnten.",
       "featureList": [
-        "Geführte Einrichtung Schritt für Schritt",
+        "Schritt-für-Schritt-Einrichtung, passend zu deinem Haushalt",
         "Spartipps in einfacher Sprache",
         "Finanz-Punktzahl fürs Budget",
         "Wie sich dein Geld aufteilt (50/30/20)",
@@ -1566,7 +1628,9 @@
       "q7": "Wie groß sollte mein Notgroschen sein?",
       "a7": "Eine gängige Faustregel sind 3 bis 6 Monate an Pflichtausgaben. Peile das obere Ende an, wenn dein Haushalt nur ein Einkommen hat, dein Einkommen schwankt oder Menschen auf dich angewiesen sind. Das Tool zeigt, wie lange dein Polster jetzt reicht und wie lange es dauert, jede Stufe zu erreichen.",
       "q8": "Kann ich Rupien und andere Währungen nutzen?",
-      "a8": "Ja. Wähl oben auf der Seite dein Land, dann nutzt der Rechner dessen Währung, typische Haushaltsbeträge und Tipps für dein Land. Du kannst zwischen USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR und NGN wechseln, und Rupien-Beträge werden in Lakh und Crore angezeigt. Für andere Länder berechnen wir typische Beträge als Anteile an deinem Einkommen."
+      "a8": "Ja. Wähl oben auf der Seite dein Land, dann nutzt der Rechner dessen Währung, typische Haushaltsbeträge und Tipps für dein Land. Du kannst zwischen USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR und NGN wechseln, und Rupien-Beträge werden in Lakh und Crore angezeigt. Für andere Länder berechnen wir typische Beträge als Anteile an deinem Einkommen.",
+      "q9": "Welche Schritte muss ich ausfüllen?",
+      "a9": "Nötig sind drei Schritte: wer bei dir wohnt, dein Einkommen und deine monatlichen Rechnungen. Gesundheit und Spenden, jährliche Kosten, Kredite und Abos sowie Sparziele sind als „Freiwillig“ markiert und haben jeweils einen Button „Schritt überspringen“. „Ergebnis anzeigen“ gibt es bei jedem Schritt, du kannst also jederzeit aufhören. Rechnungen, die für deinen Haushalt nicht passen, etwa Schulgebühren ohne Kinder, werden nicht abgefragt."
     }
   },
   "dashboard": {
@@ -1596,6 +1660,20 @@
       "earnSpend": {
         "month": "Du verdienst {income} und gibst {spend} im Monat aus.",
         "year": "Du verdienst {income} und gibst {spend} im Jahr aus."
+      },
+      "household": {
+        "earnSpend": {
+          "month": "Für {who}: Du verdienst {income} und gibst {spend} im Monat aus.",
+          "year": "Für {who}: Du verdienst {income} und gibst {spend} im Jahr aus."
+        },
+        "overspend": {
+          "month": "Für {who}: Du verdienst {income}, gibst aber {spend} im Monat aus – das sind {gap} mehr, als du verdienst.",
+          "year": "Für {who}: Du verdienst {income}, gibst aber {spend} im Jahr aus – das sind {gap} mehr, als du verdienst."
+        },
+        "spendOnly": {
+          "month": "Für {who}: Du gibst {spend} im Monat für die eingetragenen Rechnungen aus.",
+          "year": "Für {who}: Du gibst {spend} im Jahr für die eingetragenen Rechnungen aus."
+        }
       }
     },
     "optimizedSub": {
@@ -1638,7 +1716,11 @@
       "typical": "Üblich: {pct} des Einkommens",
       "higher": "Höher als üblich (etwa {pct})",
       "nothingFor": "Nichts eingetragen für: {list}.",
-      "basisIncomeApprox": "Anteil an deinem Einkommen, verglichen mit einem typischen Haushalt „{profile}“ (ein grober Richtwert, weil wir für dein Land noch keine Zahlen haben)."
+      "basisIncomeApprox": "Anteil an deinem Einkommen, verglichen mit einem typischen Haushalt „{profile}“ (ein grober Richtwert, weil wir für dein Land noch keine Zahlen haben).",
+      "basisHousehold": "Anteil an deinem Einkommen, verglichen mit dem Üblichen. Die Beträge unter jedem Balken sind üblich für {who}.",
+      "typicalFor": "Üblich für deinen Haushalt: {min} bis {max}",
+      "typicalAbove": "Über den für deinen Haushalt üblichen {min} bis {max}",
+      "estimate": "(Schätzung)"
     },
     "mobile": {
       "saveYear": "Du könntest jährlich sparen",
@@ -1648,6 +1730,11 @@
       "save": "Geld, das du jeden Monat sparen könntest",
       "extra": "Was du monatlich zusätzlich sparen könntest",
       "short": "Dir fehlen jeden Monat"
+    },
+    "perPerson": {
+      "month": "{total} im Monat · {each} pro Person",
+      "year": "{total} im Jahr · {each} pro Person",
+      "each": "{each} pro Person"
     }
   },
   "common": {
@@ -1784,7 +1871,8 @@
         "other": "{count} weitere Rechnungen zeigen"
       },
       "showFewer": "Weniger Rechnungen zeigen"
-    }
+    },
+    "saveAmount": "Spar {amount}"
   },
   "goals": {
     "bucket": {

@@ -523,7 +523,8 @@
       },
       "family": {
         "title": "Comida, família e lazer",
-        "blurb": "Escola, mercado, comer fora e compras."
+        "blurb": "Escola, mercado, comer fora e compras.",
+        "blurbNoChildren": "Mercado, comer fora e compras."
       },
       "care": {
         "title": "Saúde, ajuda e doações",
@@ -544,12 +545,20 @@
       "savings": {
         "title": "Reserva de emergência",
         "blurb": "Opcional. Dinheiro que você já guardou."
+      },
+      "household": {
+        "title": "Sua casa"
       }
     },
     "fields": {
       "income": {
         "label": "Salário líquido mensal",
-        "help": "Depois dos impostos. O valor que cai na sua conta."
+        "help": "Depois dos impostos: a soma do salário líquido de todos na sua casa que têm renda.",
+        "helpEarners": {
+          "one": "Depois dos impostos: o salário líquido da {count} pessoa que tem renda.",
+          "many": "Depois dos impostos: some o salário líquido das {count} pessoas que têm renda.",
+          "other": "Depois dos impostos: some o salário líquido das {count} pessoas que têm renda."
+        }
       },
       "rent": {
         "label": "Aluguel ou financiamento"
@@ -702,14 +711,17 @@
         "one": "{amount} · {count} adicionado",
         "many": "{amount} · {count} adicionados",
         "other": "{amount} · {count} adicionados"
-      }
+      },
+      "notSet": "Ainda não informado"
     },
     "typical": {
       "nothing": "geralmente nada",
       "range": "geralmente de {min} a {max} por mês",
       "tip": "{help} Para {group}, isso é {range}{approx}.",
       "higher": "Acima do comum para {group} (geralmente até {max})",
-      "approximate": " (uma estimativa aproximada, calculada a partir da sua renda, porque ainda não temos dados do seu país)"
+      "approximate": " (uma estimativa aproximada, calculada a partir da sua renda, porque ainda não temos dados do seu país)",
+      "scaled": " (uma estimativa, ajustada ao tamanho da sua casa)",
+      "rentNote": "O aluguel depende mais do seu imóvel e da sua cidade do que do tamanho da sua casa."
     },
     "toast": {
       "removed": "{name} removido",
@@ -749,6 +761,52 @@
       "type": "Tipo",
       "need": "Conta obrigatória",
       "want": "Não essencial"
+    },
+    "household": {
+      "adults": "Adultos",
+      "adultsHint": "18 anos ou mais, incluindo você",
+      "children": "Crianças",
+      "childrenHint": "Menores de 18",
+      "earners": "Quantas pessoas têm renda?",
+      "earnersHint": "Opcional. Todos que trazem dinheiro para casa, incluindo você.",
+      "less": {
+        "adults": "Um adulto a menos",
+        "children": "Uma criança a menos",
+        "earners": "Uma pessoa com renda a menos"
+      },
+      "more": {
+        "adults": "Um adulto a mais",
+        "children": "Uma criança a mais",
+        "earners": "Uma pessoa com renda a mais"
+      },
+      "adultsCount": {
+        "one": "{count} adulto",
+        "many": "{count} adultos",
+        "other": "{count} adultos"
+      },
+      "childrenCount": {
+        "one": "{count} criança",
+        "many": "{count} crianças",
+        "other": "{count} crianças"
+      },
+      "earnersCount": {
+        "one": "{count} pessoa com renda",
+        "many": "{count} pessoas com renda",
+        "other": "{count} pessoas com renda"
+      },
+      "adultsAndChildren": "{adults} e {children}",
+      "alone": "uma pessoa que mora sozinha",
+      "of": "uma casa com {who}",
+      "styleLine_html": "Perfil do orçamento: <strong>{style}</strong>",
+      "styleChange": "Mudar",
+      "styleHide": "Ocultar",
+      "styleAuto": "Automático: {style}",
+      "styles": {
+        "alone": "Pessoa sozinha",
+        "couple": "Casal",
+        "family": "Família com filhos",
+        "shared": "Casa compartilhada ou grande"
+      }
     }
   },
   "wizard": {
@@ -759,9 +817,13 @@
     "showAllInputs": "Mostrar todos os campos",
     "hideInputs": "Ocultar campos",
     "steps": {
+      "0": {
+        "title": "Quem mora na sua casa?",
+        "sub": "Comparamos suas contas com as de casas parecidas e só perguntamos sobre as contas que se aplicam a você."
+      },
       "1": {
         "title": "Qual é a sua renda?",
-        "sub": "Seu salário líquido, depois dos impostos, mais bônus ou horas extras ao longo do ano. Você pode mudar quando quiser."
+        "sub": "A soma do salário líquido de todos que têm renda, mais bônus ou horas extras ao longo do ano. Você pode mudar quando quiser."
       },
       "2": {
         "title": "Para onde vai o seu dinheiro?",
@@ -797,13 +859,16 @@
         "title": "Algum gasto grande uma vez por ano?",
         "sub": "Festas, livros escolares, conserto do carro… Divididos ao longo do ano, eles param de te pegar de surpresa. Pule se não tiver."
       }
-    }
+    },
+    "optional": "Opcional",
+    "skipStep": "Pular esta etapa",
+    "needed_html": "<strong>Necessário:</strong> sua casa, sua renda e suas contas do mês. <strong>Opcional:</strong> saúde e doações, custos anuais, empréstimos e assinaturas, e metas. Você pode pular essas etapas."
   },
   "help": {
     "ariaLabel": "O que significa “{label}”?",
     "sheetTitle": "Ajuda",
     "text": {
-      "profile": "Escolha o lar mais parecido com o seu. Comparamos suas contas com as de casas parecidas, para que as dicas combinem com a sua vida.",
+      "profile": "Escolhido automaticamente de acordo com quem mora na sua casa. Ele define os valores típicos e as dicas que você vê. Mude só se outro perfil combinar mais com você.",
       "currency": "Muda o símbolo da moeda e os valores “típicos” com que comparamos suas contas.",
       "period": "Mostra todos os valores por mês ou por ano. Seus números continuam os mesmos; só muda a exibição.",
       "income": "O dinheiro que cai na sua conta todo mês, depois dos impostos. Use o salário líquido, não o bruto.",
@@ -1238,14 +1303,14 @@
     "wizard": {
       "stepsLabel": "Etapas",
       "steps": {
-        "income_html": "<span class=\"dot\">1</span>Sua renda",
-        "bills_html": "<span class=\"dot\">2</span>Suas contas",
-        "loans_html": "<span class=\"dot\">3</span>Empréstimos &amp; assinaturas",
-        "goals_html": "<span class=\"dot\">4</span>Suas metas",
-        "results_html": "<span class=\"dot\">5</span>Seus resultados"
+        "household_html": "<span class=\"dot\">1</span>Sua casa",
+        "income_html": "<span class=\"dot\">2</span>Sua renda",
+        "bills_html": "<span class=\"dot\">3</span>Suas contas",
+        "loans_html": "<span class=\"dot\">4</span>Empréstimos &amp; assinaturas",
+        "goals_html": "<span class=\"dot\">5</span>Suas metas",
+        "results_html": "<span class=\"dot\">6</span>Seus resultados"
       },
       "startOver": "Começar de novo",
-      "skip": "Pular para os resultados",
       "progressLabel": "Seu progresso",
       "note_html": "Com a sua renda, calculamos sua nota de saúde e o que sobra. Você pode adicioná-la depois. Toque em <strong>Próximo</strong> de novo para continuar sem ela.",
       "back": "Voltar",
@@ -1269,8 +1334,7 @@
     },
     "inputs": {
       "title": "Todos os seus números",
-      "who": "Para quem é este orçamento?",
-      "householdType": "Tipo de lar",
+      "householdType": "Perfil do orçamento",
       "profiles": {
         "single": "Solteiro que aluga na cidade",
         "suburban": "Família de 4 no subúrbio",
@@ -1508,7 +1572,9 @@
       "q7": "De quanto deve ser minha reserva de emergência?",
       "a7": "Uma referência comum é de 3 a 6 meses de contas obrigatórias. Mire no valor mais alto se a sua família tem uma só renda, ganhos que variam ou pessoas que dependem de você. A ferramenta mostra quanto tempo você já tem coberto e quanto tempo leva para chegar a cada nível.",
       "q8": "Posso usar rupias e outras moedas?",
-      "a8": "Sim. Escolha seu país no topo da página e a calculadora usa a moeda, os valores típicos das famílias e dicas locais de lá. Você pode alternar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR e NGN, e valores em rupias aparecem em lakh e crore. Para outros países, os valores típicos são calculados como partes da sua renda."
+      "a8": "Sim. Escolha seu país no topo da página e a calculadora usa a moeda, os valores típicos das famílias e dicas locais de lá. Você pode alternar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR e NGN, e valores em rupias aparecem em lakh e crore. Para outros países, os valores típicos são calculados como partes da sua renda.",
+      "q9": "Quais etapas eu preciso preencher?",
+      "a9": "Três etapas são necessárias: quem mora na sua casa, sua renda e suas contas do mês. Saúde e doações, custos anuais, empréstimos e assinaturas, e metas de economia estão marcados como Opcional e cada um tem um botão Pular esta etapa. Ver meus resultados aparece em todas as etapas, então você pode parar quando quiser. Contas que não se aplicam à sua casa, como escola quando não há crianças, não são perguntadas."
     },
     "glossary": {
       "title": "Termos de dinheiro, explicados de forma simples",
@@ -1565,7 +1631,7 @@
       "name": "SpendMath",
       "description": "Uma ferramenta de orçamento doméstico privada, que funciona no navegador, guia você pelas suas contas, sugere jeitos simples de gastar menos, dá uma nota à saúde do seu orçamento, planeja metas e a quitação de dívidas e mostra como suas economias podem crescer.",
       "featureList": [
-        "Configuração guiada passo a passo",
+        "Configuração guiada passo a passo, adaptada à sua casa",
         "Ideias de economia em linguagem simples",
         "Nota de saúde do orçamento",
         "Como seu dinheiro está dividido (50/30/20)",
@@ -1595,7 +1661,9 @@
       "q7": "De quanto deve ser minha reserva de emergência?",
       "a7": "Uma referência comum é de 3 a 6 meses de contas obrigatórias. Mire no valor mais alto se a sua família tem uma só renda, ganhos que variam ou pessoas que dependem de você. A ferramenta mostra quanto tempo você já tem coberto e quanto tempo leva para chegar a cada nível.",
       "q8": "Posso usar rupias e outras moedas?",
-      "a8": "Sim. Escolha seu país no topo da página e a calculadora usa a moeda, os valores típicos das famílias e dicas locais de lá. Você pode alternar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR e NGN, e valores em rupias aparecem em lakh e crore. Para outros países, os valores típicos são calculados como partes da sua renda."
+      "a8": "Sim. Escolha seu país no topo da página e a calculadora usa a moeda, os valores típicos das famílias e dicas locais de lá. Você pode alternar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR e NGN, e valores em rupias aparecem em lakh e crore. Para outros países, os valores típicos são calculados como partes da sua renda.",
+      "q9": "Quais etapas eu preciso preencher?",
+      "a9": "Três etapas são necessárias: quem mora na sua casa, sua renda e suas contas do mês. Saúde e doações, custos anuais, empréstimos e assinaturas, e metas de economia estão marcados como Opcional e cada um tem um botão Pular esta etapa. Ver meus resultados aparece em todas as etapas, então você pode parar quando quiser. Contas que não se aplicam à sua casa, como escola quando não há crianças, não são perguntadas."
     }
   },
   "dashboard": {
@@ -1627,6 +1695,20 @@
       "earnSpend": {
         "month": "Você ganha {income} e gasta {spend} por mês.",
         "year": "Você ganha {income} e gasta {spend} por ano."
+      },
+      "household": {
+        "earnSpend": {
+          "month": "Para {who}, você ganha {income} e gasta {spend} por mês.",
+          "year": "Para {who}, você ganha {income} e gasta {spend} por ano."
+        },
+        "overspend": {
+          "month": "Para {who}, você ganha {income}, mas gasta {spend} por mês, ou seja, {gap} a mais do que ganha.",
+          "year": "Para {who}, você ganha {income}, mas gasta {spend} por ano, ou seja, {gap} a mais do que ganha."
+        },
+        "spendOnly": {
+          "month": "Para {who}, você gasta {spend} por mês com as contas que informou.",
+          "year": "Para {who}, você gasta {spend} por ano com as contas que informou."
+        }
       }
     },
     "optimizedSub": {
@@ -1669,7 +1751,11 @@
       "typical": "Típico: {pct} da renda",
       "higher": "Acima do típico (cerca de {pct})",
       "nothingFor": "Nada informado para: {list}.",
-      "basisIncomeApprox": "Parte da sua renda, comparada com o perfil típico: {profile} (uma estimativa aproximada, já que ainda não temos dados do seu país)."
+      "basisIncomeApprox": "Parte da sua renda, comparada com o perfil típico: {profile} (uma estimativa aproximada, já que ainda não temos dados do seu país).",
+      "basisHousehold": "Parte da sua renda, comparada com o típico. Os valores abaixo de cada barra são os típicos para {who}.",
+      "typicalFor": "Normal para sua casa: de {min} a {max}",
+      "typicalAbove": "Acima do normal para sua casa ({min} a {max})",
+      "estimate": "(estimativa)"
     },
     "mobile": {
       "saveYear": "Você poderia economizar por ano",
@@ -1679,6 +1765,11 @@
       "save": "Dinheiro que você poderia economizar por mês",
       "extra": "Quanto você poderia economizar a mais por mês",
       "short": "Quanto falta por mês"
+    },
+    "perPerson": {
+      "month": "{total} por mês · {each} por pessoa",
+      "year": "{total} por ano · {each} por pessoa",
+      "each": "{each} por pessoa"
     }
   },
   "common": {
@@ -1816,7 +1907,8 @@
         "other": "Mostrar mais {count} contas"
       },
       "showFewer": "Mostrar menos contas"
-    }
+    },
+    "saveAmount": "Economize {amount}"
   },
   "goals": {
     "bucket": {

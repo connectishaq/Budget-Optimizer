@@ -10,6 +10,7 @@ import { SUB_KINDS } from './engine/subscriptions.js';
 import { t } from './i18n/index.js';
 import { countryData, RETURN_KINDS } from './engine/countries.js';
 import { isCountry, countryForCurrency } from './i18n/countries.js';
+import { normalizeHousehold } from './engine/household.js';
 
 const STORAGE_KEY = 'hbo:v3';
 const THEME_KEY = 'hbo:theme';
@@ -60,11 +61,16 @@ export function defaultState() {
     allocation: { preset: 'even', ...pick(ALLOCATION_PRESETS.even) },
     // Answer to "Do you own your home or live rent-free?" (null = not asked/answered)
     housingFree: null,
+    // Who lives in the home: { adults, children, earners (null = not said) }.
+    // null = unknown (budgets saved before the question existed): typical
+    // amounts then come from the household type alone, as before.
+    household: null,
     // Payday plan: which day pay arrives ('last' = last day of the month) and
     // the steps ticked off; ticks only count for the month they were made in
     payday: { day: 1, month: '', done: {} },
-    // mode: 'wizard' (guided steps) | 'results'; step 1–4 and sub-page inside step 2
-    ui: { collapsed: {}, sample: false, mode: 'wizard', step: 1, sub: 0, showAll: false }
+    // mode: 'wizard' (guided steps) | 'results'; step 0 (household) to 4 and
+    // sub-page inside step 2. Steps 1–4 kept their numbers when step 0 was added.
+    ui: { collapsed: {}, sample: false, mode: 'wizard', step: 0, sub: 0, showAll: false }
   };
 }
 
@@ -155,10 +161,11 @@ export function normalizeState(raw) {
     }
   }
   if (raw.housingFree === true || raw.housingFree === false) s.housingFree = raw.housingFree;
+  s.household = normalizeHousehold(raw.household);
   if (isObj(raw.ui)) {
     s.ui.sample = !!raw.ui.sample;
     s.ui.mode = raw.ui.mode === 'results' ? 'results' : 'wizard';
-    s.ui.step = Math.round(n(raw.ui.step, 1, 4)) || 1;
+    s.ui.step = raw.ui.step == null ? 0 : Math.round(n(raw.ui.step, 0, 4));
     s.ui.sub = Math.round(n(raw.ui.sub, 0, 5));
     s.ui.showAll = !!raw.ui.showAll;
   }

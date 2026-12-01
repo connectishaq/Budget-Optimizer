@@ -9,6 +9,7 @@ import { $, esc, icon, setText, setHTML, setAttr, setMoney, animateNumber } from
 import { t } from '../i18n/index.js';
 import { withSign } from '../utils/format.js';
 import { canSave } from '../engine/calculate.js';
+import { householdPhrase, householdSize, perPerson, fieldsNotApplying } from '../engine/household.js';
 
 // Validated categorical palette (needs / wants / savings); legend text carries identity too
 const SPLIT_COLORS = { needs: '#475569', wants: '#d97706', savings: '#047857' };
@@ -21,8 +22,11 @@ const CATEGORY_ICON = { housing: 'home', utilities: 'bolt', transport: 'car', fa
 // Same cut-offs as the score labels: 60+ Good/Excellent, 40–59 Okay, under 40 Needs attention
 const toneFor = (ratio) => (ratio >= 0.6 ? TONE.good : ratio >= 0.4 ? TONE.look : TONE.bad);
 
-/** "You earn X and spend Y. By following 2 easy tips, you could save an extra Z every month." */
-export function plainSummary(result, view) {
+/**
+ * "You earn X and spend Y. By following 2 easy tips, you could save an extra Z every month."
+ * With a known `household`: "For a household of 8 adults, you earn X and spend Y…"
+ */
+export function plainSummary(result, view, household = null) {
   const { income, spend } = result.totals;
   const committed = result.plan.filter((p) => p.committed && p.kind === 'cash' && p.monthly > 0);
   // Switched-on spending limits are part of the plan too
@@ -35,9 +39,11 @@ export function plainSummary(result, view) {
   const save = n
     ? t(`dashboard.summary.save.${per}`, { tips, amount: view.s(result.savings) })
     : income > spend ? t('dashboard.summary.noTipsLeft', { left: view.m(income - spend) }) : t('dashboard.summary.noTips');
-  if (!(income > 0)) return `${t(`dashboard.summary.spendOnly.${per}`, { spend: view.m(spend) })} ${save}`;
-  if (spend > income) return `${t(`dashboard.summary.overspend.${per}`, { income: view.m(income), spend: view.m(spend), gap: view.m(spend - income) })} ${save}`;
-  return `${t(`dashboard.summary.earnSpend.${per}`, { income: view.m(income), spend: view.m(spend) })} ${save}`;
+  const base = household ? 'dashboard.summary.household' : 'dashboard.summary';
+  const who = household ? householdPhrase(household) : '';
+  if (!(income > 0)) return `${t(`${base}.spendOnly.${per}`, { spend: view.m(spend), who })} ${save}`;
+  if (spend > income) return `${t(`${base}.overspend.${per}`, { income: view.m(income), spend: view.m(spend), gap: view.m(spend - income), who })} ${save}`;
+  return `${t(`${base}.earnSpend.${per}`, { income: view.m(income), spend: view.m(spend), who })} ${save}`;
 }
 
 /** The headline label: money you could save, extra from ideas (no income yet), or how much you're short. */
@@ -47,7 +53,14 @@ function canSaveLabel(result) {
   return amount < 0 ? t('dashboard.headline.short') : t('dashboard.headline.save');
 }
 
-function renderSummary(result, view) {
+/** "$4,800 a month · $1,200 per person" (empty while the household isn't known, or for one person). */
+function perPersonLine(amount, household, view) {
+  const each = perPerson(amount, household);
+  if (each == null || !(amount > 0) || householdSize(household) < 2) return '';
+  return t(`dashboard.perPerson.${view.f === 12 ? 'year' : 'month'}`, { total: view.m(amount), each: view.m(each) });
+}
+
+function renderSummary(state, result, view) {
   const { totals, savings, optimized } = result;
   // The headline is what's left after bills plus the ideas' savings (the receipt's
   // "Left with your plan"), so a budget that already works never shows a bare 0
@@ -66,7 +79,13 @@ function renderSummary(result, view) {
   renderReceipt(result, view);
   $('interestNote').hidden = !(result.interestAvoided > 0);
   if (result.interestAvoided > 0) setHTML($('interestAmount'), `${view.tag(view.s(result.interestAvoided), result.interestAvoided * view.f)}${view.per}`);
-  setText($('plainSummary'), plainSummary(result, view));
+  setText($('plainSummary'), plainSummary(result, view, state.household));
+  // Per-person amounts next to the totals, for a known household
+  const h = state.household;
+  setText($('sumCurrentSub'), perPersonLine(totals.spend, h, view));
+  const each = (n) => (householdSize(h) > 1 && n > 0 ? t('dashboard.perPerson.each', { each: view.m(perPerson(n, h)) }) : '');
+  setText($('rcIncomeEach'), each(totals.income));
+  setText($('rcBillsEach'), each(totals.spend));
 }
 
 /**
@@ -219,11 +238,15 @@ function renderSplit(result, view) {
 function renderCategories(state, result, view) {
   const { categories, income, spend } = result.totals;
   const denom = income > 0 ? income : spend || 1;
-  const B = benchmarkFor(state.country, state.profile, income);
+  const h = state.household;
+  const B = benchmarkFor(state.country, state.profile, income, h);
   $('categoryLegend').hidden = !(income > 0);
-  setText($('categoryBasis'), income > 0
+  const basis = income > 0
     ? t(B.approximate ? 'dashboard.categories.basisIncomeApprox' : 'dashboard.categories.basisIncome', { profile: PROFILES[state.profile].name })
-    : t('dashboard.categories.basisSpend'));
+    : t('dashboard.categories.basisSpend');
+  // A known household also gets typical amounts for its own size, per category
+  setText($('categoryBasis'), h && income > 0 ? t('dashboard.categories.basisHousehold', { who: householdPhrase(h) }) : basis);
+  const typical = h ? typicalByCategory(state, B, categories) : {};
   // Biggest first; empty categories go in one line at the end instead of a row each
   const used = categories.filter((c) => c.amount > 0).sort((a, b) => b.amount - a.amount);
   const unused = categories.filter((c) => !(c.amount > 0));
@@ -231,16 +254,45 @@ function renderCategories(state, result, view) {
   setHTML($('categoryBars'), used.map((c) => {
     const share = c.amount / denom;
     const over = income > 0 && c.over;
+    const usual = typical[c.key];
+    const above = usual && usual.max > 0 && c.amount > usual.max;
+    const usualNote = usual
+      ? t(above ? 'dashboard.categories.typicalAbove' : 'dashboard.categories.typicalFor', { min: view.m(usual.min), max: view.m(usual.max) })
+        + (usual.estimate ? ` ${t('dashboard.categories.estimate')}` : '')
+        // Housing isn't scaled to the household, so say why
+        + (c.key === 'housing' ? `. ${t('inputs.typical.rentNote')}` : '')
+      : '';
+    const incomeNote = over ? t('dashboard.categories.higher', { pct: pct(c.benchmark) }) : '';
     return `<li>${meterRow({
       lead: `${icon(CATEGORY_ICON[c.key], 'icon-sm shrink-0 text-slate-400')}<span class="truncate">${esc(c.label)}</span>`,
       value: `<span class="font-semibold text-slate-900 dark:text-white">${view.tag(view.m(c.amount), c.amount * view.f)}</span> <span class="muted">· ${pct(share)}</span>`,
       fill: (share / maxShare) * 100, fillClass: over ? 'bg-amber-500' : 'bg-slate-500 dark:bg-slate-400',
       marker: income > 0 ? (c.benchmark / maxShare) * 100 : null, markerTitle: t('dashboard.categories.typical', { pct: pct(c.benchmark) }),
-      note: over ? t('dashboard.categories.higher', { pct: pct(c.benchmark) }) : '', noteClass: 'text-amber-700 dark:text-amber-400'
+      note: [incomeNote, usualNote].filter(Boolean).map(esc).join(' · '),
+      noteClass: over || above ? 'text-amber-700 dark:text-amber-400' : 'muted'
     })}</li>`;
   }).join(''));
   $('categoryEmpty').hidden = !unused.length;
   setText($('categoryEmpty'), unused.length ? t('dashboard.categories.nothingFor', { list: unused.map((c) => c.label).join(', ') }) : '');
+}
+
+/**
+ * Typical monthly amount for each bill category for this household: the sum
+ * of its bills' typical ranges (scaled to the household), leaving out bills
+ * that don't apply. `estimate` when any part was scaled without official figures.
+ */
+function typicalByCategory(state, B, categories) {
+  const skip = new Set(fieldsNotApplying(state));
+  const out = {};
+  for (const c of categories) {
+    if (!c.fields) continue;
+    const fields = c.fields.filter((f) => !skip.has(f) && B.ranges[f]);
+    if (!fields.length) continue;
+    const min = fields.reduce((a, f) => a + B.ranges[f][0], 0);
+    const max = fields.reduce((a, f) => a + B.ranges[f][1], 0);
+    if (max > 0) out[c.key] = { min, max, estimate: B.approximate || fields.some((f) => B.estimates.has(f)) };
+  }
+  return out;
 }
 
 function renderMobileBar(state, result, view) {
@@ -260,7 +312,7 @@ export function renderDashboard(state, result, view) {
   // build (scripts/prerender-locales.mjs, fillFigures); real figures replace them
   document.querySelectorAll('[data-example-badge]').forEach((el) => el.remove());
   renderBanners(state, result, view);
-  renderSummary(result, view);
+  renderSummary(state, result, view);
   renderHealth(result);
   renderSplit(result, view);
   renderCategories(state, result, view);

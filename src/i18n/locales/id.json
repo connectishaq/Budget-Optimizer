@@ -505,7 +505,8 @@
       },
       "family": {
         "title": "Makan, keluarga & hiburan",
-        "blurb": "Sekolah, belanja dapur, makan di luar, dan belanja."
+        "blurb": "Sekolah, belanja dapur, makan di luar, dan belanja.",
+        "blurbNoChildren": "Belanja dapur, makan di luar, dan belanja."
       },
       "care": {
         "title": "Kesehatan, bantuan & sedekah",
@@ -526,12 +527,18 @@
       "savings": {
         "title": "Dana darurat",
         "blurb": "Opsional. Uang yang sudah disisihkan."
+      },
+      "household": {
+        "title": "Rumah tangga Anda"
       }
     },
     "fields": {
       "income": {
         "label": "Gaji bersih bulanan",
-        "help": "Setelah pajak. Jumlah yang masuk ke rekening Anda."
+        "help": "Setelah pajak: gabungan gaji bersih semua orang di rumah Anda yang berpenghasilan.",
+        "helpEarners": {
+          "other": "Setelah pajak: jumlahkan gaji bersih {count} orang yang berpenghasilan."
+        }
       },
       "rent": {
         "label": "Sewa atau cicilan KPR"
@@ -682,14 +689,17 @@
       "saved": "{amount} tersimpan",
       "added": {
         "other": "{amount} · {count} ditambahkan"
-      }
+      },
+      "notSet": "Belum diisi"
     },
     "typical": {
       "nothing": "biasanya tidak ada",
       "range": "biasanya {min} sampai {max} per bulan",
       "tip": "{help} Untuk {group}, angka ini {range}{approx}.",
       "higher": "Lebih tinggi dari biasanya untuk {group} (umumnya hingga {max})",
-      "approximate": " (perkiraan kasar, dihitung dari penghasilan Anda karena kami belum punya data untuk negara Anda)"
+      "approximate": " (perkiraan kasar, dihitung dari penghasilan Anda karena kami belum punya data untuk negara Anda)",
+      "scaled": " (perkiraan, disesuaikan dengan jumlah anggota rumah tangga Anda)",
+      "rentNote": "Sewa rumah lebih bergantung pada rumah dan kota Anda daripada jumlah anggota rumah tangga."
     },
     "toast": {
       "removed": "{name} dihapus",
@@ -729,6 +739,46 @@
       "type": "Jenis",
       "need": "Tagihan wajib",
       "want": "Keinginan"
+    },
+    "household": {
+      "adults": "Orang dewasa",
+      "adultsHint": "Usia 18 tahun ke atas, termasuk Anda",
+      "children": "Anak-anak",
+      "childrenHint": "Di bawah 18 tahun",
+      "earners": "Berapa orang yang berpenghasilan?",
+      "earnersHint": "Opsional. Semua yang membawa uang ke rumah, termasuk Anda.",
+      "less": {
+        "adults": "Kurangi satu orang dewasa",
+        "children": "Kurangi satu anak",
+        "earners": "Kurangi satu orang berpenghasilan"
+      },
+      "more": {
+        "adults": "Tambah satu orang dewasa",
+        "children": "Tambah satu anak",
+        "earners": "Tambah satu orang berpenghasilan"
+      },
+      "adultsCount": {
+        "other": "{count} orang dewasa"
+      },
+      "childrenCount": {
+        "other": "{count} anak"
+      },
+      "earnersCount": {
+        "other": "{count} orang berpenghasilan"
+      },
+      "adultsAndChildren": "{adults} dan {children}",
+      "alone": "orang yang tinggal sendiri",
+      "of": "rumah tangga berisi {who}",
+      "styleLine_html": "Gaya anggaran: <strong>{style}</strong>",
+      "styleChange": "Ubah",
+      "styleHide": "Sembunyikan",
+      "styleAuto": "Otomatis: {style}",
+      "styles": {
+        "alone": "Tinggal sendiri",
+        "couple": "Pasangan",
+        "family": "Keluarga dengan anak",
+        "shared": "Rumah bersama atau rumah tangga besar"
+      }
     }
   },
   "wizard": {
@@ -739,9 +789,13 @@
     "showAllInputs": "Tampilkan semua isian",
     "hideInputs": "Sembunyikan isian",
     "steps": {
+      "0": {
+        "title": "Siapa saja yang tinggal di rumah Anda?",
+        "sub": "Kami membandingkan tagihan Anda dengan rumah tangga serupa dan hanya menanyakan tagihan yang sesuai untuk Anda."
+      },
       "1": {
         "title": "Berapa penghasilan Anda?",
-        "sub": "Gaji bersih setelah pajak, ditambah bonus atau lembur selama setahun. Anda bisa mengubahnya kapan saja."
+        "sub": "Gabungan gaji bersih semua yang berpenghasilan setelah pajak, ditambah bonus atau lembur selama setahun. Anda bisa mengubahnya kapan saja."
       },
       "2": {
         "title": "Ke mana uang Anda pergi?",
@@ -777,13 +831,16 @@
         "title": "Ada biaya besar setahun sekali?",
         "sub": "Hari raya, buku sekolah, perbaikan mobil… Jika dibagi sepanjang tahun, biaya ini tidak lagi bikin kaget. Lewati jika tidak ada."
       }
-    }
+    },
+    "optional": "Opsional",
+    "skipStep": "Lewati langkah ini",
+    "needed_html": "<strong>Wajib:</strong> rumah tangga, penghasilan, dan tagihan bulanan Anda. <strong>Opsional:</strong> kesehatan dan sedekah, biaya tahunan, pinjaman dan langganan, serta tujuan. Anda bisa melewatinya."
   },
   "help": {
     "ariaLabel": "Apa arti “{label}”?",
     "sheetTitle": "Bantuan",
     "text": {
-      "profile": "Pilih rumah tangga yang paling mirip dengan Anda. Kami membandingkan tagihan Anda dengan rumah tangga serupa, jadi tipsnya sesuai dengan hidup Anda.",
+      "profile": "Dipilih otomatis dari siapa saja yang tinggal di rumah Anda. Gaya ini menentukan jumlah umum dan tips yang Anda lihat. Ubah hanya jika gaya lain lebih cocok.",
       "currency": "Mengubah simbol mata uang dan angka “umum” yang kami bandingkan dengan tagihan Anda.",
       "period": "Tampilkan semua angka per bulan atau per tahun. Angka Anda tetap sama; hanya tampilannya yang berubah.",
       "income": "Uang yang masuk ke rekening Anda tiap bulan setelah pajak. Pakai gaji bersih, bukan gaji kotor sebelum pajak.",
@@ -1180,14 +1237,14 @@
     "wizard": {
       "stepsLabel": "Langkah",
       "steps": {
-        "income_html": "<span class=\"dot\">1</span>Penghasilan Anda",
-        "bills_html": "<span class=\"dot\">2</span>Tagihan Anda",
-        "loans_html": "<span class=\"dot\">3</span>Pinjaman &amp; langganan",
-        "goals_html": "<span class=\"dot\">4</span>Tujuan Anda",
-        "results_html": "<span class=\"dot\">5</span>Hasil Anda"
+        "household_html": "<span class=\"dot\">1</span>Rumah tangga Anda",
+        "income_html": "<span class=\"dot\">2</span>Penghasilan Anda",
+        "bills_html": "<span class=\"dot\">3</span>Tagihan Anda",
+        "loans_html": "<span class=\"dot\">4</span>Pinjaman &amp; langganan",
+        "goals_html": "<span class=\"dot\">5</span>Tujuan Anda",
+        "results_html": "<span class=\"dot\">6</span>Hasil Anda"
       },
       "startOver": "Mulai dari awal",
-      "skip": "Langsung ke hasil",
       "progressLabel": "Kemajuan Anda",
       "note_html": "Dengan penghasilan Anda, kami bisa menghitung skor kesehatan dan sisa uang Anda. Anda bisa mengisinya nanti. Tekan <strong>Lanjut</strong> sekali lagi untuk meneruskan tanpa penghasilan.",
       "back": "Kembali",
@@ -1211,8 +1268,7 @@
     },
     "inputs": {
       "title": "Semua angka Anda",
-      "who": "Untuk siapa anggaran ini?",
-      "householdType": "Jenis rumah tangga",
+      "householdType": "Gaya anggaran",
       "profiles": {
         "single": "Lajang Penyewa di Kota",
         "suburban": "Keluarga Pinggiran Kota (4 Orang)",
@@ -1450,7 +1506,9 @@
       "q7": "Seberapa besar dana darurat saya sebaiknya?",
       "a7": "Panduan umumnya 3 sampai 6 bulan tagihan wajib. Targetkan angka yang lebih tinggi jika rumah tangga Anda hanya punya satu penghasilan, penghasilan yang berubah-ubah, atau ada orang yang bergantung pada Anda. Alat ini menunjukkan berapa lama dana Anda cukup sekarang dan berapa lama untuk mencapai setiap tingkat.",
       "q8": "Bisakah saya memakai rupee dan mata uang lain?",
-      "a8": "Ya. Pilih negara Anda di bagian atas halaman, dan kalkulator akan memakai mata uang, jumlah pengeluaran rumah tangga yang umum, serta tips lokal negara itu. Anda bisa beralih antara USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR, dan NGN, dan jumlah dalam rupee ditampilkan dalam lakh dan crore. Untuk negara lain, jumlah yang umum dihitung sebagai porsi dari penghasilan Anda."
+      "a8": "Ya. Pilih negara Anda di bagian atas halaman, dan kalkulator akan memakai mata uang, jumlah pengeluaran rumah tangga yang umum, serta tips lokal negara itu. Anda bisa beralih antara USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR, dan NGN, dan jumlah dalam rupee ditampilkan dalam lakh dan crore. Untuk negara lain, jumlah yang umum dihitung sebagai porsi dari penghasilan Anda.",
+      "q9": "Langkah mana saja yang harus saya isi?",
+      "a9": "Ada tiga langkah wajib: siapa yang tinggal di rumah Anda, penghasilan, dan tagihan bulanan. Kesehatan dan sedekah, biaya tahunan, pinjaman dan langganan, serta tujuan tabungan ditandai Opsional dan masing-masing punya tombol Lewati langkah ini. Lihat hasil saya ada di setiap langkah, jadi Anda bisa berhenti kapan saja. Tagihan yang tidak sesuai untuk rumah tangga Anda, misalnya biaya sekolah jika tidak ada anak, tidak ditanyakan."
     },
     "glossary": {
       "title": "Istilah keuangan, dijelaskan dengan sederhana",
@@ -1507,7 +1565,7 @@
       "name": "SpendMath",
       "description": "Alat anggaran rumah tangga yang pribadi dan berjalan di browser, yang memandu Anda mengisi tagihan, menyarankan cara mudah untuk berhemat, memberi skor kesehatan anggaran, merencanakan target dan pelunasan utang, serta menunjukkan bagaimana tabungan bisa bertumbuh.",
       "featureList": [
-        "Pengisian terpandu langkah demi langkah",
+        "Pengisian terpandu langkah demi langkah yang sesuai dengan rumah tangga Anda",
         "Ide hemat dengan bahasa sederhana",
         "Skor kesehatan anggaran",
         "Pembagian uang Anda (50/30/20)",
@@ -1537,7 +1595,9 @@
       "q7": "Seberapa besar dana darurat saya sebaiknya?",
       "a7": "Panduan umumnya 3 sampai 6 bulan tagihan wajib. Targetkan angka yang lebih tinggi jika rumah tangga Anda hanya punya satu penghasilan, penghasilan yang berubah-ubah, atau ada orang yang bergantung pada Anda. Alat ini menunjukkan berapa lama dana Anda cukup sekarang dan berapa lama untuk mencapai setiap tingkat.",
       "q8": "Bisakah saya memakai rupee dan mata uang lain?",
-      "a8": "Ya. Pilih negara Anda di bagian atas halaman, dan kalkulator akan memakai mata uang, jumlah pengeluaran rumah tangga yang umum, serta tips lokal negara itu. Anda bisa beralih antara USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR, dan NGN, dan jumlah dalam rupee ditampilkan dalam lakh dan crore. Untuk negara lain, jumlah yang umum dihitung sebagai porsi dari penghasilan Anda."
+      "a8": "Ya. Pilih negara Anda di bagian atas halaman, dan kalkulator akan memakai mata uang, jumlah pengeluaran rumah tangga yang umum, serta tips lokal negara itu. Anda bisa beralih antara USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR, dan NGN, dan jumlah dalam rupee ditampilkan dalam lakh dan crore. Untuk negara lain, jumlah yang umum dihitung sebagai porsi dari penghasilan Anda.",
+      "q9": "Langkah mana saja yang harus saya isi?",
+      "a9": "Ada tiga langkah wajib: siapa yang tinggal di rumah Anda, penghasilan, dan tagihan bulanan. Kesehatan dan sedekah, biaya tahunan, pinjaman dan langganan, serta tujuan tabungan ditandai Opsional dan masing-masing punya tombol Lewati langkah ini. Lihat hasil saya ada di setiap langkah, jadi Anda bisa berhenti kapan saja. Tagihan yang tidak sesuai untuk rumah tangga Anda, misalnya biaya sekolah jika tidak ada anak, tidak ditanyakan."
     }
   },
   "dashboard": {
@@ -1565,6 +1625,20 @@
       "earnSpend": {
         "month": "Penghasilan Anda {income} dan pengeluaran Anda {spend} per bulan.",
         "year": "Penghasilan Anda {income} dan pengeluaran Anda {spend} per tahun."
+      },
+      "household": {
+        "earnSpend": {
+          "month": "Untuk {who}, penghasilan Anda {income} dan pengeluaran Anda {spend} per bulan.",
+          "year": "Untuk {who}, penghasilan Anda {income} dan pengeluaran Anda {spend} per tahun."
+        },
+        "overspend": {
+          "month": "Untuk {who}, penghasilan Anda {income} tetapi pengeluaran Anda {spend} per bulan, {gap} lebih besar dari penghasilan.",
+          "year": "Untuk {who}, penghasilan Anda {income} tetapi pengeluaran Anda {spend} per tahun, {gap} lebih besar dari penghasilan."
+        },
+        "spendOnly": {
+          "month": "Untuk {who}, Anda mengeluarkan {spend} per bulan untuk tagihan yang Anda isi.",
+          "year": "Untuk {who}, Anda mengeluarkan {spend} per tahun untuk tagihan yang Anda isi."
+        }
       }
     },
     "optimizedSub": {
@@ -1607,7 +1681,11 @@
       "typical": "Umumnya: {pct} dari penghasilan",
       "higher": "Lebih tinggi dari umumnya (sekitar {pct})",
       "nothingFor": "Belum diisi: {list}.",
-      "basisIncomeApprox": "Porsi dari penghasilan Anda, dibandingkan dengan {profile} pada umumnya (perkiraan kasar, karena kami belum punya data untuk negara Anda)."
+      "basisIncomeApprox": "Porsi dari penghasilan Anda, dibandingkan dengan {profile} pada umumnya (perkiraan kasar, karena kami belum punya data untuk negara Anda).",
+      "basisHousehold": "Porsi dari penghasilan Anda, dibandingkan dengan yang umum. Jumlah di bawah setiap batang adalah yang umum untuk {who}.",
+      "typicalFor": "Umumnya {min} sampai {max} untuk rumah tangga Anda",
+      "typicalAbove": "Di atas umumnya untuk rumah tangga Anda ({min} sampai {max})",
+      "estimate": "(perkiraan)"
     },
     "mobile": {
       "saveYear": "Anda bisa menghemat tiap tahun",
@@ -1617,6 +1695,11 @@
       "save": "Uang yang bisa Anda hemat tiap bulan",
       "extra": "Tambahan yang bisa Anda hemat tiap bulan",
       "short": "Kekurangan Anda tiap bulan"
+    },
+    "perPerson": {
+      "month": "{total} per bulan · {each} per orang",
+      "year": "{total} per tahun · {each} per orang",
+      "each": "{each} per orang"
     }
   },
   "common": {
@@ -1751,7 +1834,8 @@
         "other": "Tampilkan {count} tagihan lagi"
       },
       "showFewer": "Tampilkan lebih sedikit tagihan"
-    }
+    },
+    "saveAmount": "Hemat {amount}"
   },
   "goals": {
     "bucket": {

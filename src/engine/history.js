@@ -46,13 +46,15 @@ export function monthLabel(key, { long = false, monthOnly = false } = {}) {
 
 // ---------------- Entries ----------------
 // country: the local bills in `local` belong to it; payFrequency: how income is shown
-const INPUT_KEYS = ['country', 'payFrequency', 'values', 'local', 'custom', 'extras', 'debts', 'subscriptions', 'yearly', 'goals', 'housingFree'];
+const INPUT_KEYS = ['country', 'payFrequency', 'values', 'local', 'custom', 'extras', 'debts', 'subscriptions', 'yearly', 'goals', 'housingFree', 'household'];
 
 /** Everything about one month: all inputs, the plan, and the results at the time. */
 export function makeEntry(state, result = computeBudget(state), now = new Date(), month = monthKey(now)) {
   const t = result.totals;
   const inputs = {};
   for (const k of INPUT_KEYS) inputs[k] = JSON.parse(JSON.stringify(state[k] ?? null));
+  // Not known yet: loading this month later keeps whatever household the form has
+  if (inputs.household == null) delete inputs.household;
   inputs.plan = { committed: { ...(state.plan?.committed || {}) }, pct: { ...(state.plan?.pct || {}) } };
   return {
     month,
@@ -116,6 +118,7 @@ export function normalizeEntry(raw) {
     // Months saved before these existed keep whatever the form uses now
     if (raw.inputs.country == null) delete entry.inputs.country;
     if (raw.inputs.payFrequency == null) delete entry.inputs.payFrequency;
+    if (raw.inputs.household == null) delete entry.inputs.household;
   }
   return entry;
 }

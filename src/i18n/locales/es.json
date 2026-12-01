@@ -523,7 +523,8 @@
       },
       "family": {
         "title": "Comida, familia y ocio",
-        "blurb": "Colegio, supermercado, comer fuera y compras."
+        "blurb": "Colegio, supermercado, comer fuera y compras.",
+        "blurbNoChildren": "Supermercado, comer fuera y compras."
       },
       "care": {
         "title": "Salud, ayuda y donativos",
@@ -544,12 +545,20 @@
       "savings": {
         "title": "Ahorros de emergencia",
         "blurb": "Opcional. Dinero que ya tienes apartado."
+      },
+      "household": {
+        "title": "Tu hogar"
       }
     },
     "fields": {
       "income": {
         "label": "Sueldo neto mensual",
-        "help": "Después de impuestos. Lo que llega a tu cuenta del banco."
+        "help": "Después de impuestos: el sueldo neto de todas las personas de tu hogar que tienen ingresos, sumado.",
+        "helpEarners": {
+          "one": "Después de impuestos: el sueldo neto de la {count} persona que tiene ingresos.",
+          "many": "Después de impuestos: suma el sueldo neto de las {count} personas que tienen ingresos.",
+          "other": "Después de impuestos: suma el sueldo neto de las {count} personas que tienen ingresos."
+        }
       },
       "rent": {
         "label": "Alquiler o hipoteca"
@@ -702,14 +711,17 @@
         "one": "{amount} · {count} añadido",
         "many": "{amount} · {count} añadidos",
         "other": "{amount} · {count} añadidos"
-      }
+      },
+      "notSet": "Sin indicar"
     },
     "typical": {
       "nothing": "normalmente nada",
       "range": "normalmente entre {min} y {max} al mes",
       "tip": "{help} Para {group}, esto es {range}{approx}.",
       "higher": "Más de lo habitual para {group} (normalmente hasta {max})",
-      "approximate": " (una referencia aproximada, calculada a partir de tus ingresos porque aún no tenemos datos de tu país)"
+      "approximate": " (una referencia aproximada, calculada a partir de tus ingresos porque aún no tenemos datos de tu país)",
+      "scaled": " (una estimación, ajustada al tamaño de tu hogar)",
+      "rentNote": "El alquiler depende más de tu vivienda y tu ciudad que del tamaño de tu hogar."
     },
     "toast": {
       "removed": "Se ha quitado {name}",
@@ -749,6 +761,52 @@
       "type": "Tipo",
       "need": "Factura obligatoria",
       "want": "Capricho"
+    },
+    "household": {
+      "adults": "Adultos",
+      "adultsHint": "De 18 años o más, incluido tú",
+      "children": "Niños",
+      "childrenHint": "Menores de 18",
+      "earners": "¿Cuántas personas tienen ingresos?",
+      "earnersHint": "Opcional. Todas las que aportan dinero, incluido tú.",
+      "less": {
+        "adults": "Un adulto menos",
+        "children": "Un niño menos",
+        "earners": "Una persona con ingresos menos"
+      },
+      "more": {
+        "adults": "Un adulto más",
+        "children": "Un niño más",
+        "earners": "Una persona con ingresos más"
+      },
+      "adultsCount": {
+        "one": "{count} adulto",
+        "many": "{count} adultos",
+        "other": "{count} adultos"
+      },
+      "childrenCount": {
+        "one": "{count} niño",
+        "many": "{count} niños",
+        "other": "{count} niños"
+      },
+      "earnersCount": {
+        "one": "{count} persona con ingresos",
+        "many": "{count} personas con ingresos",
+        "other": "{count} personas con ingresos"
+      },
+      "adultsAndChildren": "{adults} y {children}",
+      "alone": "una persona que vive sola",
+      "of": "un hogar de {who}",
+      "styleLine_html": "Tipo de presupuesto: <strong>{style}</strong>",
+      "styleChange": "Cambiar",
+      "styleHide": "Ocultar",
+      "styleAuto": "Automático: {style}",
+      "styles": {
+        "alone": "Persona sola",
+        "couple": "Pareja",
+        "family": "Familia con hijos",
+        "shared": "Hogar compartido o numeroso"
+      }
     }
   },
   "wizard": {
@@ -759,9 +817,13 @@
     "showAllInputs": "Mostrar todos los datos",
     "hideInputs": "Ocultar datos",
     "steps": {
+      "0": {
+        "title": "¿Quién vive en tu casa?",
+        "sub": "Comparamos tus facturas con hogares parecidos y solo te preguntamos por las que te corresponden."
+      },
       "1": {
         "title": "¿Cuáles son tus ingresos?",
-        "sub": "Tu sueldo neto después de impuestos, más las pagas extra u horas extra del año. Puedes cambiarlo cuando quieras."
+        "sub": "El sueldo neto de todas las personas que tienen ingresos, sumado, más las pagas extra u horas extra del año. Puedes cambiarlo cuando quieras."
       },
       "2": {
         "title": "¿En qué se va tu dinero?",
@@ -797,13 +859,16 @@
         "title": "¿Tienes gastos grandes una vez al año?",
         "sub": "Fiestas, libros del colegio, reparaciones del coche… Si los repartes a lo largo del año, dejan de tomarte por sorpresa. Sáltalo si no tienes."
       }
-    }
+    },
+    "optional": "Opcional",
+    "skipStep": "Saltar este paso",
+    "needed_html": "<strong>Necesario:</strong> tu hogar, tus ingresos y tus facturas del mes. <strong>Opcional:</strong> salud y donativos, gastos de una vez al año, préstamos y suscripciones, y metas. Puedes saltarte esos pasos."
   },
   "help": {
     "ariaLabel": "¿Qué significa «{label}»?",
     "sheetTitle": "Ayuda",
     "text": {
-      "profile": "Elige el hogar que más se parezca al tuyo. Comparamos tus facturas con hogares parecidos para que los consejos encajen con tu vida.",
+      "profile": "Se elige solo según quién vive en tu casa. Decide qué cantidades típicas y consejos ves. Cámbialo solo si otro tipo encaja mejor contigo.",
       "currency": "Cambia el símbolo de la moneda y las cantidades «habituales» con las que comparamos tus facturas.",
       "period": "Muestra todas las cantidades al mes o al año. Tus números no cambian; solo cambia cómo se ven.",
       "income": "El dinero que llega a tu cuenta cada mes después de impuestos. Usa tu sueldo neto, no el bruto.",
@@ -1238,14 +1303,14 @@
     "wizard": {
       "stepsLabel": "Pasos",
       "steps": {
-        "income_html": "<span class=\"dot\">1</span>Tus ingresos",
-        "bills_html": "<span class=\"dot\">2</span>Tus facturas",
-        "loans_html": "<span class=\"dot\">3</span>Préstamos y suscripciones",
-        "goals_html": "<span class=\"dot\">4</span>Tus metas",
-        "results_html": "<span class=\"dot\">5</span>Tus resultados"
+        "household_html": "<span class=\"dot\">1</span>Tu hogar",
+        "income_html": "<span class=\"dot\">2</span>Tus ingresos",
+        "bills_html": "<span class=\"dot\">3</span>Tus facturas",
+        "loans_html": "<span class=\"dot\">4</span>Préstamos y suscripciones",
+        "goals_html": "<span class=\"dot\">5</span>Tus metas",
+        "results_html": "<span class=\"dot\">6</span>Tus resultados"
       },
       "startOver": "Empezar de nuevo",
-      "skip": "Ir a los resultados",
       "progressLabel": "Tu progreso",
       "note_html": "Con tus ingresos podemos calcular tu puntuación de salud y lo que te sobra. Puedes añadirlos más tarde. Pulsa <strong>Siguiente</strong> otra vez para continuar sin ellos.",
       "back": "Atrás",
@@ -1269,8 +1334,7 @@
     },
     "inputs": {
       "title": "Todos tus números",
-      "who": "¿Para quién es este presupuesto?",
-      "householdType": "Tipo de hogar",
+      "householdType": "Tipo de presupuesto",
       "profiles": {
         "single": "Persona sola de alquiler en la ciudad",
         "suburban": "Familia de 4 en las afueras",
@@ -1508,7 +1572,9 @@
       "q7": "¿De cuánto debería ser mi fondo de emergencia?",
       "a7": "Una pauta habitual es de 3 a 6 meses de facturas obligatorias. Apunta a la parte alta si en tu hogar hay un solo sueldo, si tus ingresos cambian o si hay personas que dependen de ti. La herramienta muestra para cuánto tiempo tienes ahora y cuánto tardarás en llegar a cada nivel.",
       "q8": "¿Puedo usar rupias y otras monedas?",
-      "a8": "Sí. Elige tu país en la parte de arriba de la página y la calculadora usará su moneda, los importes habituales de un hogar y consejos locales. Puedes cambiar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR y NGN, y los importes en rupias se muestran en lakh y crore. Para otros países, los importes habituales se calculan como porcentajes de tus ingresos."
+      "a8": "Sí. Elige tu país en la parte de arriba de la página y la calculadora usará su moneda, los importes habituales de un hogar y consejos locales. Puedes cambiar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR y NGN, y los importes en rupias se muestran en lakh y crore. Para otros países, los importes habituales se calculan como porcentajes de tus ingresos.",
+      "q9": "¿Qué pasos tengo que rellenar?",
+      "a9": "Hacen falta tres pasos: quién vive en tu casa, tus ingresos y tus facturas del mes. Salud y donativos, gastos de una vez al año, préstamos y suscripciones, y metas de ahorro están marcados como Opcional y cada uno tiene un botón Saltar este paso. Ver mis resultados está en todos los pasos, así que puedes parar cuando quieras. Las facturas que no corresponden a tu hogar, como el colegio si no viven niños contigo, no se preguntan."
     },
     "glossary": {
       "title": "Palabras de dinero, explicadas con sencillez",
@@ -1565,7 +1631,7 @@
       "name": "SpendMath",
       "description": "Una herramienta de presupuesto familiar privada que funciona en tu navegador: te guía por tus facturas, sugiere formas sencillas de gastar menos, puntúa la salud de tu presupuesto, planifica metas y el pago de deudas, y muestra cómo podrían crecer tus ahorros.",
       "featureList": [
-        "Configuración guiada paso a paso",
+        "Configuración guiada paso a paso, adaptada a tu hogar",
         "Ideas de ahorro en lenguaje sencillo",
         "Puntuación de salud del presupuesto",
         "Cómo se reparte tu dinero (50/30/20)",
@@ -1595,7 +1661,9 @@
       "q7": "¿De cuánto debería ser mi fondo de emergencia?",
       "a7": "Una pauta habitual es de 3 a 6 meses de facturas obligatorias. Apunta a la parte alta si en tu hogar hay un solo sueldo, si tus ingresos cambian o si hay personas que dependen de ti. La herramienta muestra para cuánto tiempo tienes ahora y cuánto tardarás en llegar a cada nivel.",
       "q8": "¿Puedo usar rupias y otras monedas?",
-      "a8": "Sí. Elige tu país en la parte de arriba de la página y la calculadora usará su moneda, los importes habituales de un hogar y consejos locales. Puedes cambiar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR y NGN, y los importes en rupias se muestran en lakh y crore. Para otros países, los importes habituales se calculan como porcentajes de tus ingresos."
+      "a8": "Sí. Elige tu país en la parte de arriba de la página y la calculadora usará su moneda, los importes habituales de un hogar y consejos locales. Puedes cambiar entre USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR y NGN, y los importes en rupias se muestran en lakh y crore. Para otros países, los importes habituales se calculan como porcentajes de tus ingresos.",
+      "q9": "¿Qué pasos tengo que rellenar?",
+      "a9": "Hacen falta tres pasos: quién vive en tu casa, tus ingresos y tus facturas del mes. Salud y donativos, gastos de una vez al año, préstamos y suscripciones, y metas de ahorro están marcados como Opcional y cada uno tiene un botón Saltar este paso. Ver mis resultados está en todos los pasos, así que puedes parar cuando quieras. Las facturas que no corresponden a tu hogar, como el colegio si no viven niños contigo, no se preguntan."
     }
   },
   "dashboard": {
@@ -1627,6 +1695,20 @@
       "earnSpend": {
         "month": "Ganas {income} y gastas {spend} al mes.",
         "year": "Ganas {income} y gastas {spend} al año."
+      },
+      "household": {
+        "earnSpend": {
+          "month": "Para {who}, ganas {income} y gastas {spend} al mes.",
+          "year": "Para {who}, ganas {income} y gastas {spend} al año."
+        },
+        "overspend": {
+          "month": "Para {who}, ganas {income} pero gastas {spend} al mes, es decir, {gap} más de lo que ganas.",
+          "year": "Para {who}, ganas {income} pero gastas {spend} al año, es decir, {gap} más de lo que ganas."
+        },
+        "spendOnly": {
+          "month": "Para {who}, gastas {spend} al mes en las facturas que has escrito.",
+          "year": "Para {who}, gastas {spend} al año en las facturas que has escrito."
+        }
       }
     },
     "optimizedSub": {
@@ -1669,7 +1751,11 @@
       "typical": "Típico: {pct} de los ingresos",
       "higher": "Más de lo típico (aprox. {pct})",
       "nothingFor": "No has escrito nada en: {list}.",
-      "basisIncomeApprox": "Parte de tus ingresos, comparada con lo típico para el perfil «{profile}» (una referencia aproximada, porque aún no tenemos datos de tu país)."
+      "basisIncomeApprox": "Parte de tus ingresos, comparada con lo típico para el perfil «{profile}» (una referencia aproximada, porque aún no tenemos datos de tu país).",
+      "basisHousehold": "Parte de tus ingresos, comparada con lo típico. Las cantidades bajo cada barra son las típicas para {who}.",
+      "typicalFor": "Lo habitual para tu hogar: de {min} a {max}",
+      "typicalAbove": "Por encima de lo habitual para tu hogar ({min} a {max})",
+      "estimate": "(estimación)"
     },
     "mobile": {
       "saveYear": "Podrías ahorrar cada año",
@@ -1679,6 +1765,11 @@
       "save": "Dinero que podrías ahorrar cada mes",
       "extra": "Lo que podrías ahorrar de más cada mes",
       "short": "Te falta cada mes"
+    },
+    "perPerson": {
+      "month": "{total} al mes · {each} por persona",
+      "year": "{total} al año · {each} por persona",
+      "each": "{each} por persona"
     }
   },
   "common": {
@@ -1817,7 +1908,8 @@
         "other": "Mostrar {count} facturas más"
       },
       "showFewer": "Mostrar menos facturas"
-    }
+    },
+    "saveAmount": "Ahorra {amount}"
   },
   "goals": {
     "bucket": {
@@ -3188,7 +3280,8 @@
     "toc": {
       "estimates": "Cómo se estiman las cantidades habituales",
       "other": "Otros países",
-      "countries": "Países y fechas de revisión"
+      "countries": "Países y fechas de revisión",
+      "household": "El tamaño de tu hogar"
     },
     "title": "Metodología y fuentes",
     "lead": "Cómo estima SpendMath lo que gasta un hogar típico en tu país, y todas las fuentes de esas cifras.",
@@ -3207,6 +3300,13 @@
       "countries": {
         "title": "Países y fechas de revisión",
         "p1": "La tabla muestra la moneda de cada país, cuándo se revisaron sus cifras por última vez y cuántas fuentes se usaron. Abre un país más abajo para ver sus fuentes."
+      },
+      "household": {
+        "title": "Cantidades típicas según el tamaño de tu hogar",
+        "p1": "Cuando indicas quién vive en tu casa, las cantidades típicas se ajustan a tu hogar. Partimos del tipo de hogar más parecido (una persona que vive sola, una pareja o una familia de cuatro) y ajustamos sus cifras al número de adultos y niños que has indicado.",
+        "p2": "Cuando las estadísticas oficiales publican el gasto según el tamaño del hogar, las usamos: en EE. UU., las cifras de la Oficina de Estadísticas Laborales (BLS) para el supermercado (de 1 a 4 personas) y para electricidad, gas, agua, teléfono y combustible (1, 2 y 4 personas); en el Reino Unido, las de la Oficina Nacional de Estadística (ONS) para el supermercado (un adulto, una pareja y dos adultos con uno o dos niños).",
+        "p3": "En los demás casos usamos la escala de equivalencia modificada de la OCDE: el primer adulto cuenta 1,0, cada adulto más 0,5 y cada niño 0,3. Una pareja con dos niños cuenta 2,1, así que su gasto típico en supermercado es unas 2,1 veces el de una persona que vive sola. El colegio y la guardería se ajustan según el número de niños, y las facturas que se pagan una vez por vivienda, como un seguro o un préstamo del coche, no se ajustan. Las cantidades calculadas así se marcan como estimaciones. El alquiler, la hipoteca y los demás gastos de vivienda tampoco se ajustan: dependen más de tu vivienda y tu ciudad que de cuántas personas viven en ella, así que todos los tamaños de hogar ven el rango propio del tipo de hogar.",
+        "p4": "Si no has indicado quién vive en tu casa, por ejemplo en un presupuesto guardado antes de añadir esta pregunta, las cantidades típicas salen solo del tipo de hogar."
       }
     },
     "table": {

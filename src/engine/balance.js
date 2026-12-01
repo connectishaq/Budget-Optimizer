@@ -75,7 +75,7 @@ export function fieldAfterPlan(plan, values, field) {
  * nothing to cut, or spending after the ideas already leaves SAVE_TARGET to
  * save. Call settleBalance() with the user's switches to get the outcome.
  */
-export function balancePlan(totals, country, profile, plan = []) {
+export function balancePlan(totals, country, profile, plan = [], household = null) {
   const { income, values } = totals;
   const ideas = sum(ideasOn(plan).map((p) => p.monthly));
   const spend = totals.spend - ideas;
@@ -84,7 +84,7 @@ export function balancePlan(totals, country, profile, plan = []) {
   let gap = spend - target;
   if (gap <= 0) return null;
 
-  const B = benchmarkFor(country, profile, income);
+  const B = benchmarkFor(country, profile, income, household);
   const southAsia = SOUTH_ASIA.includes(country);
   const items = [];
   // entered: the bill as typed; now: after the ideas; aim: the limit

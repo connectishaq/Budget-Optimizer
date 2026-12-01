@@ -507,7 +507,8 @@
       },
       "family": {
         "title": "Food, family & fun",
-        "blurb": "School, groceries, eating out and shopping."
+        "blurb": "School, groceries, eating out and shopping.",
+        "blurbNoChildren": "Groceries, eating out and shopping."
       },
       "care": {
         "title": "Health, help & giving",
@@ -528,12 +529,19 @@
       "savings": {
         "title": "Emergency savings",
         "blurb": "Optional. Money already set aside."
+      },
+      "household": {
+        "title": "Your household"
       }
     },
     "fields": {
       "income": {
         "label": "Monthly take-home pay",
-        "help": "After tax. The amount that reaches your bank account."
+        "help": "After tax: the combined take-home pay of everyone in your home who earns.",
+        "helpEarners": {
+          "one": "After tax: the take-home pay of the {count} person who earns.",
+          "other": "After tax: add up the take-home pay of all {count} people who earn."
+        }
       },
       "rent": {
         "label": "Rent or mortgage"
@@ -685,14 +693,17 @@
       "added": {
         "one": "{amount} · {count} added",
         "other": "{amount} · {count} added"
-      }
+      },
+      "notSet": "Not set yet"
     },
     "typical": {
       "nothing": "usually nothing",
       "range": "usually {min} to {max} a month",
       "tip": "{help} For {group}, this is {range}{approx}.",
       "approximate": " (a rough guide, worked out from your income because we don't have figures for your country yet)",
-      "higher": "Higher than typical for {group} (usually up to {max})"
+      "higher": "Higher than typical for {group} (usually up to {max})",
+      "scaled": " (an estimate, scaled to your household size)",
+      "rentNote": "Rent depends on your home and city more than household size."
     },
     "toast": {
       "removed": "{name} removed",
@@ -732,6 +743,49 @@
       "type": "Type",
       "need": "Must-pay bill",
       "want": "Nice-to-have"
+    },
+    "household": {
+      "adults": "Adults",
+      "adultsHint": "Aged 18 or over, including you",
+      "children": "Children",
+      "childrenHint": "Under 18",
+      "earners": "How many people earn?",
+      "earnersHint": "Optional. Everyone who brings in money, including you.",
+      "less": {
+        "adults": "One adult fewer",
+        "children": "One child fewer",
+        "earners": "One earner fewer"
+      },
+      "more": {
+        "adults": "One more adult",
+        "children": "One more child",
+        "earners": "One more earner"
+      },
+      "adultsCount": {
+        "one": "{count} adult",
+        "other": "{count} adults"
+      },
+      "childrenCount": {
+        "one": "{count} child",
+        "other": "{count} children"
+      },
+      "earnersCount": {
+        "one": "{count} earner",
+        "other": "{count} earners"
+      },
+      "adultsAndChildren": "{adults} and {children}",
+      "alone": "a person living alone",
+      "of": "a household of {who}",
+      "styleLine_html": "Budget style: <strong>{style}</strong>",
+      "styleChange": "Change",
+      "styleHide": "Hide",
+      "styleAuto": "Automatic: {style}",
+      "styles": {
+        "alone": "Living alone",
+        "couple": "Couple",
+        "family": "Family with children",
+        "shared": "Shared or large household"
+      }
     }
   },
   "wizard": {
@@ -742,9 +796,13 @@
     "showAllInputs": "Show all inputs",
     "hideInputs": "Hide inputs",
     "steps": {
+      "0": {
+        "title": "Who lives in your home?",
+        "sub": "We compare your bills with similar households and only ask about the bills that apply to you."
+      },
       "1": {
         "title": "What’s your income?",
-        "sub": "Your take-home pay after tax, plus any bonuses or overtime during the year. You can change it any time."
+        "sub": "The combined take-home pay of everyone who earns, after tax, plus any bonuses or overtime during the year. You can change it any time."
       },
       "2": {
         "title": "Where does your money go?",
@@ -780,13 +838,16 @@
         "title": "Any big costs once a year?",
         "sub": "Festivals, school books, car repairs… Spread over the year, they stop catching you out. Skip if none."
       }
-    }
+    },
+    "optional": "Optional",
+    "skipStep": "Skip this step",
+    "needed_html": "<strong>Needed:</strong> your household, income and monthly bills. <strong>Optional:</strong> health and giving, once-a-year costs, loans and subscriptions, and goals. You can skip those."
   },
   "help": {
     "ariaLabel": "What does “{label}” mean?",
     "sheetTitle": "Help",
     "text": {
-      "profile": "Pick the household most like yours. We compare your bills with similar homes, so the tips fit your life.",
+      "profile": "Set automatically from who lives in your home. It decides which typical amounts and tips you see. Change it only if another style fits you better.",
       "currency": "Changes the money symbol and the “typical” amounts we compare your bills with.",
       "period": "Show every amount per month or per year. Your numbers stay the same; only the display changes.",
       "income": "The money that reaches your bank account each month after tax. Use your take-home pay, not your salary before tax.",
@@ -1198,14 +1259,14 @@
     "wizard": {
       "stepsLabel": "Steps",
       "steps": {
-        "income_html": "<span class=\"dot\">1</span>Your income",
-        "bills_html": "<span class=\"dot\">2</span>Your bills",
-        "loans_html": "<span class=\"dot\">3</span>Loans &amp; subscriptions",
-        "goals_html": "<span class=\"dot\">4</span>Your goals",
-        "results_html": "<span class=\"dot\">5</span>Your results"
+        "household_html": "<span class=\"dot\">1</span>Your household",
+        "income_html": "<span class=\"dot\">2</span>Your income",
+        "bills_html": "<span class=\"dot\">3</span>Your bills",
+        "loans_html": "<span class=\"dot\">4</span>Loans &amp; subscriptions",
+        "goals_html": "<span class=\"dot\">5</span>Your goals",
+        "results_html": "<span class=\"dot\">6</span>Your results"
       },
       "startOver": "Start over",
-      "skip": "Skip to results",
       "progressLabel": "Your progress",
       "note_html": "Your income lets us work out your health score and what’s left over. You can add it later. Press <strong>Next</strong> again to carry on without it.",
       "back": "Back",
@@ -1229,8 +1290,7 @@
     },
     "inputs": {
       "title": "All your numbers",
-      "who": "Who is this budget for?",
-      "householdType": "Household type",
+      "householdType": "Budget style",
       "profiles": {
         "single": "Single City Renter",
         "suburban": "Suburban Family of 4",
@@ -1468,7 +1528,9 @@
       "q7": "How big should my emergency fund be?",
       "a7": "A common guideline is 3 to 6 months of must-pay bills. Aim for the higher end if your household has one income, pay that changes, or people who depend on you. The tool shows how long you have now and how long it takes to reach each level.",
       "q8": "Can I use rupees and other currencies?",
-      "a8": "Yes. Choose your country at the top of the page and the calculator uses its currency, typical household amounts and local tips. You can switch between USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR and NGN, and rupee amounts are shown in lakh and crore. For other countries, typical amounts are worked out as shares of your income."
+      "a8": "Yes. Choose your country at the top of the page and the calculator uses its currency, typical household amounts and local tips. You can switch between USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR and NGN, and rupee amounts are shown in lakh and crore. For other countries, typical amounts are worked out as shares of your income.",
+      "q9": "Which steps do I need to fill in?",
+      "a9": "Three steps are needed: who lives in your home, your income and your monthly bills. Health and giving, once-a-year costs, loans and subscriptions, and savings goals are marked Optional and each has a Skip this step button. See my results is on every step, so you can stop at any point. Bills that don’t apply to your household, such as school fees when no children live with you, aren’t asked."
     },
     "glossary": {
       "title": "Money words, explained simply",
@@ -1525,7 +1587,7 @@
       "name": "SpendMath",
       "description": "A private, in-browser household budget tool that guides you through your bills, suggests simple ways to spend less, scores your budget health, plans goals and debt payoff, and shows how savings could grow.",
       "featureList": [
-        "Step-by-step guided setup",
+        "Step-by-step guided setup that fits your household",
         "Plain-language savings ideas",
         "Budget health score",
         "How your money is split (50/30/20)",
@@ -1555,7 +1617,9 @@
       "q7": "How big should my emergency fund be?",
       "a7": "A common guideline is 3 to 6 months of must-pay bills. Aim for the higher end if your household has one income, pay that changes, or people who depend on you. The tool shows how long you have now and how long it takes to reach each level.",
       "q8": "Can I use rupees and other currencies?",
-      "a8": "Yes. Choose your country at the top of the page and the calculator uses its currency, typical household amounts and local tips. You can switch between USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR and NGN, and rupee amounts are shown in lakh and crore. For other countries, typical amounts are worked out as shares of your income."
+      "a8": "Yes. Choose your country at the top of the page and the calculator uses its currency, typical household amounts and local tips. You can switch between USD, GBP, EUR, INR, PKR, AED, SAR, CAD, AUD, BRL, MXN, IDR and NGN, and rupee amounts are shown in lakh and crore. For other countries, typical amounts are worked out as shares of your income.",
+      "q9": "Which steps do I need to fill in?",
+      "a9": "Three steps are needed: who lives in your home, your income and your monthly bills. Health and giving, once-a-year costs, loans and subscriptions, and savings goals are marked Optional and each has a Skip this step button. See my results is on every step, so you can stop at any point. Bills that don’t apply to your household, such as school fees when no children live with you, aren’t asked."
     }
   },
   "dashboard": {
@@ -1585,6 +1649,20 @@
       "earnSpend": {
         "month": "You earn {income} and spend {spend} a month.",
         "year": "You earn {income} and spend {spend} a year."
+      },
+      "household": {
+        "earnSpend": {
+          "month": "For {who}, you earn {income} and spend {spend} a month.",
+          "year": "For {who}, you earn {income} and spend {spend} a year."
+        },
+        "overspend": {
+          "month": "For {who}, you earn {income} but spend {spend} a month, which is {gap} more than you earn.",
+          "year": "For {who}, you earn {income} but spend {spend} a year, which is {gap} more than you earn."
+        },
+        "spendOnly": {
+          "month": "For {who}, you spend {spend} a month on the bills you entered.",
+          "year": "For {who}, you spend {spend} a year on the bills you entered."
+        }
       }
     },
     "optimizedSub": {
@@ -1627,7 +1705,11 @@
       "basisSpend": "Share of your total spending. Add your income to compare with typical households.",
       "typical": "Typical: {pct} of income",
       "higher": "Higher than typical (about {pct})",
-      "nothingFor": "Nothing entered for: {list}."
+      "nothingFor": "Nothing entered for: {list}.",
+      "basisHousehold": "Share of your income, compared with what’s typical. The amounts under each bar are typical for {who}.",
+      "typicalFor": "Usually {min} to {max} for your household",
+      "typicalAbove": "Above the usual {min} to {max} for your household",
+      "estimate": "(estimate)"
     },
     "mobile": {
       "saveYear": "You could save each year",
@@ -1637,6 +1719,11 @@
       "save": "Money you could save each month",
       "extra": "Extra you could save each month",
       "short": "You’re short each month"
+    },
+    "perPerson": {
+      "month": "{total} a month · {each} per person",
+      "year": "{total} a year · {each} per person",
+      "each": "{each} per person"
     }
   },
   "common": {
@@ -1774,7 +1861,8 @@
         "other": "Show {count} more bills"
       },
       "showFewer": "Show fewer bills"
-    }
+    },
+    "saveAmount": "Save {amount}"
   },
   "goals": {
     "bucket": {
@@ -3140,7 +3228,8 @@
     "toc": {
       "estimates": "How typical amounts are estimated",
       "other": "Other countries",
-      "countries": "Countries and review dates"
+      "countries": "Countries and review dates",
+      "household": "Your household size"
     },
     "title": "Methodology & sources",
     "lead": "How SpendMath estimates what a typical household spends in your country, and every source behind those figures.",
@@ -3159,6 +3248,13 @@
       "countries": {
         "title": "Countries and review dates",
         "p1": "The table shows each country’s currency, when its figures were last reviewed and how many sources were used. Open a country below to see its sources."
+      },
+      "household": {
+        "title": "Typical amounts for your household size",
+        "p1": "When you say who lives in your home, typical amounts are adjusted to your household. We start from the closest household type (a person living alone, a couple or a family of four) and scale its figures to the number of adults and children you entered.",
+        "p2": "Where official statistics publish spending by household size, we use them: in the US, Bureau of Labor Statistics figures for groceries (1 to 4 people) and for electricity, gas, water, phone and fuel (1, 2 and 4 people); in the UK, Office for National Statistics figures for groceries (one adult, a couple, and two adults with one or two children).",
+        "p3": "Everywhere else we use the OECD-modified equivalence scale: the first adult counts as 1.0, each additional adult as 0.5 and each child as 0.3. A couple with two children counts as 2.1, so their typical grocery bill is about 2.1 times that of a person living alone. School fees and childcare are scaled by the number of children, and bills paid once per home, such as insurance or a car loan, are not scaled. Amounts worked out this way are marked as estimates. Rent, mortgage payments and other housing costs are not scaled either: they depend on your home and city more than on how many people live there, so every household size sees the household type’s own range.",
+        "p4": "If you haven’t said who lives in your home, for example in a budget saved before this question was added, typical amounts come from the household type alone."
       }
     },
     "table": {

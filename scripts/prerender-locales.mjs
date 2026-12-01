@@ -135,7 +135,7 @@ function jsonLd(t, page, currency, pageUrl, siteUrl, article) {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     inLanguage: bcp47(page.path),
-    mainEntity: [1, 2, 3, 4, 5, 6, 7, 8].map((i) => ({
+    mainEntity: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({
       '@type': 'Question',
       name: t(`seo.faq.q${i}`),
       acceptedAnswer: { '@type': 'Answer', text: t(`seo.faq.a${i}`) }

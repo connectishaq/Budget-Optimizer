@@ -12,6 +12,7 @@
 import { t } from '../i18n/index.js';
 import { guessSubKind } from './subscriptions.js';
 import { countryData } from './countries.js';
+import { scaleBenchmarks, householdPhrase } from './household.js';
 
 export const PROFILES = {
   single: { get name() { return t('profiles.single.name'); }, get group() { return t('profiles.single.group'); } },
@@ -27,12 +28,22 @@ const roundMoney = (n) => (n >= 100 ? Math.round(n) : Math.round(n * 100) / 100)
 
 /**
  * Benchmarks for a country + profile, in local money:
- * { ranges, thresholds, categoryShare, costs, approximate }.
+ * { ranges, thresholds, categoryShare, costs, approximate, estimates, household }.
  * `income` (monthly) turns GLOBAL's shares into amounts; without it they're 0.
+ * With a known `household`, ranges and thresholds are scaled from the
+ * profile's own household to it (src/engine/household.js); `estimates` lists
+ * the fields scaled without official figures. Without one they're unchanged.
  */
-export function benchmarkFor(country, profile, income = 0) {
+export function benchmarkFor(country, profile, income = 0, household = null) {
   const C = countryData(country);
-  const p = C.profiles[profile] || C.profiles.suburban;
+  const key = C.profiles[profile] ? profile : 'suburban';
+  const base = rawBenchmark(C, key, income);
+  if (!household) return { ...base, estimates: new Set(), household: null };
+  return scaleBenchmarks(base, C, key, household, rawBenchmark(C, 'suburban', income).ranges);
+}
+
+function rawBenchmark(C, profile, income) {
+  const p = C.profiles[profile];
   if (!C.relative) return { ...p, costs: C.costs, approximate: false };
   const k = income > 0 ? income : 0;
   return {
@@ -45,8 +56,13 @@ export function benchmarkFor(country, profile, income = 0) {
 }
 
 /** Typical [low, high] monthly range for an input field. */
-export function typicalRange(profile, field, country, income = 0) {
-  return benchmarkFor(country, profile, income).ranges[field] || null;
+export function typicalRange(profile, field, country, income = 0, household = null) {
+  return benchmarkFor(country, profile, income, household).ranges[field] || null;
+}
+
+/** Who "typical" means in sentences: the household ("a household of 8 adults") or the type's group ("families"). */
+export function groupLabel(state) {
+  return state.household ? householdPhrase(state.household) : (PROFILES[state.profile] || PROFILES.suburban).group;
 }
 
 // Example row names that are words rather than brand names, by their English text

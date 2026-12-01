@@ -12,7 +12,7 @@
 import { setState } from '../state.js';
 import { EFFORT_ORDER } from '../engine/rules.js';
 import { SAVE_TARGET, limitKey } from '../engine/balance.js';
-import { PROFILES } from '../engine/profiles.js';
+import { PROFILES, groupLabel } from '../engine/profiles.js';
 import { duration, pctWords, withSign } from '../utils/format.js';
 import { $, icon, esc, setText, setHTML, setAttr } from './dom.js';
 import { helpBtn } from './help.js';
@@ -178,7 +178,9 @@ function updateRow(el, item, view) {
   setHTML(r.meta, `<span class="rounded-full px-2 py-0.5 font-medium ${EFFORT_PILL[item.effort]}">${esc(t(`plan.effort.${EFFORT_KEY[item.effort]}`))}</span><span class="muted">${esc(costShort)}</span>`);
 
   // Headline amount: green when it counts towards savings, grey when it doesn't
-  setHTML(r.headline, `${interest ? `<span class="text-xs font-normal muted">${t('plan.avoid')} </span>` : ''}${view.tag(view.s(item.monthly), item.monthly * view.f)}<span class="text-xs font-normal muted">${view.per}</span>`);
+  // "Save Rs 3,000/month" (interest ideas: "Avoid …"), so the number says what it is
+  const amount = `${view.tag(view.s(item.monthly), item.monthly * view.f)}<span class="text-xs font-normal muted">${view.per}</span>`;
+  setHTML(r.headline, interest ? `<span class="text-xs font-normal muted">${t('plan.avoid')} </span>${amount}` : t('plan.saveAmount', { amount }));
   r.headline.className = `whitespace-nowrap font-semibold tabular-nums ${on && !interest ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}`;
 
   setOpen(el, open.has(item.id));
@@ -267,7 +269,7 @@ export function limitLabel(line, country) {
 
 /** Why this bill has a limit, from the household's own numbers. */
 function limitReason(l, state, view, income) {
-  const group = PROFILES[state.profile].group;
+  const group = groupLabel(state);
   if (l.reason === 'big') return t('plan.limits.reason.big', { pct: Math.round((l.entered / income) * 100) });
   if (l.times != null) {
     const range = `${view.m(l.range[0])}–${view.m(l.range[1])}`;
@@ -338,7 +340,7 @@ function billHtml(row, state, view, income) {
         <p class="mt-1.5 text-xs tabular-nums muted">${esc(view.m(row.entered))} ${arrow} <strong class="font-semibold text-slate-900 dark:text-white">${esc(view.s(after))}</strong>${view.per}</p>
       </div>
       <div class="shrink-0 text-end">
-        <p class="whitespace-nowrap font-semibold tabular-nums ${on ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}">${view.tag(view.s(amount), amount * view.f)}<span class="text-xs font-normal muted">${view.per}</span></p>
+        <p class="whitespace-nowrap font-semibold tabular-nums ${on ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}">${t('plan.saveAmount', { amount: `${view.tag(view.s(amount), amount * view.f)}<span class="text-xs font-normal muted">${view.per}</span>` })}</p>
         <button type="button" class="-me-1 inline-flex min-h-11 items-center gap-1 px-1 text-sm link" data-bill-toggle="${esc(row.key)}" aria-expanded="${isOpen}" aria-controls="bd-${esc(row.key)}">
           ${t('plan.details')} ${icon('chevron-down', 'icon-sm chev')}
         </button>

@@ -40,6 +40,50 @@
     "smartThermostat": 130,
     "tuneup": 15
   },
+  "bySize": {
+    "note": "Monthly spending by number of people in the household (our calculation: BLS annual average / 12). Used only as ratios between household sizes, to scale the typical ranges (src/engine/household.js).",
+    "groceries": {
+      "values": {
+        "1": 282,
+        "2": 521,
+        "3": 644,
+        "4": 743
+      },
+      "source": "BLS Consumer Expenditure Surveys 2025, Table 1400 (size of consumer unit): food at home $3,385 one person, $6,249 two, $7,723 three, $8,912 four a year"
+    },
+    "electricity": {
+      "values": {
+        "1": 105,
+        "2": 162,
+        "4": 201
+      },
+      "source": "BLS Consumer Expenditure Surveys 2025, Table 1400: electricity, one, two and four people"
+    },
+    "waterGas": {
+      "values": {
+        "1": 81,
+        "2": 123,
+        "4": 152
+      },
+      "source": "BLS Consumer Expenditure Surveys 2025, Table 1400: natural gas plus water and other public services (one person $33 + $48, two $47 + $76, four $58 + $94 a month)"
+    },
+    "internet": {
+      "values": {
+        "1": 132,
+        "2": 188,
+        "4": 217
+      },
+      "source": "BLS Consumer Expenditure Surveys 2025, Table 1400: telephone services (one person $72, two $128, four $157 a month) plus internet, all households average $60"
+    },
+    "fuel": {
+      "values": {
+        "1": 132.5,
+        "2": 261.75,
+        "4": 372.25
+      },
+      "source": "FRED / BLS CE 2022 (latest usable year): gasoline, other fuels and motor oil $1,590 one person, $3,141 two, $4,467 four a year"
+    }
+  },
   "profiles": {
     "single": {
       "ranges": {
@@ -914,6 +958,11 @@
       "title": "Child Care Aware of America, Child Care in America: 2025 Price & Supply",
       "url": "https://info.childcareaware.org/price-and-supply-2025",
       "usedFor": "school/childcare context (national average $13,184 a year, infant/preschool)"
+    },
+    {
+      "title": "BLS Consumer Expenditure Surveys 2025, Table 1400: size of consumer unit (xlsx)",
+      "url": "https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-size-2025.xlsx",
+      "usedFor": "typical amounts by household size: groceries (1–4 people), electricity, natural gas, water and phone (1, 2 and 4 people)"
     }
   ],
   "lastReviewed": "2026-11-24"

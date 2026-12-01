@@ -155,6 +155,20 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
 
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- Counts use all six plural forms; after "لـ" and "بالنسبة إلى" `inputs.household.of` is "أسرة ({who})" with the counts in brackets to avoid case agreement. `inputs.fields.income.helpEarners` is only shown for 2 or more earners.
+- New: `methodology.toc.household`, `methodology.sections.household.title/p1–p4` (how typical amounts are scaled to the household, the OECD-modified equivalence scale and the official sources by household size).
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household), and a new last sentence in `methodology.sections.household.p3`. Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
+
 ### German (de)
 
 Source: frozen English snapshot `en-snapshot-p1.json` (1,507 messages); keys added to en.json since then were
@@ -303,6 +317,19 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) New: `app.countryNotice.text/change/close` (the home page note "Showing {country} figures in {currency} · Change", shown when the country was guessed from the browser) and `privacy.sections.device.p3` (the site may guess the country from the time zone and language, on the device only). Translated in one pass; needs a native read, and the privacy sentence a legal read.
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. This file still had an older US version (with $, "pays for itself in two years", 10–15%, 49°C); the changed keys now follow the current English. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
+
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- `inputs.household.of` is "einen Haushalt ({who})" with the counts in brackets, so the nominative "8 Erwachsene" also works after "für". A reviewer may prefer "einen Haushalt mit 8 Erwachsenen" (dative), which would need separate dative count messages.
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household). Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
 
 ### Spanish (es)
 
@@ -472,6 +499,20 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
 
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- `inputs.household.of` "un hogar de {who}"; "hogar" vs "casa" for the step title ("¿Quién vive en tu casa?").
+- New: `methodology.toc.household`, `methodology.sections.household.title/p1–p4` (how typical amounts are scaled to the household, the OECD-modified equivalence scale and the official sources by household size).
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household), and a new last sentence in `methodology.sections.household.p3`. Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
+
 ### French (fr)
 
 #### General choices
@@ -580,6 +621,19 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) New: `app.countryNotice.text/change/close` (the home page note "Showing {country} figures in {currency} · Change", shown when the country was guessed from the browser) and `privacy.sections.device.p3` (the site may guess the country from the time zone and language, on the device only). Translated in one pass; needs a native read, and the privacy sentence a legal read.
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. This file still had an older US version (with $, "pays for itself in two years", 10–15%, 49°C); the changed keys now follow the current English. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
+
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- `dashboard.categories.basisHousehold` puts `{who}` after "pour"; `inputs.household.of` "un foyer de {who}".
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household). Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
 
 ### Hindi (hi)
 
@@ -737,6 +791,20 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
 
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- `inputs.household.of` is "परिवार ({who})" with the counts in brackets, so it works before "के लिए" without changing the counts to the oblique case. A reviewer may prefer a phrasing like "8 वयस्कों वाले परिवार".
+- New: `methodology.toc.household`, `methodology.sections.household.title/p1–p4` (how typical amounts are scaled to the household, the OECD-modified equivalence scale and the official sources by household size).
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household), and a new last sentence in `methodology.sections.household.p3`. Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
+
 ### Indonesian (id)
 
 Translated from the English snapshot `en-snapshot-p1.json` (1,507 messages). Keys added to or changed in
@@ -888,6 +956,19 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. This file still had an older US version (with $, "pays for itself in two years", 10–15%, 49°C); the changed keys now follow the current English. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
 
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- Indonesian has no plural forms, so the counts use `other` only.
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household). Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
+
 ### Portuguese (pt)
 
 Target: Brazilian Portuguese (pt-BR), informal-polite "você" form throughout, as usual for Brazilian consumer apps.
@@ -1007,6 +1088,19 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. This file still had an older US version (with $, "pays for itself in two years", 10–15%, 49°C); the changed keys now follow the current English. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
 
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- `inputs.household.of` "uma casa com {who}"; "casa" chosen over "domicílio" (IBGE term) as more everyday.
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household). Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
+
 ### Urdu (ur)
 
 Pakistani Urdu, written in Nastaliq/Arabic script and shown right-to-left. I used English loan words that people in Pakistan actually say (بل، بجٹ، بونس، سبسکرپشن، کریڈٹ کارڈ، پرسنل لون، ہوم لون، اسکور، بیک اپ، ڈیوائس، سیٹنگز). The tone uses the polite "آپ" form throughout. Numbers, `{placeholders}`, currency codes, brand names and URLs are unchanged. Western digits are kept as in the English.
@@ -1113,6 +1207,20 @@ Product names (Cloudflare, Cloudflare Web Analytics, Cloudflare Email Routing, W
 - (2026-11-24) New: `app.countryNotice.text/change/close` (the home page note "Showing {country} figures in {currency} · Change", shown when the country was guessed from the browser) and `privacy.sections.device.p3` (the site may guess the country from the time zone and language, on the device only). Translated in one pass; needs a native read, and the privacy sentence a legal read.
 - (2026-11-24) Home article (`page.guide`): citations added (LBNL standby power, US DOE thermostat and LED, UK HSE Legionella, UK FCA renewal pricing). The 5–10% figure now refers to electricity *use*, not the bill. `leak1.fix4` became `leak1.fix4_html` (water-heater Legionella caveat). `leak4.body_html` drops "insurers rarely reward loyalty" and adds the UK 2022 rule. Estimate labels on the per-meal claim. "Most urges fade" softened. Balance-transfer fee given without a number. `wealth.p2_html` says compounded monthly. Translated in one pass; needs a native read.
 - (2026-11-24) Contact form: `contact.form.privacyNote_html` now says messages are kept only as long as needed (matches the Privacy Policy; it still said 12 months). New `contact.status.unconfirmedTitle/unconfirmedText`, shown when the form service answers without confirming the message was sent. Needs a native read.
+
+#### Household step and optional steps (2026-12-01): needs native review
+Translated from English in one pass, not yet reviewed by a native speaker:
+- New: `inputs.groups.household.title`, `inputs.household.*` (counters for adults, children and people who earn, their hints, button labels and counts), `inputs.subtitle.notSet`, `inputs.groups.family.blurbNoChildren`, `inputs.typical.scaled`, `inputs.fields.income.helpEarners`.
+- New: `wizard.steps.0.title/sub` ("Who lives in your home?"), `wizard.optional`, `wizard.skipStep`, `wizard.needed_html`, `page.wizard.steps.household_html`; the other `page.wizard.steps.*` dots are renumbered 2–6.
+- New: `dashboard.summary.household.*` (the summary sentence that starts "For a household of 8 adults…"), `dashboard.perPerson.*`, `dashboard.categories.basisHousehold/typicalFor/typicalAbove/estimate`.
+- New: `page.faq.q9/a9` and `seo.faq.q9/a9` ("Which steps do I need to fill in?"); changed `seo.app.featureList[0]`.
+- Changed: `inputs.fields.income.help` and `wizard.steps.1.sub` now say income is the combined take-home pay of everyone who earns.
+- Removed: `page.wizard.skip` (the top "Skip to results" link; "See my results" uses `wizard.seeResults`) and `page.inputs.who`.
+- `inputs.household.of` and `inputs.household.alone` are dropped into sentences after "for" / "typical for" (`inputs.typical.tip`, `inputs.typical.higher`, `plan.limits.reason.*`, `rules.*.why`) as `{group}`, and into the summary as `{who}`. Please check they read naturally in each of those places.
+- `inputs.household.of` is "گھرانے ({who})" (oblique, before "کے لیے") with the counts in brackets; `inputs.household.alone` is also oblique ("اکیلے رہنے والے فرد"). A reviewer may prefer "8 بالغ افراد پر مشتمل گھرانے".
+- New: `methodology.toc.household`, `methodology.sections.household.title/p1–p4` (how typical amounts are scaled to the household, the OECD-modified equivalence scale and the official sources by household size).
+- (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household), and a new last sentence in `methodology.sections.household.p3`. Needs a native read.
+- (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
 
 ## Country articles ("5 Hidden Household Expense Leaks")
 
