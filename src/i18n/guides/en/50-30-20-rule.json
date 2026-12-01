@@ -9,8 +9,8 @@
   "summary": "A simple way to split your take-home pay into needs, wants and savings, with examples in five currencies and tips for when the numbers don't fit.",
   "readMinutes": 6,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-10-20",
-  "intro_html": "<p>Budgets often fail because they are too detailed. Dozens of categories, every receipt tracked, and after a few weeks most people give up.</p><p>The <strong>50/30/20 rule</strong> is a much simpler starting point. You split your take-home pay into just three parts: half for needs, less than a third for wants, and a fifth for savings and paying off debt. This guide explains each part, shows worked examples in several currencies and explains what to do when your life does not fit the neat numbers.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>The 50/30/20 rule splits your take-home pay into 50% for needs, 30% for wants and 20% for savings and debt payments.</strong> On $4,000 a month, that is $2,000 for needs, $1,200 for wants and $800 for savings and paying off debt.</p><p>Budgets often fail because they are too detailed. Dozens of categories, every receipt tracked, and after a few weeks most people give up.</p><p>The <strong>50/30/20 rule</strong> is a much simpler starting point. Instead of dozens of categories, you check just three. This guide explains each part, shows worked examples in several currencies and explains what to do when your life does not fit the neat numbers.</p>",
   "sections": [
     {
       "h2": "What is the 50/30/20 rule?",
@@ -21,8 +21,8 @@
       "body_html": "<h3>Needs (about 50%)</h3><p>Costs you cannot easily stop paying:</p><ul><li>Rent, mortgage or housing costs</li><li>Basic groceries</li><li>Electricity, gas, water and a basic phone or internet plan</li><li>Transport to work or school</li><li>School fees, medicine and insurance</li><li>The minimum payment on any loans</li></ul><h3>Wants (about 30%)</h3><p>Things you choose:</p><ul><li>Eating out, takeaway and food delivery</li><li>Streaming and other subscriptions</li><li>New clothes beyond the basics, gadgets and hobbies</li><li>Holidays, outings and gifts</li></ul><h3>Savings and debt (about 20%)</h3><ul><li>Your <a href=\"/guides/emergency-fund/\">emergency fund</a></li><li>Savings for big goals, such as a home, a wedding or education</li><li>Retirement or pension savings</li><li>Extra payments on debt above the minimum</li></ul><p><strong>A tip for grey areas:</strong> ask whether you would still pay for it if money were very tight. The basic version of a thing is a need; the upgrade is a want. A simple phone plan is a need; the latest phone is a want.</p>"
     },
     {
-      "h2": "Worked examples in five currencies",
-      "body_html": "<p>The maths is the same everywhere: take-home pay times 0.5, 0.3 and 0.2. The amounts below are round example figures to show the method, not typical salaries in each country.</p><ul><li><strong>Pakistan, PKR 150,000 a month:</strong> needs PKR 75,000, wants PKR 45,000, savings and debt PKR 30,000</li><li><strong>India, INR 60,000 a month:</strong> needs INR 30,000, wants INR 18,000, savings and debt INR 12,000</li><li><strong>United States, USD 4,000 a month:</strong> needs USD 2,000, wants USD 1,200, savings and debt USD 800</li><li><strong>United Kingdom, GBP 2,500 a month:</strong> needs GBP 1,250, wants GBP 750, savings and debt GBP 500</li><li><strong>UAE, AED 12,000 a month:</strong> needs AED 6,000, wants AED 3,600, savings and debt AED 2,400</li></ul><h3>A quick way to do it in your head</h3><ol><li>Halve your take-home pay. That is your needs limit.</li><li>Find a tenth of your pay and double it. That is your savings goal.</li><li>Whatever is left (three tenths) is for wants.</li></ol><p>Our <a href=\"/#app\">budget calculator</a> does this split for you in any currency and shows how your real spending compares.</p>"
+      "h2": "50/30/20 budget calculator and worked examples",
+      "body_html": "<p>The maths is the same everywhere: take-home pay times 0.5, 0.3 and 0.2. The amounts below are round example figures to show the method, not typical salaries in each country.</p><ul><li><strong>Pakistan, PKR 150,000 a month:</strong> needs PKR 75,000, wants PKR 45,000, savings and debt PKR 30,000</li><li><strong>India, INR 60,000 a month:</strong> needs INR 30,000, wants INR 18,000, savings and debt INR 12,000</li><li><strong>United States, USD 4,000 a month:</strong> needs USD 2,000, wants USD 1,200, savings and debt USD 800</li><li><strong>United Kingdom, GBP 2,500 a month:</strong> needs GBP 1,250, wants GBP 750, savings and debt GBP 500</li><li><strong>UAE, AED 12,000 a month:</strong> needs AED 6,000, wants AED 3,600, savings and debt AED 2,400</li></ul><h3>A quick way to do it in your head</h3><ol><li>Halve your take-home pay. That is your needs limit.</li><li>Find a tenth of your pay and double it. That is your savings goal.</li><li>Whatever is left (three tenths) is for wants.</li></ol><p><strong>Use our free <a href=\"/#app\">50/30/20 budget calculator</a>:</strong> enter your take-home pay and your bills, and it shows how much goes on needs, wants and savings, side by side with the 50/30/20 guideline, in any currency.</p>"
     },
     {
       "h2": "How to use the rule, step by step",
@@ -62,12 +62,8 @@
   ],
   "sources": [
     {
-      "title": "Bankrate: What is the 50/30/20 rule?",
-      "url": "https://www.bankrate.com/banking/what-is-the-50-30-20-rule/"
-    },
-    {
-      "title": "InCharge Debt Solutions: The 50/30/20 rule for budgeting",
-      "url": "https://www.incharge.org/financial-literacy/budgeting-saving/50-30-20-rule/"
+      "title": "Consumer Financial Protection Bureau: Learning about budgets (the 50-30-20 budget rule)",
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/learning-about-budgets/"
     }
   ]
 }

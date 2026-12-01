@@ -9,8 +9,8 @@
   "summary": "Find out what really uses your power, keep out of expensive slabs, run backup power cheaply during load-shedding, and check you are on a fair tariff.",
   "readMinutes": 7,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-10-20",
-  "intro_html": "<p>An electricity bill can feel like something that just happens to you. It arrives, it is higher than last month, and you pay it. But most of the bill comes from a few big appliances and a few habits, and those are things you can change.</p><p>This guide walks you through it step by step: read your bill, find the biggest users, cut waste, and then look at the parts that depend on where you live, such as slab tariffs, load-shedding and switching to a cheaper energy deal. You do not need to do everything. Pick the two or three steps that fit your home.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>To reduce your electricity bill, start with the appliances that heat, cool or run all day, then cut standby power and waste.</strong> In US homes, heating and air conditioning use more than half of all household energy (52% in 2020, US Energy Information Administration), standby power is 5–10% of home electricity use (Berkeley Lab), and turning the thermostat back 7–10°F for 8 hours a day can save as much as 10% a year on heating and cooling (US Department of Energy; check first if you have a heat pump).</p><p>An electricity bill can feel like something that just happens to you, but most of it comes from a few big appliances and a few habits, and those are things you can change.</p><p>This guide walks you through it step by step: read your bill, find the biggest users, cut waste, and then look at the parts that depend on where you live, such as slab tariffs, load-shedding and switching to a cheaper energy deal. You do not need to do everything. Pick the two or three steps that fit your home.</p>",
   "sections": [
     {
       "h2": "Start with your bill, not with the light bulbs",
@@ -68,6 +68,18 @@
     {
       "title": "NEPRA: QESCO tariff determination FY 2023-24 (definition of protected consumers)",
       "url": "https://nepra.org.pk/tariff/Tariff/DISCOs/QESCO/2023/TRF-571%20QESCO%20FY%202023-24%2014-07-2023%2018193-99.PDF"
+    },
+    {
+      "title": "US Energy Information Administration: Use of energy explained, energy use in homes (updated 18 December 2023)",
+      "url": "https://www.eia.gov/energyexplained/use-of-energy/homes.php"
+    },
+    {
+      "title": "Lawrence Berkeley National Laboratory: Standby power",
+      "url": "https://standby.lbl.gov/"
+    },
+    {
+      "title": "US Department of Energy: Home upgrades, energy-saving smart technology (updated 8 June 2026)",
+      "url": "https://www.energy.gov/save/home-upgrades"
     }
   ]
 }

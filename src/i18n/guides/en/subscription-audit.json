@@ -9,8 +9,8 @@
   "summary": "A step-by-step way to list every recurring charge in your household, decide what is worth keeping, and cancel the rest without stress.",
   "readMinutes": 6,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-10-20",
-  "intro_html": "<p>Subscriptions are easy to start and easy to forget. A streaming service here, extra cloud storage there, a fitness app you tried in January, a free trial that quietly turned into a paid plan. Each one feels small, so nobody looks at the total.</p><p>A <strong>subscription audit</strong> is simply sitting down once, finding every recurring charge, and asking: \"Do we still use this?\" It takes about an hour, it does not mean giving up the things you enjoy, and the money you free up comes back every single month. Here is how to do it, step by step.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>A subscription audit means listing every recurring charge, cancelling what nobody uses and moving the money you free up into savings.</strong> Small charges add up: one forgotten $15-a-month service costs $180 a year, and three cost $540.</p><p>Subscriptions are easy to start and easy to forget. A streaming service here, extra cloud storage there, a fitness app you tried in January, a free trial that quietly turned into a paid plan. Each one feels small, so nobody looks at the total.</p><p>A <strong>subscription audit</strong> is simply sitting down once, finding every recurring charge, and asking: \"Do we still use this?\" It takes about an hour, it does not mean giving up the things you enjoy, and the money you free up comes back every single month. Here is how to do it, step by step.</p>",
   "sections": [
     {
       "h2": "Why small subscriptions add up",
@@ -25,8 +25,8 @@
       "body_html": "<p>Now go through the list one line at a time. For each subscription, ask three simple questions:</p><ul><li><strong>Did anyone use it in the last month?</strong> If not, it is probably a cancel.</li><li><strong>Would we sign up again today, at this price?</strong> If the honest answer is no, it has stayed out of habit.</li><li><strong>Is there a free or cheaper way to get the same thing?</strong> Think of a public library card, free tiers of apps, or something you already pay for that does the same job.</li></ul><p>Then put each item in one of three groups:</p><ol><li><strong>Keep</strong>: used often and genuinely valued. No guilt needed.</li><li><strong>Cut</strong>: unused, forgotten or duplicated.</li><li><strong>Change</strong>: still wanted, but could cost less. For example, moving to a family or shared plan, choosing a version with adverts, dropping to a smaller storage tier, or switching from monthly to yearly billing if you are sure you will keep it all year.</li></ol><h3>Try a \"rotation\" for streaming</h3><p>Many families keep one streaming service at a time and switch every month or two. Watch the series you wanted, cancel, then join another. You still see everything, just not all at once.</p>"
     },
     {
-      "h2": "Step 3: Cancel the right way",
-      "body_html": "<p>Cancelling is usually quick, but a few habits make sure it actually sticks:</p><ul><li><strong>Cancel where you signed up.</strong> If you subscribed through an app store, cancel in the app store, not by deleting the app. Deleting an app does not stop the payment.</li><li><strong>Look for the cancel option in account settings</strong>, often under \"Plan\", \"Billing\" or \"Membership\". If you cannot find it, the help pages of the service usually explain the steps.</li><li><strong>Keep proof.</strong> Take a screenshot of the confirmation page or save the confirmation email.</li><li><strong>Check the next statement.</strong> Make sure the charge really stopped. If it did not, contact the company with your proof.</li><li><strong>Expect a special offer.</strong> Many services offer a discount when you try to leave. It is fine to accept it if you truly want the service, but do not let it change a clear \"cut\" decision.</li></ul><p>If a company keeps charging you after you have cancelled, your bank or card provider can often explain your options for disputing the payment. Rules differ from country to country, so ask them directly.</p>"
+      "h2": "Step 3: How to cancel subscriptions you don’t use",
+      "body_html": "<p>Cancelling is usually quick, but a few habits make sure it actually sticks:</p><ul><li><strong>Cancel where you signed up.</strong> If you subscribed through an app store, cancel in the app store, not by deleting the app. Deleting an app does not stop the payment.</li><li><strong>On an iPhone:</strong> open Settings, tap your name, then Subscriptions, choose the subscription and tap Cancel Subscription (Apple Support).</li><li><strong>On Android:</strong> go to your subscriptions in Google Play, select the one you want to cancel and tap Cancel subscription (Google Play Help).</li><li><strong>Look for the cancel option in account settings</strong>, often under \"Plan\", \"Billing\" or \"Membership\". If you cannot find it, the help pages of the service usually explain the steps.</li><li><strong>Keep proof.</strong> Take a screenshot of the confirmation page or save the confirmation email.</li><li><strong>Check the next statement.</strong> Make sure the charge really stopped. If it did not, contact the company with your proof.</li><li><strong>Expect a special offer.</strong> Many services offer a discount when you try to leave. It is fine to accept it if you truly want the service, but do not let it change a clear \"cut\" decision.</li></ul><p>If a company keeps charging you after you have cancelled, your bank or card provider can often explain your options for disputing the payment. Rules differ from country to country, so ask them directly.</p>"
     },
     {
       "h2": "Step 4: Stop subscriptions creeping back",
@@ -55,6 +55,19 @@
       "a": "Search your email for the name shown on your statement, and check your phone's app store and your mobile bill. If you still cannot identify it, contact your bank or card provider and ask them about it."
     }
   ],
-  "related": ["stop-impulse-spending", "cut-electricity-bill", "50-30-20-rule"],
-  "sources": []
+  "related": [
+    "stop-impulse-spending",
+    "cut-electricity-bill",
+    "50-30-20-rule"
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Cancel a subscription from Apple (published 29 September 2026)",
+      "url": "https://support.apple.com/en-us/118428"
+    },
+    {
+      "title": "Google Play Help: Cancel, pause, or change a subscription on Google Play",
+      "url": "https://support.google.com/googleplay/answer/7018481"
+    }
+  ]
 }
