@@ -10,7 +10,7 @@
   "readMinutes": 6,
   "datePublished": "2026-10-20",
   "dateModified": "2026-12-01",
-  "intro_html": "<p><strong>Many financial planners suggest an emergency fund of three to six months of essential costs</strong>: rent, food, utilities, transport and loan payments, not your full spending. Even a small starter fund helps: in the US, 63% of adults said they would cover a $400 emergency expense with cash or its equivalent in 2025, so more than a third would need another way to pay, according to the Federal Reserve.</p><p>A broken phone, a sudden doctor's bill, a car that won't start, a month with less work than usual: surprises like these happen to every household.</p><p>An <strong>emergency fund</strong> is money you put aside only for these moments. It keeps a bad week from turning into debt, borrowed money from relatives, or missed bills. This guide explains how much to aim for, where to keep it and how to build it one small step at a time.</p>",
+  "intro_html": "<p><strong>Aim for an emergency fund of three to six months of essential costs</strong>, the rule of thumb from MoneyHelper, the UK government-backed money guidance service. Essential costs are rent, food, utilities, transport and loan payments, not your full spending; Australia’s government Moneysmart site suggests a target of three months. Even a small starter fund helps: in the US, 63% of adults said they would cover a $400 emergency expense with cash or its equivalent in 2025, so more than a third would need another way to pay, according to the Federal Reserve.</p><p>A broken phone, a sudden doctor's bill, a car that won't start, a month with less work than usual: surprises like these happen to every household.</p><p>An <strong>emergency fund</strong> is money you put aside only for these moments. It keeps a bad week from turning into debt, borrowed money from relatives, or missed bills. This guide explains how much to aim for, where to keep it and how to build it one small step at a time.</p>",
   "sections": [
     {
       "h2": "What an emergency fund is (and what it is not)",
@@ -18,7 +18,7 @@
     },
     {
       "h2": "How much should you have in an emergency fund?",
-      "body_html": "<p>There is no single right number. Many financial planners suggest saving <strong>three to six months of essential costs</strong>. That means what you must pay to keep going: rent or housing, food, utilities, transport, loan payments and medicine. It does not mean your full spending, so your target is often smaller than you fear.</p><h3>When a smaller target may be enough</h3><ul><li>Two adults in the household both earn a steady income</li><li>Your job is secure and your costs are low</li><li>You have no children or other people relying on you</li></ul><h3>When a bigger target may be wiser</h3><ul><li>Your income changes month to month (self-employed, gig, farm or seasonal work)</li><li>You are the only earner in the family</li><li>You support parents or other relatives</li><li>You rent and could face a move at short notice</li><li>Health costs are mostly paid out of your own pocket where you live</li></ul><p>Some families with very uneven income aim for more than six months. Others start with a much smaller goal. Both are fine. What matters is a number that feels right for your family and that you can actually reach.</p>"
+      "body_html": "<p>There is no single right number. MoneyHelper, the UK government-backed money guidance service, calls <strong>three to six months of essential costs</strong> a good rule of thumb, and Australia’s government Moneysmart site calls three months a good target, with more if you are thinking long term. Essential costs are what you must pay to keep going: rent or housing, food, utilities, transport, loan payments and medicine. It does not mean your full spending, so your target is often smaller than you fear.</p><h3>When a smaller target may be enough</h3><ul><li>Two adults in the household both earn a steady income</li><li>Your job is secure and your costs are low</li><li>You have no children or other people relying on you</li></ul><h3>When a bigger target may be wiser</h3><ul><li>Your income changes month to month (self-employed, gig, farm or seasonal work)</li><li>You are the only earner in the family</li><li>You support parents or other relatives</li><li>You rent and could face a move at short notice</li><li>Health costs are mostly paid out of your own pocket where you live</li></ul><p>Some families with very uneven income aim for more than six months. Others start with a much smaller goal. Both are fine. What matters is a number that feels right for your family and that you can actually reach.</p>"
     },
     {
       "h2": "Work out your own target in four steps",
@@ -40,7 +40,7 @@
   "faq": [
     {
       "q": "How much should be in an emergency fund?",
-      "a": "Many financial planners suggest three to six months of essential costs, such as housing, food, utilities, transport and loan payments. Aim for the higher end if your income changes month to month or you are the only earner. If that feels far off, start with enough for one common surprise, such as a repair, then build to one month of essentials."
+      "a": "MoneyHelper, the UK government-backed money guidance service, suggests three to six months of essential costs, such as housing, food, utilities, transport and loan payments; Australia’s Moneysmart suggests three months. Aim for the higher end if your income changes month to month or you are the only earner. If that feels far off, start with enough for one common surprise, such as a repair, then build to one month of essentials."
     },
     {
       "q": "Is three months of savings enough for an emergency fund?",
@@ -72,6 +72,14 @@
     {
       "title": "Federal Reserve: Economic Well-Being of U.S. Households in 2025 (May 2026), executive summary",
       "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm"
+    },
+    {
+      "title": "MoneyHelper (UK government-backed): Emergency savings, how much is enough?",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    },
+    {
+      "title": "Moneysmart (Australian Government, ASIC): Save for an emergency fund (updated 8 October 2026)",
+      "url": "https://moneysmart.gov.au/saving/save-for-an-emergency-fund"
     }
   ]
 }
