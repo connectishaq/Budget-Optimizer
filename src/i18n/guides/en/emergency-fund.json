@@ -9,8 +9,8 @@
   "summary": "What an emergency fund is, how to work out a target that fits your family, and simple steps to build one, even if you can only start small.",
   "readMinutes": 6,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-11-13",
-  "intro_html": "<p>A broken phone, a sudden doctor's bill, a car that won't start, a month with less work than usual. Surprises like these happen to every household. The question is not whether they will come, but how you will pay for them when they do.</p><p>An <strong>emergency fund</strong> is money you put aside only for these moments. It keeps a bad week from turning into debt, borrowed money from relatives, or missed bills. This guide explains how much to aim for, where to keep it and how to build it one small step at a time.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>Many financial planners suggest an emergency fund of three to six months of essential costs</strong>: rent, food, utilities, transport and loan payments, not your full spending. Even a small starter fund helps: in the US, 63% of adults said they would cover a $400 emergency expense with cash or its equivalent in 2025, so more than a third would need another way to pay, according to the Federal Reserve.</p><p>A broken phone, a sudden doctor's bill, a car that won't start, a month with less work than usual: surprises like these happen to every household.</p><p>An <strong>emergency fund</strong> is money you put aside only for these moments. It keeps a bad week from turning into debt, borrowed money from relatives, or missed bills. This guide explains how much to aim for, where to keep it and how to build it one small step at a time.</p>",
   "sections": [
     {
       "h2": "What an emergency fund is (and what it is not)",
@@ -25,7 +25,7 @@
       "body_html": "<ol><li><strong>List your essential monthly costs.</strong> Look at the last two or three months of spending. Write down only the things you could not stop paying for.</li><li><strong>Add them up.</strong> This is your one-month figure. For example, if essentials come to about half of your take-home pay, one month of emergency savings is about half a month's pay.</li><li><strong>Choose a number of months.</strong> Use the lists above. Three months is a common starting point for a steady income; more if your income is uneven.</li><li><strong>Multiply.</strong> One month's essentials times the number of months gives your target.</li></ol><p>If you already use our <a href=\"/#app\">budget calculator</a>, your needs total is a good place to start for step 1. Write your target down somewhere you will see it.</p>"
     },
     {
-      "h2": "How to build it when money is tight",
+      "h2": "How to build an emergency fund",
       "body_html": "<p>A target of several months can feel impossible. Break it into stages instead.</p><h3>Stage 1: a small starter fund</h3><p>Aim first for enough to cover one common surprise, such as a repair or a doctor's visit. The US Consumer Financial Protection Bureau suggests thinking about the unexpected costs you have had before and what they cost. Even a small amount gives some security.</p><h3>Stage 2: one month of essentials</h3><p>Once the starter fund is there, keep going until you can cover one full month.</p><h3>Stage 3: your full target</h3><p>Then build slowly towards three, six or however many months you chose.</p><h3>Ways to keep saving</h3><ul><li><strong>Pay yourself first.</strong> Move a fixed amount to savings on payday, before you spend anything else. An automatic transfer makes it easier.</li><li><strong>Start with a small share.</strong> Even a twentieth of your take-home pay adds up over a year. Raise it when you can.</li><li><strong>Save one-off money.</strong> Put all or part of a bonus, tax refund, gift or festival money straight into the fund.</li><li><strong>Plug leaks.</strong> Cancel a subscription you do not use and move that amount to savings each month. Our <a href=\"/guides/subscription-audit/\">subscription audit guide</a> shows how.</li><li><strong>Use a committee or savings group carefully.</strong> In Pakistan, India and many other countries, families save through a rotating group (committee, chit or similar). This can help, but the money is only yours on your turn, so it works best alongside a fund you can reach at any time.</li></ul><p>If you are starting from nothing, our guide on <a href=\"/guides/stop-living-paycheck-to-paycheck/\">how to stop living paycheck to paycheck</a> shows how to build a first small buffer.</p>"
     },
     {
@@ -38,6 +38,10 @@
     }
   ],
   "faq": [
+    {
+      "q": "How much should be in an emergency fund?",
+      "a": "Many financial planners suggest three to six months of essential costs, such as housing, food, utilities, transport and loan payments. Aim for the higher end if your income changes month to month or you are the only earner. If that feels far off, start with enough for one common surprise, such as a repair, then build to one month of essentials."
+    },
     {
       "q": "Is three months of savings enough for an emergency fund?",
       "a": "For many households with a steady income, three months of essential costs is a sensible goal. If your income is uneven or you are the only earner, you may feel safer with more."
@@ -64,6 +68,10 @@
     {
       "title": "An essential guide to building an emergency fund (Consumer Financial Protection Bureau)",
       "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+    },
+    {
+      "title": "Federal Reserve: Economic Well-Being of U.S. Households in 2025 (May 2026), executive summary",
+      "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm"
     }
   ]
 }

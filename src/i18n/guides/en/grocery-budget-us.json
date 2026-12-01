@@ -13,8 +13,8 @@
   "summary": "Official BLS figures for what US singles, couples and families of four spend on groceries, the USDA Food Plan costs for a healthy diet, and how to set your own budget.",
   "readMinutes": 8,
   "datePublished": "2026-11-05",
-  "dateModified": "2026-11-23",
-  "intro_html": "<p>Groceries are one of the biggest flexible costs in a US household budget, and one of the easiest to underestimate. A few extra trips to the store, a couple of delivery orders and the month's food money is gone.</p><p>This guide gives you official reference points: what US households <strong>actually spend</strong> on food at home, from the Bureau of Labor Statistics (BLS), and how the U.S. Department of Agriculture's <strong>Food Plans</strong> describe a reasonable food budget at four cost levels. Then it shows how to turn those into a number that fits your family.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>A US family of four spends about $743 a month on groceries</strong>: four-person households spent $8,912 on food at home in 2025, according to the Bureau of Labor Statistics (BLS). Across all households, the average is about $541 a month.</p><p>This guide gives you official reference points: what US households <strong>actually spend</strong> on food at home, and how the U.S. Department of Agriculture's <strong>Food Plans</strong> describe a reasonable food budget at four cost levels. Then it helps you set your own.</p>",
   "sections": [
     {
       "h2": "Quick answer: average US grocery bill per week and per month",
@@ -43,8 +43,8 @@
   ],
   "faq": [
     {
-      "q": "How much does the average US family of four spend on groceries?",
-      "a": "In the BLS Consumer Expenditure Surveys for 2025, four-person households spent an average of $8,912 a year on food at home, about $743 a month by our calculation. For comparison, USDA's Thrifty Food Plan for a reference family of four cost $1,024.00 a month in September 2026."
+      "q": "How much should a family of 4 spend on groceries?",
+      "a": "US four-person households spent an average of $8,912 a year on food at home in 2025, about $743 a month by our calculation (BLS). For a healthy diet with every meal made at home, USDA’s Thrifty Food Plan for a reference family of four cost $1,024.00 a month in September 2026; the other three plans cost more."
     },
     {
       "q": "How much does a single person in the US spend on groceries?",

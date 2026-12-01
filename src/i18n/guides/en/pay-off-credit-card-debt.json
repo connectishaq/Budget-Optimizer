@@ -9,8 +9,8 @@
   "summary": "Two simple ways to pay off credit card debt, highest interest first (avalanche) or smallest balance first (snowball), with a worked example and tips to stay on track.",
   "readMinutes": 7,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-11-23",
-  "intro_html": "<p>Credit card debt can feel heavy. You pay every month, yet the balance barely moves. That is because card interest is usually high, and when you pay only the minimum, much of your payment goes to interest instead of the amount you actually owe.</p><p>The good news: with a clear plan, you can <strong>pay off credit card debt</strong> faster than you might think. This guide explains, in plain words, how card interest works, the two most popular payoff methods (the <em>avalanche</em> and the <em>snowball</em>), and the habits that help you stay debt-free afterwards.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>To pay off credit card debt faster, pay the minimum on every card, then put every extra amount on the card with the highest interest rate</strong> (the avalanche method). That matters because card interest is expensive: in the US, cards that charged interest averaged <strong>22.36% a year</strong> in the third quarter of 2026, according to the Federal Reserve (a preliminary figure).</p><p>When you pay only the minimum, much of each payment goes to interest instead of the amount you actually owe, so the balance barely moves.</p><p>This guide explains, in plain words, how card interest works, the two most popular payoff methods (the <em>avalanche</em> and the <em>snowball</em>), and the habits that help you stay debt-free afterwards.</p>",
   "sections": [
     {
       "h2": "Why paying only the minimum keeps you stuck",
@@ -33,8 +33,8 @@
       "body_html": "<p>Here is a simple, made-up example. The numbers are only an illustration, so read them in your own currency, whether that is rupees, dollars, pounds or dirhams.</p><p>A family has three cards and can pay <strong>800 a month</strong> in total toward debt:</p><ul><li><strong>Card A</strong>: balance 1,000, interest rate 18% a year, minimum 30.</li><li><strong>Card B</strong>: balance 4,000, interest rate 30% a year, minimum 120.</li><li><strong>Card C</strong>: balance 2,500, interest rate 22% a year, minimum 75.</li></ul><p>The minimums add up to 225, so there is <strong>575 extra</strong> each month.</p><h3>Avalanche order</h3><p>Card B first (30%), then Card C (22%), then Card A (18%). The extra 575 goes on Card B, which is the most expensive. It takes longer to clear the first card, but less interest builds up overall.</p><h3>Snowball order</h3><p>Card A first (smallest balance), then Card C, then Card B. With the extra 575, Card A is cleared in about two months. That frees up its 30 minimum, so the family now puts 680 on Card C each month, and so on.</p><p>In this example, the avalanche would usually save more interest, because Card B's rate is much higher than the others. The snowball gives an early win in month two. Both get the family out of debt, as long as they keep paying 800 every month and stop adding new charges.</p>"
     },
     {
-      "h2": "Which method should you choose?",
-      "body_html": "<p>There is no single right answer. The best method is the one you will keep doing month after month.</p><ul><li>If you are motivated by numbers and want to pay the least interest, the <strong>avalanche</strong> may suit you.</li><li>If you need to see progress to keep going, or you feel overwhelmed by many cards, the <strong>snowball</strong> may suit you.</li><li>Some people mix them: clear one very small card first for a quick win, then switch to highest interest first.</li></ul><h3>Ways to find extra money for payments</h3><ul><li>Do a <a href=\"/guides/subscription-audit/\">subscription audit</a> and move what you save to your debt.</li><li>Cut spending leaks such as impulse buys. Our guide on how to <a href=\"/guides/stop-impulse-spending/\">stop impulse spending</a> can help.</li><li>Put any bonus, gift money or tax refund toward the target card.</li><li>Ask your card provider whether they can lower your interest rate. The answer may be no, but it costs nothing to ask.</li></ul><p>Some people also look at moving debt to a lower-rate option, such as a balance transfer or a consolidation loan. These can help in some cases but often come with fees, time limits or conditions, and they vary a lot by country. Read the terms carefully, and if you are unsure, a free, non-profit debt advice service in your country can explain your options.</p>"
+      "h2": "Debt avalanche vs snowball: which is better?",
+      "body_html": "<p><strong>The avalanche costs less; the snowball gives quicker wins.</strong> In the worked example above, both clear the debt in 11 months, but the avalanche pays about 887 in interest and the snowball about 1,053, so the avalanche saves about 167. The snowball clears its first card in month 2; the avalanche in month 7 (our calculation, interest charged monthly). The best method is the one you will keep doing month after month.</p><ul><li>If you are motivated by numbers and want to pay the least interest, the <strong>avalanche</strong> may suit you.</li><li>If you need to see progress to keep going, or you feel overwhelmed by many cards, the <strong>snowball</strong> may suit you.</li><li>Some people mix them: clear one very small card first for a quick win, then switch to highest interest first.</li></ul><h3>Ways to find extra money for payments</h3><ul><li>Do a <a href=\"/guides/subscription-audit/\">subscription audit</a> and move what you save to your debt.</li><li>Cut spending leaks such as impulse buys. Our guide on how to <a href=\"/guides/stop-impulse-spending/\">stop impulse spending</a> can help.</li><li>Put any bonus, gift money or tax refund toward the target card.</li><li>Ask your card provider whether they can lower your interest rate. The answer may be no, but it costs nothing to ask.</li></ul><p>Some people also look at moving debt to a lower-rate option, such as a balance transfer or a consolidation loan. These can help in some cases but often come with fees, time limits or conditions, and they vary a lot by country. Read the terms carefully, and if you are unsure, a free, non-profit debt advice service in your country can explain your options.</p>"
     },
     {
       "h2": "Stop the debt from coming back",
@@ -42,6 +42,10 @@
     }
   ],
   "faq": [
+    {
+      "q": "How do I pay off credit card debt?",
+      "a": "List every card with its balance, interest rate and minimum payment. Pay every minimum on time, then put all the extra money you can on one card at a time: the highest interest rate first (avalanche) or the smallest balance first (snowball). In the US, cards that charged interest averaged 22.36% a year in the third quarter of 2026 (Federal Reserve, preliminary), so every extra payment saves real money."
+    },
     {
       "q": "Is the avalanche or snowball method better for paying off credit card debt?",
       "a": "The avalanche usually saves the most interest, while the snowball gives faster early wins that help many people stay motivated. The better choice is the one you will stick with every month."
@@ -59,6 +63,19 @@
       "a": "It depends on your situation and where you live. Closing a card can remove temptation, but in some credit systems it may affect your score, so check how it works in your country before deciding."
     }
   ],
-  "related": ["emergency-fund", "subscription-audit", "stop-impulse-spending"],
-  "sources": []
+  "related": [
+    "emergency-fund",
+    "subscription-audit",
+    "stop-impulse-spending"
+  ],
+  "sources": [
+    {
+      "title": "Federal Reserve: Consumer Credit G.19, release of November 6, 2026 (credit card interest rates)",
+      "url": "https://www.federalreserve.gov/releases/g19/current/"
+    },
+    {
+      "title": "Consumer Financial Protection Bureau: Credit cards",
+      "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/"
+    }
+  ]
 }

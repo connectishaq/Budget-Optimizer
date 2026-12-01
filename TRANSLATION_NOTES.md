@@ -1221,6 +1221,7 @@ Translated from English in one pass, not yet reviewed by a native speaker:
 - New: `methodology.toc.household`, `methodology.sections.household.title/p1–p4` (how typical amounts are scaled to the household, the OECD-modified equivalence scale and the official sources by household size).
 - (2026-12-01) New: `inputs.typical.rentNote` (rent isn't scaled to the household), and a new last sentence in `methodology.sections.household.p3`. Needs a native read.
 - (2026-12-01) Budget style and savings amounts: needs native review. New: `inputs.household.styleLine_html`, `styleChange`, `styleHide`, `styleAuto`, `styles.alone/couple/family/shared` (the line under the household counters, "Budget style: Shared or large household · Change"), `plan.saveAmount` ("Save {amount}" on each savings idea and each bill in the bill-by-bill plan; `{amount}` already includes "/month"). Changed: `page.inputs.householdType` (now "Budget style") and `help.text.profile`. Check that the verb in `plan.saveAmount` reads naturally before an amount like "Rs 3,000/month".
+- (2026-12-01) New first FAQ in the Urdu guides `pay-off-credit-card-debt` ("کریڈٹ کارڈ کا قرض کیسے اتاروں؟") and `emergency-fund` ("ایمرجنسی فنڈ میں کتنی رقم ہونی چاہیے؟"), added to match new English FAQs. Translated in one pass; needs a native read. The English versions also gained a new opening paragraph and a renamed H2 with US figures (Federal Reserve); the Urdu guides keep their own opening, as those US figures don't fit a Pakistani reader.
 
 ## Country articles ("5 Hidden Household Expense Leaks")
 
