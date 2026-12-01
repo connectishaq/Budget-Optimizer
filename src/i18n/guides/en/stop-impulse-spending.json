@@ -9,8 +9,8 @@
   "summary": "Why impulse buys happen, and simple habits that put a pause between wanting something and paying for it, online and in shops.",
   "readMinutes": 6,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-10-20",
-  "intro_html": "<p>An impulse buy is anything you did not plan to buy before you saw it. One small one is harmless. The problem is that they are easy to repeat: a snack at the till, a sale notification, a “only 2 left” message, a late-night scroll that ends in three parcels.</p><p>You do not need iron willpower to stop impulse spending. Shops and apps are designed to make buying fast and easy. The trick is to add a little friction back in, so there is a pause between “I want that” and “paid”. This guide shows you how.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>To stop impulse spending, put a pause between wanting something and paying for it: wait 24 hours before any unplanned buy, and 30 days for bigger items.</strong> The pause matters because buying is built to be fast: the US Federal Trade Commission has reported on “dark patterns”, designs that can trick or manipulate people into buying, and 16% of US adults used buy now, pay later in the past year, according to the Federal Reserve’s survey for 2025.</p><p>An impulse buy is anything you did not plan to buy before you saw it. One small one is harmless; the problem is that they are easy to repeat: a snack at the till, a sale notification, a “only 2 left” message, a late-night scroll that ends in three parcels.</p><p>You do not need iron willpower to stop impulse spending. Shops and apps are designed to make buying fast and easy. The trick is to add a little friction back in, so there is a pause between “I want that” and “paid”. This guide shows you how.</p>",
   "sections": [
     {
       "h2": "Why we buy on impulse",
@@ -21,12 +21,12 @@
       "body_html": "<p>Look back at your bank or card statement and mobile wallet for the last month. Mark every purchase you did not plan. For each one, try to remember:</p><ul><li>When was it? Time of day, day of the week, payday?</li><li>Where was it? Which app or shop?</li><li>How were you feeling?</li></ul><p>Most people find a clear pattern, such as late evenings on a phone, the weekend after payday, or one particular shopping app. Add up the total too. Seeing a month of small buys as one number is often the moment that makes change feel worth it.</p><p>You do not have to cut every unplanned buy. Pick the one or two patterns that cost you the most and start there. Small, specific changes, such as “no shopping apps after 10 pm”, are easier to keep than a vague promise to spend less.</p>"
     },
     {
-      "h2": "Use a waiting rule",
+      "h2": "How to stop impulse buying: use a waiting rule",
       "body_html": "<p>The simplest tool is a waiting period before any unplanned purchase. Many people use:</p><ul><li><strong>A 24-hour rule</strong> for small and medium items.</li><li><strong>A 30-day rule</strong> for larger items, such as electronics, furniture or clothes above a set amount.</li></ul><p>Write the item and its price on a list (a note on your phone works). When the time is up, ask yourself: Do I still want it? Where will it go? What will I stop using because of it? Can I pay for it from this month’s budget without touching savings? Often the urge has passed, and you simply delete it from the list.</p><p>Choose a limit that suits your income. For one family it might be a small amount; for another, a tenth of a week’s take-home pay. The point is to have a rule decided in advance, not in the moment.</p>"
     },
     {
       "h2": "Make online shopping harder",
-      "body_html": "<p>Online shopping is fast because every step has been removed. Put some of those steps back.</p><ul><li><strong>Delete saved cards</strong> from shopping sites and apps, so you have to type the number each time.</li><li><strong>Log out</strong> of shopping accounts, or remove the apps from your phone and use the website only when you need something.</li><li><strong>Unsubscribe from sale emails</strong> and turn off shopping app notifications.</li><li><strong>Leave items in the basket</strong> overnight instead of checking out straight away.</li><li><strong>Mute or unfollow</strong> accounts that mostly make you want to buy things.</li><li><strong>Be careful with “buy now, pay later”.</strong> Splitting a price into small payments makes it feel cheaper, but it is still the full price, and missed payments can bring fees.</li></ul><h3>In shops</h3><ul><li>Go with a written list and avoid browsing when you are hungry or tired.</li><li>Take a set amount of cash for markets or weekend shopping and leave the card at home.</li><li>Walk past the displays near the till. They are there for impulse buys.</li></ul>"
+      "body_html": "<p>Online shopping is fast because every step has been removed. Put some of those steps back.</p><ul><li><strong>Delete saved cards</strong> from shopping sites and apps, so you have to type the number each time.</li><li><strong>Log out</strong> of shopping accounts, or remove the apps from your phone and use the website only when you need something.</li><li><strong>Unsubscribe from sale emails</strong> and turn off shopping app notifications.</li><li><strong>Leave items in the basket</strong> overnight instead of checking out straight away.</li><li><strong>Mute or unfollow</strong> accounts that mostly make you want to buy things.</li><li><strong>Be careful with “buy now, pay later”.</strong> Splitting a price into small payments makes it feel cheaper, but it is still the full price, and missed payments can bring fees. In the US, slightly more than a quarter of buy now, pay later users were late with a payment in 2025 (Federal Reserve).</li></ul><h3>In shops</h3><ul><li>Go with a written list and avoid browsing when you are hungry or tired.</li><li>Take a set amount of cash for markets or weekend shopping and leave the card at home.</li><li>Walk past the displays near the till. They are there for impulse buys.</li></ul>"
     },
     {
       "h2": "Give yourself guilt-free spending money",
@@ -60,5 +60,18 @@
     "pay-off-credit-card-debt",
     "first-salary-budget"
   ],
-  "sources": []
+  "sources": [
+    {
+      "title": "Federal Reserve: Economic Well-Being of U.S. Households in 2025 (May 2026), Credit: Buy Now, Pay Later",
+      "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-credit.htm"
+    },
+    {
+      "title": "Federal Trade Commission: Bringing Dark Patterns to Light (staff report, September 2022)",
+      "url": "https://www.ftc.gov/reports/bringing-dark-patterns-light"
+    },
+    {
+      "title": "Federal Trade Commission: FTC report shows rise in sophisticated dark patterns designed to trick and trap consumers (15 September 2022)",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers"
+    }
+  ]
 }

@@ -9,8 +9,8 @@
   "summary": "A simple way to work out what your family really spends on food, set a monthly grocery budget you can keep, and spend less without eating worse.",
   "readMinutes": 6,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-10-20",
-  "intro_html": "<p>Food is one of the few bills every family pays every single week. It is also one of the easiest to let slip. A few extra snacks here, a forgotten bag of vegetables there, one more takeaway on a busy night, and the month's food money is gone before the month is.</p><p>The good news is that groceries are also one of the most flexible parts of a budget. Unlike rent or school fees, you decide what goes in the basket every time you shop. This guide shows you how to find your real number, set a grocery budget for your family that fits your income, and save money without going hungry or eating badly.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>A US family of four spends about $743 a month on groceries, and a UK family of two adults and two children about £98.30 a week (about £426 a month)</strong>, according to official surveys (BLS for 2025; ONS for April 2024 to March 2025). Your own number depends on where you live, who you feed and how you cook, so this guide shows you how to set one that fits.</p><p>Food is one of the few bills every family pays every single week. It is also one of the easiest to let slip. A few extra snacks here, a forgotten bag of vegetables there, one more takeaway on a busy night, and the month's food money is gone before the month is.</p><p>The good news is that groceries are also one of the most flexible parts of a budget. Unlike rent or school fees, you decide what goes in the basket every time you shop. The steps below help you find your real number and save money without going hungry or eating badly.</p>",
   "sections": [
     {
       "h2": "Step 1: Find out what you really spend now",
@@ -25,7 +25,7 @@
       "body_html": "<p>A meal plan is the single most useful tool for a family food budget. It does not need to be fancy. A sheet of paper on the fridge is enough.</p><ul><li><strong>Check what you already have.</strong> Look in the fridge, freezer and cupboards first, and build a few meals around what needs using up.</li><li><strong>Plan for the week, not just tonight.</strong> List main meals for five to seven days, plus breakfasts and school lunches.</li><li><strong>Cook once, eat twice.</strong> A big pot of dal, curry, stew, beans or soup can cover dinner and the next day's lunch.</li><li><strong>Keep a few cheap fallback meals.</strong> Eggs, rice, lentils, pasta or flatbread with vegetables stop a tired evening turning into an expensive takeaway.</li><li><strong>Plan one leftovers night.</strong> It clears the fridge and costs almost nothing.</li></ul><p>Then write a shopping list from the plan. Only the things on the plan go on the list.</p>"
     },
     {
-      "h2": "Step 4: Shop smarter, not harder",
+      "h2": "Step 4: How to save money on groceries when you shop",
       "body_html": "<p>How you shop matters as much as what you buy. These habits help most families spend less on the same food.</p><ul><li><strong>Stick to the list.</strong> If something is not on it, wait until next week. If you still want it then, add it.</li><li><strong>Do not shop hungry.</strong> Eat first. It is easier to walk past snacks on a full stomach.</li><li><strong>Compare the unit price.</strong> Look at the price per kilo, per litre or per 100 grams, not the price on the pack. Bigger is not always cheaper.</li><li><strong>Try store brands and loose produce.</strong> Own-label staples are often similar in quality. Loose fruit and vegetables can cost less than pre-packed ones.</li><li><strong>Buy in bulk only what you use.</strong> Rice, flour, lentils, oil and tea keep well. Fresh food bought in bulk often ends up in the bin.</li><li><strong>Shop the season.</strong> Fruit and vegetables in season are usually cheaper and taste better.</li><li><strong>Fewer trips, less spending.</strong> Every extra visit is a chance to pick up something unplanned.</li></ul><h3>Local tips</h3><p>In Pakistan and India, the weekly bazaar, sabzi mandi or Sunday market is often cheaper than supermarkets for fresh produce, especially near closing time. In the UK and US, reduced-price stickers late in the day and supermarket loyalty schemes can help, as long as the deal is for something already on your list. In the UAE and Saudi Arabia, comparing hypermarket offers with local groceries can be worth a few minutes, and many families buy staples in larger packs before Ramadan and Eid when they are on promotion.</p>"
     },
     {
@@ -40,7 +40,7 @@
   "faq": [
     {
       "q": "How much should a family spend on groceries each month?",
-      "a": "There is no single right amount, because food prices, family size and eating habits vary so much. Start with what you really spent over the last one to three months, then aim to trim it a little at a time while still eating well."
+      "a": "As a guide, US four-person households spent about $743 a month on food at home in 2025 (BLS), and UK households of two adults and two children spent £98.30 a week, about £426 a month, between April 2024 and March 2025 (ONS). The right amount for you depends on local prices, family size and how you cook: start with what you really spent over the last one to three months, then trim it a little at a time while still eating well."
     },
     {
       "q": "Should cleaning products and toiletries be in the grocery budget?",
@@ -59,6 +59,27 @@
       "a": "It is clearer to keep takeaway, restaurants and food delivery in a separate line. That way you can see how much goes on convenience and decide if you want to change it."
     }
   ],
-  "related": ["cut-electricity-bill", "stop-impulse-spending", "50-30-20-rule"],
-  "sources": []
+  "related": [
+    "cut-electricity-bill",
+    "stop-impulse-spending",
+    "50-30-20-rule"
+  ],
+  "sources": [
+    {
+      "title": "BLS: Consumer Expenditure Surveys 2025, Table 1400, size of consumer unit (xlsx)",
+      "url": "https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-size-2025.xlsx"
+    },
+    {
+      "title": "BLS: Consumer Expenditures news release, 2025 data (October 2026)",
+      "url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm"
+    },
+    {
+      "title": "ONS: Family spending workbook 2, expenditure by income and household composition, FYE 2025 (Table A23, released 11 June 2026)",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/datasets/familyspendingworkbook2expenditurebyincome"
+    },
+    {
+      "title": "ONS: Family spending in the UK, April 2024 to March 2025 (bulletin)",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/april2024tomarch2025"
+    }
+  ]
 }

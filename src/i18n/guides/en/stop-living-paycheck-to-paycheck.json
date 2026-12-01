@@ -9,8 +9,8 @@
   "summary": "Seven practical steps to get a little ahead of your bills, build a buffer between payday and spending, and stop the end-of-month squeeze.",
   "readMinutes": 8,
   "datePublished": "2026-11-05",
-  "dateModified": "2026-11-05",
-  "intro_html": "<p>Living paycheck to paycheck, or payday to payday, means each month's money is gone before the next lot arrives. There's nothing left to fall back on, so one late payment, one car repair or one expensive week can tip you into an overdraft or onto a credit card. It is stressful, and it is far more common than people admit, including among people with decent incomes.</p><p>The way out is rarely one big change. It is a handful of small, deliberate steps that slowly put a gap between the money coming in and the money going out. This guide walks through seven of them, in the order that tends to work best, with worked examples in dollars and pounds.</p>",
+  "dateModified": "2026-12-01",
+  "intro_html": "<p><strong>To stop living paycheck to paycheck, build a small cash buffer first, then line up bills with payday, cut the costs that matter and slowly get one month ahead.</strong> You are far from alone: in 2025, only 63% of US adults said they would cover a $400 emergency expense with cash or its equivalent, according to the Federal Reserve.</p><p>Living paycheck to paycheck, or payday to payday, means each month's money is gone before the next lot arrives. There's nothing left to fall back on, so one late payment, one car repair or one expensive week can tip you into an overdraft or onto a credit card. It is stressful, and it happens on decent incomes too.</p><p>The way out is rarely one big change. It is a handful of small, deliberate steps that slowly put a gap between the money coming in and the money going out. This guide walks through seven of them, in the order that tends to work best, with worked examples in dollars and pounds.</p>",
   "sections": [
     {
       "h2": "The seven steps at a glance",
@@ -61,6 +61,10 @@
     "zero-based-budgeting-vs-50-30-20"
   ],
   "sources": [
+    {
+      "title": "Federal Reserve: Economic Well-Being of U.S. Households in 2025 (May 2026), executive summary",
+      "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm"
+    },
     {
       "title": "Consumer Financial Protection Bureau: Budgeting, how to create a budget and stick with it",
       "url": "https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/"
