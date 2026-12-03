@@ -13,6 +13,7 @@ export const GUIDE_BASES = Object.fromEntries(Object.entries(BASES).filter(([lan
 export const GUIDE_SLUGS = [
   'emergency-fund',
   '50-30-20-rule',
+  'how-much-income-for-rent',
   'first-salary-budget',
   'student-budget',
   'cut-electricity-bill',

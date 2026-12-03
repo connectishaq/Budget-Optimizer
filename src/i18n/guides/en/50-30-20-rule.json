@@ -9,7 +9,7 @@
   "summary": "A simple way to split your take-home pay into needs, wants and savings, with examples in five currencies and tips for when the numbers don't fit.",
   "readMinutes": 6,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-03",
   "intro_html": "<p><strong>The 50/30/20 rule splits your take-home pay into 50% for needs, 30% for wants and 20% for savings and debt payments.</strong> On $4,000 a month, that is $2,000 for needs, $1,200 for wants and $800 for savings and paying off debt.</p><p>Budgets often fail because they are too detailed. Dozens of categories, every receipt tracked, and after a few weeks most people give up.</p><p>The <strong>50/30/20 rule</strong> is a much simpler starting point. Instead of dozens of categories, you check just three. This guide explains each part, shows worked examples in several currencies and explains what to do when your life does not fit the neat numbers.</p>",
   "sections": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "h2": "When 50/30/20 does not fit your life",
-      "body_html": "<p>For many families, needs take far more than half. Rent in big cities, a large family or a single income can push needs to 60% or 70%. That does not mean you are failing. It means the rule needs adjusting.</p><h3>Common variations</h3><ul><li><strong>60/20/20 or 70/20/10:</strong> more for needs, less for wants, and some saving still protected. Many planners suggest keeping at least a small, regular saving even when money is tight.</li><li><strong>50/20/30:</strong> if you are paying off expensive debt or saving for a home, you might move part of the wants share to savings for a while.</li><li><strong>Low or irregular income:</strong> start with whatever you can save, even a small share, and build up. Our guide to <a href=\"/guides/irregular-income/\">saving on an irregular income</a> has more ideas.</li></ul><h3>Things to watch</h3><ul><li><strong>Family support.</strong> In Pakistan, India, the Gulf and many other places, sending money to parents or relatives is part of normal life. Decide whether it is a need or comes from savings, and be consistent.</li><li><strong>Big yearly costs.</strong> Festivals, school fees and annual bills can be divided by twelve and set aside each month inside the matching group.</li><li><strong>High-interest debt.</strong> If you have credit card debt, putting extra money there often helps more than saving at a lower rate. See our <a href=\"/guides/pay-off-credit-card-debt/\">credit card debt guide</a>.</li></ul><p>If the ratios don't fit at all, a line-by-line plan may suit you better. See <a href=\"/guides/zero-based-budgeting-vs-50-30-20/\">zero-based budgeting vs the 50/30/20 rule</a>.</p>"
+      "body_html": "<p>For many families, needs take far more than half. Rent in big cities, a large family or a single income can push needs to 60% or 70%. That does not mean you are failing. It means the rule needs adjusting. To check rent on its own, see <a href=\"/guides/how-much-income-for-rent/\">how much of your income should go to rent</a>.</p><h3>Common variations</h3><ul><li><strong>60/20/20 or 70/20/10:</strong> more for needs, less for wants, and some saving still protected. Many planners suggest keeping at least a small, regular saving even when money is tight.</li><li><strong>50/20/30:</strong> if you are paying off expensive debt or saving for a home, you might move part of the wants share to savings for a while.</li><li><strong>Low or irregular income:</strong> start with whatever you can save, even a small share, and build up. Our guide to <a href=\"/guides/irregular-income/\">saving on an irregular income</a> has more ideas.</li></ul><h3>Things to watch</h3><ul><li><strong>Family support.</strong> In Pakistan, India, the Gulf and many other places, sending money to parents or relatives is part of normal life. Decide whether it is a need or comes from savings, and be consistent.</li><li><strong>Big yearly costs.</strong> Festivals, school fees and annual bills can be divided by twelve and set aside each month inside the matching group.</li><li><strong>High-interest debt.</strong> If you have credit card debt, putting extra money there often helps more than saving at a lower rate. See our <a href=\"/guides/pay-off-credit-card-debt/\">credit card debt guide</a>.</li></ul><p>If the ratios don't fit at all, a line-by-line plan may suit you better. See <a href=\"/guides/zero-based-budgeting-vs-50-30-20/\">zero-based budgeting vs the 50/30/20 rule</a>.</p>"
     },
     {
       "h2": "Making it stick",
@@ -44,7 +44,7 @@
     },
     {
       "q": "Does rent count as a need in the 50/30/20 rule?",
-      "a": "Yes, housing is a need. If your rent alone takes most of your pay, adjust the split, for example to 60/20/20, rather than giving up on budgeting."
+      "a": "Yes, housing is a need. A common guideline is to keep housing under about 30% of your income, which leaves the rest of the 50% for other needs. If your rent alone takes most of your pay, adjust the split, for example to 60/20/20, rather than giving up on budgeting."
     },
     {
       "q": "Where do loan payments go in the 50/30/20 rule?",

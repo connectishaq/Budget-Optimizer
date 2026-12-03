@@ -1,0 +1,85 @@
+{
+  "slug": "how-much-income-for-rent",
+  "keyword": "how much of your income should go to rent",
+  "seo": {
+    "title": "How Much of Your Income Should Go to Rent?",
+    "description": "The 30% rent rule, what HUD calls cost-burdened, gross vs take-home pay, what US renters really spend, and worked examples for $3,000 to $5,000 a month."
+  },
+  "h1": "How much of your income should go to rent? The 30% rule explained",
+  "summary": "The 30% guideline, where it comes from, how much US renters actually spend, worked examples on take-home pay and what to do when 30% isn't realistic.",
+  "readMinutes": 7,
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "intro_html": "<p><strong>The common guideline is to spend no more than 30% of your income on rent.</strong> The US Department of Housing and Urban Development (HUD) counts a household as cost-burdened when housing takes more than 30% of its income, and severely cost-burdened when it takes more than 50%.</p><p>One detail changes the answer a lot: <strong>which income</strong>. Official figures like HUD's and the Census Bureau's use income <em>before</em> tax. Most people budget from their <em>take-home pay</em>, the amount that lands in their account. Our <a href=\"/#app\">budget calculator</a> also uses take-home pay, so its housing check is stricter than the official one. This guide explains the rule, shows what renters really spend, and covers what to do when 30% isn't realistic.</p>",
+  "sections": [
+    {
+      "h2": "The 30% rule and where it comes from",
+      "body_html": "<p>The 30% line is a long-standing US measure of housing affordability. As the Census Bureau puts it, households are considered cost-burdened when they spend more than 30% of their income on rent, mortgage payments and other housing costs, according to HUD, and households spending more than 50% are considered severely cost-burdened.</p><p>Three things are worth knowing about how this is measured:</p><ul><li><strong>It counts more than rent.</strong> In the Census Bureau's American Community Survey (ACS), \"gross rent\" is the rent itself plus the average monthly cost of electricity, gas, water and sewer, and heating fuels, if the renter pays them. So the 30% is meant to cover rent <em>and</em> basic utilities.</li><li><strong>It uses income before tax.</strong> The ACS compares gross rent with total household income, and wages are counted before deductions for taxes, pensions and other items.</li><li><strong>It is a warning line, not a target.</strong> Spending 30% doesn't mean you should. If you can live well for less, the difference can go to savings.</li></ul><p>The same 30% idea is used in other countries. In the UK, the Office for National Statistics (ONS) treats renting as affordable if a private-renting household would spend 30% or less of its gross income on rent.</p>"
+    },
+    {
+      "h2": "Gross or take-home pay: why it matters",
+      "body_html": "<p><strong>Gross pay</strong> is what you earn before tax and other deductions. <strong>Take-home pay</strong> (net pay) is what is left after them. Because take-home pay is smaller, 30% of it buys less rent than 30% of gross pay.</p><p>An example: someone earns $5,000 a month before tax and takes home $4,000.</p><ul><li>30% of gross pay: $1,500 a month in rent. That is 37.5% of their take-home pay.</li><li>30% of take-home pay: $1,200 a month in rent.</li></ul><p>Both answers are \"30% of income\", but they are $300 a month apart. When you compare yourself with official figures, use gross pay. When you plan your own month, take-home pay is safer, because it is the money you actually have to spend.</p><h3>How our calculator scores housing</h3><p>The calculator asks for monthly take-home pay, so all its housing checks use take-home pay:</p><ul><li><strong>Budget health score:</strong> housing under 30% of take-home pay is counted as comfortable and earns full points. The points fall gradually above 30% and reach zero at 50%.</li><li><strong>Savings ideas:</strong> if rent or mortgage is above 35% of take-home pay, the calculator flags it as a warning sign and suggests ways to lower it.</li></ul><p>So 30% of take-home pay is the comfortable level, and 35% is the point where we suggest acting. In the example above, 35% of take-home pay ($1,400) sits close to 30% of gross pay ($1,500). For many earners, the calculator's 35% warning line is roughly where HUD's cost-burden line falls once tax is taken out.</p>"
+    },
+    {
+      "h2": "How much US renters actually spend",
+      "body_html": "<p>Many renters spend well over 30%. In September 2024 the Census Bureau reported, from the 2023 American Community Survey, that <strong>over 21 million renter households spent more than 30% of their income on housing costs</strong>. That is 49.7%, nearly half, of the 42.5 million renter households for which rent burden is calculated.</p><p>Remember that this uses gross rent (rent plus utilities) and income before tax. Measured against take-home pay, the share of each paycheck going to housing is higher still.</p><p>England shows a similar picture. The ONS reported that private renters on a median household income could expect to spend 36.3% of their income on an average-priced rented home in England in the financial year ending 2024, compared with 25.9% in Wales and 25.3% in Northern Ireland. The ONS uses average (mean) rents and median gross household incomes for this measure.</p><p>If your rent is above 30%, you are in large company. It still matters, though: every extra dollar on rent is a dollar that can't go to savings, debt or the unexpected.</p>"
+    },
+    {
+      "h2": "Worked example: rent at 30% of take-home pay",
+      "body_html": "<p>This table shows rent at 30% of take-home pay (the calculator's comfortable level) and at 35% (the point where it suggests lowering housing costs). The amounts are round examples, not typical incomes.</p><table><thead><tr><th>Take-home pay a month</th><th>Rent at 30%</th><th>Rent at 35%</th><th>Left after rent at 30%</th></tr></thead><tbody><tr><td>$3,000</td><td>$900</td><td>$1,050</td><td>$2,100</td></tr><tr><td>$4,000</td><td>$1,200</td><td>$1,400</td><td>$2,800</td></tr><tr><td>$5,000</td><td>$1,500</td><td>$1,750</td><td>$3,500</td></tr></tbody></table><p>If your utilities are billed separately, include them when you compare, because the official 30% line includes them. For example, on $4,000 take-home pay with $200 a month of utilities, rent of $1,000 brings housing to $1,200, or 30%.</p><p><strong>Quick maths:</strong> multiply your monthly take-home pay by 0.3. To go the other way, divide a rent by 0.3 to see the take-home pay it needs: $1,500 rent needs $5,000 a month to stay at 30%.</p>"
+    },
+    {
+      "h2": "When 30% doesn't work",
+      "body_html": "<p>The 30% guideline is a useful check, but it doesn't fit every household.</p><ul><li><strong>High-cost cities.</strong> Where rents are high, 30% may not cover even a small flat. Spending more on rent can still make sense if it cuts commuting costs or lets you live without a car. Count those savings when you compare.</li><li><strong>Single incomes.</strong> One earner pays the whole rent, so the share is naturally higher than for a couple splitting it. A higher rent share leaves less room for error, so an emergency fund matters even more.</li><li><strong>Shared households.</strong> If you share with flatmates, work out the share on <em>your</em> part of the rent and your own pay, not the total rent.</li><li><strong>Lower incomes.</strong> On a low income, 30% may leave too little for food and bills, even if the rent looks affordable by the rule. On a high income, 30% may be more than you need to spend.</li></ul><h3>A broader check: the 50/30/20 rule</h3><p>Instead of judging rent alone, look at all your needs together. The <a href=\"/guides/50-30-20-rule/\">50/30/20 rule</a> suggests about 50% of take-home pay for needs, including rent, utilities, groceries, transport and minimum loan payments. If rent takes 40%, the other needs have to fit in about 10%, which is very tight. If rent is high but your other needs are low, the overall budget may still work.</p><p>The best test is simple: after rent and other essentials, can you still save something every month and cover a surprise bill?</p>"
+    },
+    {
+      "h2": "How to bring your rent down",
+      "body_html": "<ul><li><strong>Negotiate at renewal.</strong> Look at similar listings a couple of months before your lease ends. If they are cheaper, ask your landlord to match them, or offer to sign a longer lease for a lower rent.</li><li><strong>Share.</strong> A flatmate or a lodger can cut your share of rent and utilities sharply.</li><li><strong>Move to a smaller or cheaper place.</strong> One fewer bedroom or a neighbourhood a little further out can save more than many small cuts combined. Include moving costs and any longer commute in the sums.</li><li><strong>Cut the utility part.</strong> Since the 30% line includes utilities, lower energy and water bills help too. See our guides to <a href=\"/guides/utility-bills-us/\">average US utility bills</a> and <a href=\"/guides/cut-electricity-bill/\">reducing your electricity bill</a>.</li><li><strong>Look for help if your rent is a hardship.</strong> If housing takes half your income or more, check whether you qualify for local rental assistance or housing programs.</li><li><strong>Raise the other side.</strong> Extra income lowers your rent share just as a cheaper rent does.</li></ul>"
+    },
+    {
+      "h2": "Check your own rent in the calculator",
+      "body_html": "<p>Enter your monthly take-home pay and your rent in our free <a href=\"/#app\">household budget calculator</a>. It shows what share of your pay goes on housing, scores it as part of your budget health (full points under 30%), and suggests ways to cut it if it is above 35%. It also puts your rent next to your other bills, so you can see whether the whole budget works, not just the rent. Your numbers stay in your browser.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much of my income should go to rent?",
+      "a": "A common guideline is no more than 30% of your income. HUD counts households spending more than 30% of income on housing as cost-burdened, and more than 50% as severely cost-burdened. Our calculator treats under 30% of take-home pay as comfortable and flags more than 35% as a warning sign."
+    },
+    {
+      "q": "Is 30% of gross or net income?",
+      "a": "Official measures such as HUD's cost-burden figures and the Census Bureau's rent data use income before tax (gross). For your own budget, using take-home (net) pay is safer, because that is the money you actually spend. 30% of take-home pay means a lower rent than 30% of gross pay."
+    },
+    {
+      "q": "Does the 30% include utilities?",
+      "a": "In Census Bureau data, yes. Gross rent includes rent plus the average cost of electricity, gas, water and sewer, and heating fuels when the renter pays them. If your utilities are billed separately, add them to your rent before comparing with 30%."
+    },
+    {
+      "q": "How many US renters spend more than 30% of their income on housing?",
+      "a": "In 2023, nearly half. The Census Bureau reported that over 21 million renter households, 49.7% of the 42.5 million for which rent burden is calculated, spent more than 30% of their income on housing costs."
+    },
+    {
+      "q": "What if my rent is more than 30% of my income?",
+      "a": "It is common, but leaves less room for saving. Check your whole budget: if your other needs are low and you can still save each month, it may work. If not, look at negotiating at renewal, sharing, moving somewhere cheaper or lowering utility bills."
+    }
+  ],
+  "related": [
+    "50-30-20-rule",
+    "stop-living-paycheck-to-paycheck",
+    "utility-bills-us"
+  ],
+  "sources": [
+    {
+      "title": "US Census Bureau: press release CB24-150 on renter households that are cost-burdened, 12 September 2024 (2023 ACS; states HUD's cost-burden definition)",
+      "url": "https://www.census.gov/newsroom/press-releases/2024/renter-households-cost-burdened-race.html"
+    },
+    {
+      "title": "US Census Bureau: American Community Survey 2023 Subject Definitions (gross rent, gross rent as a percentage of household income, income)",
+      "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2023_ACSSubjectDefinitions.pdf"
+    },
+    {
+      "title": "Office for National Statistics: Private rental affordability, England, Wales and Northern Ireland: 2024",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/2024"
+    }
+  ]
+}
