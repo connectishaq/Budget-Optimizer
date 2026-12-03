@@ -14,6 +14,7 @@ export const GUIDE_SLUGS = [
   'emergency-fund',
   '50-30-20-rule',
   'how-much-income-for-rent',
+  'how-much-to-save-each-month',
   'first-salary-budget',
   'student-budget',
   'cut-electricity-bill',
