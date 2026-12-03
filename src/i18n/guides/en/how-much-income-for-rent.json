@@ -10,11 +10,11 @@
   "readMinutes": 7,
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
-  "intro_html": "<p><strong>The common guideline is to spend no more than 30% of your income on rent.</strong> The US Department of Housing and Urban Development (HUD) counts a household as cost-burdened when housing takes more than 30% of its income, and severely cost-burdened when it takes more than 50%.</p><p>One detail changes the answer a lot: <strong>which income</strong>. Official figures like HUD's and the Census Bureau's use income <em>before</em> tax. Most people budget from their <em>take-home pay</em>, the amount that lands in their account. Our <a href=\"/#app\">budget calculator</a> also uses take-home pay, so its housing check is stricter than the official one. This guide explains the rule, shows what renters really spend, and covers what to do when 30% isn't realistic.</p>",
+  "intro_html": "<p><strong>The common guideline is to spend no more than 30% of your income on rent.</strong> The US Department of Housing and Urban Development (HUD) counts a household as cost-burdened when housing takes more than 30% of its income, and severely cost-burdened when it takes more than 50%.</p><p>One detail changes the answer a lot: <strong>which income</strong>. Census Bureau figures on rent use income <em>before</em> tax. Most people budget from their <em>take-home pay</em>, the amount that lands in their account. Our <a href=\"/#app\">budget calculator</a> also uses take-home pay, so its housing check is stricter than the official one. This guide explains the rule, shows what renters really spend, and covers what to do when 30% isn't realistic.</p>",
   "sections": [
     {
       "h2": "The 30% rule and where it comes from",
-      "body_html": "<p>The 30% line is a long-standing US measure of housing affordability. As the Census Bureau puts it, households are considered cost-burdened when they spend more than 30% of their income on rent, mortgage payments and other housing costs, according to HUD, and households spending more than 50% are considered severely cost-burdened.</p><p>Three things are worth knowing about how this is measured:</p><ul><li><strong>It counts more than rent.</strong> In the Census Bureau's American Community Survey (ACS), \"gross rent\" is the rent itself plus the average monthly cost of electricity, gas, water and sewer, and heating fuels, if the renter pays them. So the 30% is meant to cover rent <em>and</em> basic utilities.</li><li><strong>It uses income before tax.</strong> The ACS compares gross rent with total household income, and wages are counted before deductions for taxes, pensions and other items.</li><li><strong>It is a warning line, not a target.</strong> Spending 30% doesn't mean you should. If you can live well for less, the difference can go to savings.</li></ul><p>The same 30% idea is used in other countries. In the UK, the Office for National Statistics (ONS) treats renting as affordable if a private-renting household would spend 30% or less of its gross income on rent.</p>"
+      "body_html": "<p>The 30% line is a long-standing US measure of housing affordability. HUD defines cost burden as monthly housing costs, including utilities, that exceed 30% of monthly income. Severe cost burden is housing costs that exceed 50% of monthly income.</p><p>Three things are worth knowing about how this is measured:</p><ul><li><strong>It counts more than rent.</strong> In the Census Bureau's American Community Survey (ACS), \"gross rent\" is the rent itself plus the average monthly cost of electricity, gas, water and sewer, and heating fuels, if the renter pays them. So the 30% is meant to cover rent <em>and</em> basic utilities.</li><li><strong>It uses income before tax.</strong> The ACS compares gross rent with total household income, and wages are counted before deductions for taxes, pensions and other items.</li><li><strong>It is a warning line, not a target.</strong> Spending 30% doesn't mean you should. If you can live well for less, the difference can go to savings.</li></ul><p>The same 30% idea is used in other countries. In the UK, the Office for National Statistics (ONS) treats renting as affordable if a private-renting household would spend 30% or less of its gross income on rent.</p>"
     },
     {
       "h2": "Gross or take-home pay: why it matters",
@@ -22,7 +22,7 @@
     },
     {
       "h2": "How much US renters actually spend",
-      "body_html": "<p>Many renters spend well over 30%. In September 2024 the Census Bureau reported, from the 2023 American Community Survey, that <strong>over 21 million renter households spent more than 30% of their income on housing costs</strong>. That is 49.7%, nearly half, of the 42.5 million renter households for which rent burden is calculated.</p><p>Remember that this uses gross rent (rent plus utilities) and income before tax. Measured against take-home pay, the share of each paycheck going to housing is higher still.</p><p>England shows a similar picture. The ONS reported that private renters on a median household income could expect to spend 36.3% of their income on an average-priced rented home in England in the financial year ending 2024, compared with 25.9% in Wales and 25.3% in Northern Ireland. The ONS uses average (mean) rents and median gross household incomes for this measure.</p><p>If your rent is above 30%, you are in large company. It still matters, though: every extra dollar on rent is a dollar that can't go to savings, debt or the unexpected.</p>"
+      "body_html": "<p>Many renters spend well over 30%. According to the Census Bureau's 2025 American Community Survey, <strong>about 22.5 million renter households (51.8%) paid 30% or more of their income in rent and utilities in 2025</strong>, out of 43.4 million renter households for which the share can be worked out (our calculation from Census Table DP04).</p><ul><li>9.4% paid between 30% and 34.9% of their income.</li><li>42.4% paid 35% or more. That is above the 35% line where our calculator suggests lowering housing costs.</li><li>The median gross rent (rent plus utilities) was $1,557 a month. To keep that at 30%, a household would need about $5,190 a month before tax (our calculation).</li></ul><p>Remember that this uses gross rent (rent plus utilities) and income before tax. Measured against take-home pay, the share of each paycheck going to housing is higher still.</p><p>England shows a similar picture. The ONS reported that private renters on a median household income could expect to spend 36.3% of their income on an average-priced rented home in England in the financial year ending 2024, compared with 25.9% in Wales and 25.3% in Northern Ireland. The ONS uses average (mean) rents and median gross household incomes for this measure.</p><p>If your rent is above 30%, you are in large company. It still matters, though: every extra dollar on rent is a dollar that can't go to savings, debt or the unexpected.</p>"
     },
     {
       "h2": "Worked example: rent at 30% of take-home pay",
@@ -48,15 +48,15 @@
     },
     {
       "q": "Is 30% of gross or net income?",
-      "a": "Official measures such as HUD's cost-burden figures and the Census Bureau's rent data use income before tax (gross). For your own budget, using take-home (net) pay is safer, because that is the money you actually spend. 30% of take-home pay means a lower rent than 30% of gross pay."
+      "a": "The Census Bureau's rent data use income before tax (gross). For your own budget, using take-home (net) pay is safer, because that is the money you actually spend. 30% of take-home pay means a lower rent than 30% of gross pay."
     },
     {
       "q": "Does the 30% include utilities?",
       "a": "In Census Bureau data, yes. Gross rent includes rent plus the average cost of electricity, gas, water and sewer, and heating fuels when the renter pays them. If your utilities are billed separately, add them to your rent before comparing with 30%."
     },
     {
-      "q": "How many US renters spend more than 30% of their income on housing?",
-      "a": "In 2023, nearly half. The Census Bureau reported that over 21 million renter households, 49.7% of the 42.5 million for which rent burden is calculated, spent more than 30% of their income on housing costs."
+      "q": "How many US renters spend 30% or more of their income on rent?",
+      "a": "Just over half. In 2025, about 22.5 million renter households (51.8%) paid 30% or more of their income in rent and utilities, and 42.4% paid 35% or more (our calculation from Census Bureau American Community Survey Table DP04)."
     },
     {
       "q": "What if my rent is more than 30% of my income?",
@@ -70,8 +70,12 @@
   ],
   "sources": [
     {
-      "title": "US Census Bureau: press release CB24-150 on renter households that are cost-burdened, 12 September 2024 (2023 ACS; states HUD's cost-burden definition)",
-      "url": "https://www.census.gov/newsroom/press-releases/2024/renter-households-cost-burdened-race.html"
+      "title": "HUD Office of Policy Development and Research: CHAS: Background (cost burden and severe cost burden)",
+      "url": "https://www.huduser.gov/portal/node/6635"
+    },
+    {
+      "title": "US Census Bureau: 2025 American Community Survey 1-Year Estimates, Table DP04, United States (gross rent as a percentage of household income; accessed 3 December 2026)",
+      "url": "https://data.census.gov/table/ACSDP1Y2025.DP04"
     },
     {
       "title": "US Census Bureau: American Community Survey 2023 Subject Definitions (gross rent, gross rent as a percentage of household income, income)",
