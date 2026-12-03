@@ -17,7 +17,7 @@
 - [How much should you have in an emergency fund?](__SITE_URL__/guides/emergency-fund/): working out a target and building one step by step
 - [The 50/30/20 rule explained](__SITE_URL__/guides/50-30-20-rule/): splitting take-home pay into needs, wants and savings, with worked examples
 - [How much of your income should go to rent?](__SITE_URL__/guides/how-much-income-for-rent/): the 30% rule, HUD's cost-burden definition, gross vs take-home pay, and what US renters actually spend (Census ACS)
-- [How much should you save each month?](__SITE_URL__/guides/how-much-to-save-each-month/): 20% of take-home pay as a starting point, saving when 20% isn't possible, emergency fund targets, and US, UK and Pakistan saving averages
+- [How much should you save each month?](__SITE_URL__/guides/how-much-to-save-each-month/): 20% of take-home pay as a starting point, saving when 20% isn't possible, emergency fund targets, and US, UK and Pakistan saving averages (Urdu, Pakistan-focused: __SITE_URL__/ur-pk/guides/how-much-to-save-each-month/)
 - [How to pay off credit card debt faster](__SITE_URL__/guides/pay-off-credit-card-debt/): the avalanche and snowball methods with a worked example
 - [How to make a budget on your first salary](__SITE_URL__/guides/first-salary-budget/): a first budget that lasts the whole month
 - [Student budget](__SITE_URL__/guides/student-budget/): managing money on a grant, allowance or part-time job
