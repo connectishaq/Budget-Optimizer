@@ -22,7 +22,7 @@
     },
     {
       "h2": "Build an emergency fund first",
-      "body_html": "<p>An emergency fund, money set aside for surprises such as a repair, a medical bill or a gap in income, is usually the first thing to save for, because it stops one bad month from turning into debt. Our calculator aims for <strong>3 months of essential bills</strong> first, then <strong>6 months</strong>, and keeps sharing some of your savings towards it until you get there; the CFPB notes that the amount you need depends on your situation. Our guide to <a href=\"/guides/emergency-fund/\">how much to keep in an emergency fund</a> covers working out your own target, where to keep the money and how to build it step by step.</p>"
+      "body_html": "<p>An emergency fund, money set aside for surprises such as a repair, a medical bill or a gap in income, is usually the first thing to save for, because it stops one bad month from turning into debt. Our calculator aims for <strong>3 months of essential bills</strong> first, then <strong>6 months</strong>, and keeps sharing some of your savings towards it until you get there; the CFPB notes that the amount you need depends on your situation. In the UK, the government-backed MoneyHelper suggests three to six months' essential outgoings, kept in an instant access savings account. Our guide to <a href=\"/guides/emergency-fund/\">how much to keep in an emergency fund</a> covers working out your own target, where to keep the money and how to build it step by step.</p>"
     },
     {
       "h2": "Worked examples",
@@ -72,6 +72,10 @@
     {
       "title": "Consumer Financial Protection Bureau: An essential guide to building an emergency fund",
       "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+    },
+    {
+      "title": "MoneyHelper (UK government-backed): Emergency savings – how much is enough? (accessed 3 December 2026)",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     },
     {
       "title": "US Bureau of Economic Analysis: Personal Income and Outlays, October 2026 (released 25 November 2026)",
