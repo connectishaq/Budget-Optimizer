@@ -6,3 +6,5 @@ dist
 demo-backup-6-months.json
 # Marketing screenshots and logo exports (made locally, not part of the site)
 marketing-assets/
+# Local audit notes (kept on this device, not in the repo)
+AUDIT_FINDINGS.md
