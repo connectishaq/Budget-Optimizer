@@ -1434,8 +1434,8 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 
 | Value | Current | Why it needs checking |
 |---|---|---|
-| `inflation` | 5.2 | RBI FY27 CPI projection of 5.2% (Oct 2026 MPC, via smallcase; rbi.org.in blocks automated access). October 2026 CPI was reported at 6.09%, above the RBI's 6% upper limit, but that could not be confirmed on MoSPI (site unreachable). To re-check after 4 Dec 2026: the RBI MPC meets 2–4 Dec. |
-| `returns.savings` | 6.25 | SBI 1-year FD rate of 6.25% (Sept 2026) as reported by Upstox; the linked article does not show it and sbi.co.in could not be reached on 24 Nov 2026, so it needs confirmation on SBI's rate page. Repo rate 5.50% (Oct 2026 MPC). To re-check after 4 Dec 2026: the RBI MPC meets 2–4 Dec. |
+| `inflation` | 5.2 | Default kept at 5.2%, the RBI FY2026-27 CPI projection from the Oct 2026 MPC (via smallcase). The Dec 2026 MPC projection for FY2026-27 is 5.3% as reported (RBI, 4 Dec 2026); not yet confirmed on rbi.org.in. All-India CPI inflation was 6.09% in October 2026 (provisional; September final 5.54%), above the RBI's 6% upper limit (MoSPI, released 12 Nov 2026). The RBI raised the repo rate by 50 bps to 6.00% on 4 Dec 2026. |
+| `returns.savings` | 6.25 | SBI 1-year FD rate of 6.25% (Sept 2026) as reported by Upstox; the linked article does not show it and sbi.co.in could not be reached on 24 Nov 2026, so it needs confirmation on SBI's rate page. The 6.25% predates the RBI's 4 Dec 2026 repo rate rise from 5.50% to 6.00% (SDF 5.75%, MSF and Bank Rate 6.25%). |
 | `returns.balanced` | 8.5 | Blend of ~6.5% fixed deposits and ~11% equity; judgement, not a published figure. |
 | `returns.shares` | 12 | Nifty 50 total-return CAGR is ~12.4–12.7% since 1995; rounded down for a mostly-shares portfolio after costs. |
 | `defaults.loanApr` | 13 | From the v1 INR personal-loan sample; bank personal loans run roughly 10.5–24% depending on profile. |
@@ -1552,7 +1552,9 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 **Sources**
 
 - [v1 INR benchmark set (src/engine/profiles.js, commit ee4576a)](git:ee4576a:src/engine/profiles.js): all ranges, thresholds, category shares, one-off costs and sample budgets (ported unchanged)
-- [RBI MPC October 2026: repo raised to 5.50%, FY27 CPI forecast 5.2% (smallcase summary; re-check after the 2–4 Dec 2026 MPC)](https://www.smallcase.com/blog/rbi-october-2026-monetary-policy-repo-rate-inflation/): inflation
+- [RBI MPC October 2026: repo raised to 5.50%, FY27 CPI forecast 5.2% (smallcase summary; superseded by the 4 Dec 2026 MPC)](https://www.smallcase.com/blog/rbi-october-2026-monetary-policy-repo-rate-inflation/): inflation
+- [Reserve Bank of India, official X account, 4 Dec 2026: repo rate raised by 50 bps to 6.00% (from 5.50%); SDF 5.75%, MSF and Bank Rate 6.25% (MPC resolution: RBI press release 2026-2027/1639; rbi.org.in blocks automated and browser access)](https://x.com/RBI/status/2128721086288453795): inflation, returns.savings
+- [MoSPI: Press Release of CPI for October 2026 (base 2024=100), released 12 Nov 2026 (all-India CPI inflation 6.09%, provisional; September final 5.54%)](https://mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf): inflation
 - [Upstox — RBI MPC preview, Oct 2026 (cites SBI 1-year FD 6.25%; figure not shown on the page, needs confirmation)](https://upstox.com/news/personal-finance/financial-regulations/rbi-mpc-october-2026-will-repo-rate-rise-25-bps-what-borrowers-and-fd-savers-should-know/article-201240/): returns.savings
 - [NSE press release: Nifty 50 returns Nov 1995–Feb 2026 (11.23% price, 12.74% TRI CAGR)](https://nsearchives.nseindia.com//web/pressrelease/2026-03/PR_cc_09032026_20260309214332.pdf): returns.longTerm
 - [Bajaj AMC — Nifty 50 historical returns (20-year CAGR ~11.1% price / ~12.4% TRI)](https://www.bajajamc.com/knowledge-centre/nifty-50-historical-returns): returns.longTerm, returns.shares
