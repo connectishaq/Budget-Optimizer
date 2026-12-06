@@ -21,6 +21,7 @@ export const GUIDE_SLUGS = [
   'stop-impulse-spending',
   'subscription-audit',
   'pay-off-credit-card-debt',
+  'is-a-balance-transfer-worth-it',
   'family-grocery-budget',
   'irregular-income',
   'sinking-funds',
