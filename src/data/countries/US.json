@@ -101,7 +101,7 @@
             1800
           ],
           "verify": true,
-          "note": "ACS 2024 median gross rent $1,487 (Census, official; the 2025 figure could not be checked). Apartment List (Oct 2026: 1-bed $1,220) and Zillow (typical asking rent about $1,950) are private listing data, not re-checked because the sites block automated access. Range kept as an estimate."
+          "note": "ACS 2025 median gross rent $1,557 (Census, official; Table DP04, verified 3 Dec 2026). Apartment List (Oct 2026: 1-bed $1,220) and Zillow (typical asking rent about $1,950) are private listing data, not re-checked because the sites block automated access. Range kept as an estimate."
         },
         "homeIns": [
           12,
@@ -246,7 +246,7 @@
             2600
           ],
           "verify": true,
-          "note": "No official national rent series for family-size homes. ACS 2024 median gross rent is $1,487 (Census); private listing data (Zillow typical asking rent about $1,950; Apartment List 2-bed $1,374, Oct 2026; not re-checked) put houses above that. Range kept as an estimate."
+          "note": "No official national rent series for family-size homes. ACS 2025 median gross rent is $1,557 (Census); private listing data (Zillow typical asking rent about $1,950; Apartment List 2-bed $1,374, Oct 2026; not re-checked) put houses above that. Range kept as an estimate."
         },
         "homeIns": [
           100,
@@ -399,7 +399,7 @@
             2100
           ],
           "verify": true,
-          "note": "Between the ACS 2024 median gross rent ($1,487, Census) and Zillow's typical asking rent (about $1,950; private listing data, not re-checked) for big-city flats. Range kept as an estimate."
+          "note": "Between the ACS 2025 median gross rent ($1,557, Census) and Zillow's typical asking rent (about $1,950; private listing data, not re-checked) for big-city flats. Range kept as an estimate."
         },
         "homeIns": [
           15,
@@ -890,9 +890,9 @@
       "usedFor": "income (median household $87,460; post-tax $76,060)"
     },
     {
-      "title": "Census Bureau ACS 2024 1-year, median gross rent (table B25064)",
-      "url": "https://data.census.gov/table/ACSDT1Y2024.B25064",
-      "usedFor": "rent (US median gross rent $1,487)"
+      "title": "U.S. Census Bureau, 2025 American Community Survey 1-Year Estimates, Table DP04, United States (verified 3 Dec 2026)",
+      "url": "https://data.census.gov/table/ACSDP1Y2025.DP04",
+      "usedFor": "rent (US median gross rent $1,557)"
     },
     {
       "title": "Apartment List National Rent Report, Oct 2026 (private listing data)",

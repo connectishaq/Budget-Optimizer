@@ -17,7 +17,7 @@ Reviewed 2026-10-20. All amounts are monthly USD unless stated otherwise. Source
 | Value | Result | Old → new | Source / reason |
 |---|---|---|---|
 | income | Confirmed | 3200-5200 | BLS Q2 2026 median full-time $1,251/wk; take-home is our tax estimate |
-| rent | Confirmed | 1200-1800 | ACS 2024 median gross rent $1,487; Apartment List 1-bed $1,220; Zillow ~$1,950 |
+| rent | Confirmed | 1200-1800 | ACS 2025 median gross rent $1,557 (DP04); Apartment List 1-bed $1,220; Zillow ~$1,950 |
 | groceries | Changed | 250-350 → 280-420 | BLS CE 2024 one-person food at home $3,395/yr; USDA food plans |
 | electricity | Changed | 45-85 → 60-110 | EIA RECS 2020 apartment kWh × EIA 2026 price 18.2¢ ≈ $92 |
 | fuel | Changed | 60-120 → 90-180 | BLS CE 2022 one-person gasoline $1,590/yr at $3.95/gal, rescaled to AAA ~$4.30 (Oct 2026) |
@@ -40,7 +40,7 @@ Reviewed 2026-10-20. All amounts are monthly USD unless stated otherwise. Source
 | Value | Result | Old → new | Source / reason |
 |---|---|---|---|
 | income | Confirmed | 4500-7000 | BLS Q2 2026 bachelor's median $1,768/wk (~$5,900 take-home, our estimate) |
-| rent | Confirmed | 1400-2100 | Between ACS median $1,487 and Zillow ~$1,950 |
+| rent | Confirmed | 1400-2100 | Between ACS 2025 median $1,557 and Zillow ~$1,950 |
 | groceries | Changed | 300-400 → 350-600 | BLS CE 2024 two-person food at home $6,088/yr |
 | electricity | Changed | 55-95 → 70-130 | EIA RECS 2020 apartment kWh × 18.2¢ |
 | fuel | Changed | 100-150 → 150-300 | BLS CE 2022 two-person gasoline $3,141/yr, rescaled to ~$4.30/gal |
