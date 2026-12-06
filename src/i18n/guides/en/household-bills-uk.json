@@ -2,16 +2,18 @@
   "slug": "household-bills-uk",
   "keyword": "household bills UK",
   "region": "GB",
-  "regionalVersions": { "US": "utility-bills-us" },
+  "regionalVersions": {
+    "US": "utility-bills-us"
+  },
   "seo": {
-    "title": "Average UK Household Bills per Month (2026 Guide)",
-    "description": "Average household bills in England come to about £490 a month for a couple, £358–£415 for one person and £508–£584 for a family of four (2026–27 data)."
+    "title": "Average UK Household Bills per Month, Jan–Mar 2027 Price Cap",
+    "description": "Bills in England come to about £490 a month for a couple, £358–£415 for one person and £508–£584 for a family of 4, with Ofgem's Jan–Mar 2027 price cap."
   },
   "h1": "Average household bills per month in the UK",
   "summary": "What UK households pay each month for energy, water, council tax, broadband and phone, by household size, from official figures, and how to bring each bill down.",
   "readMinutes": 9,
   "datePublished": "2026-11-05",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-07",
   "intro_html": "<p>Rent or mortgage is the biggest cost for most UK households, but the bills that come with a home add up fast: the energy bill, water, council tax, broadband and phone. Knowing what's typical helps you spot a bill that's out of line and set a realistic budget.</p><p>This guide brings together the latest official figures from Ofgem, Water UK, the Ministry of Housing, Communities and Local Government (MHCLG) and the Office for National Statistics (ONS). It shows them per month for a single person, a couple and a family of four, and explains how to lower each one.</p>",
   "sections": [
     {
@@ -45,8 +47,8 @@
   ],
   "faq": [
     {
-      "q": "What is the average energy bill per month in the UK?",
-      "a": "Under Ofgem's price cap for January to March 2027, a household with typical use paying by Direct Debit will pay about £2,166 a year, roughly £181 a month by our calculation. That's up from £1,723 a year (about £144 a month) under the October to December 2026 cap. Low users pay less and high users more."
+      "q": "What is the average gas and electric bill in the UK?",
+      "a": "Under Ofgem's price cap for 1 January to 31 March 2027, announced on 25 November 2026, a household with typical gas and electricity use paying by Direct Debit will pay about £2,166 a year, roughly £181 a month by our calculation. That's up from £1,723 a year (about £144 a month) under the October to December 2026 cap. Low users pay less and high users more."
     },
     {
       "q": "What are the average household bills per month in the UK?",

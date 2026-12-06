@@ -6,19 +6,19 @@
     "GB": "grocery-budget-uk"
   },
   "seo": {
-    "title": "Average US Grocery Bill 2026: Per Week and Per Month",
-    "description": "The average US household spends about $125 a week or $541 a month on groceries (BLS 2025): about $65 a week for one person, $149 for three, $171 for four."
+    "title": "Average US Grocery Bill 2026: For 2 People and a Family of 4",
+    "description": "The average US grocery bill is about $120 a week ($521 a month) for 2 people and $171 a week ($743 a month) for a family of 4 (BLS, 2025 data)."
   },
   "h1": "How much should a family spend on groceries in the US?",
   "summary": "Official BLS figures for what US singles, couples and families of four spend on groceries, the USDA Food Plan costs for a healthy diet, and how to set your own budget.",
   "readMinutes": 8,
   "datePublished": "2026-11-05",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-07",
   "intro_html": "<p><strong>A US family of four spends about $743 a month on groceries</strong>: four-person households spent $8,912 on food at home in 2025, according to the Bureau of Labor Statistics (BLS). Across all households, the average is about $541 a month.</p><p>This guide gives you official reference points: what US households <strong>actually spend</strong> on food at home, and how the U.S. Department of Agriculture's <strong>Food Plans</strong> describe a reasonable food budget at four cost levels. Then it helps you set your own.</p>",
   "sections": [
     {
-      "h2": "Quick answer: average US grocery bill per week and per month",
-      "body_html": "<p><strong>The average US household spent $6,491 on groceries in 2025, about $125 a week or $541 a month</strong>, according to the BLS Consumer Expenditure Surveys. The average household has 2.4 people. Three-person households spent $7,723, about $149 a week or $644 a month.</p><table><thead><tr><th>Household</th><th>Groceries per week (our calculation)</th><th>Groceries per month (our calculation)</th></tr></thead><tbody><tr><th>Single person</th><td>about $65</td><td>about $282</td></tr><tr><th>Two people</th><td>about $120</td><td>about $521</td></tr><tr><th>Three people</th><td>about $149</td><td>about $644</td></tr><tr><th>Four people</th><td>about $171</td><td>about $743</td></tr><tr><th>All households (average 2.4 people)</th><td>about $125</td><td>about $541</td></tr></tbody></table><p>We divided the BLS annual averages by 52 for a week and by 12 for a month, rounded to the nearest dollar. They cover food at home only; eating out is extra. Grocery prices rose 1.8% in the 12 months to September 2026 (BLS), so today's bills are a little higher.</p>"
+      "h2": "Quick answer: average US grocery bill for 1, 2, 3 and 4 people",
+      "body_html": "<p><strong>The average US household spent $6,491 on groceries in 2025, about $125 a week or $541 a month</strong> (BLS Consumer Expenditure Surveys). Two-person households spent about $120 a week ($521 a month) and four-person households about $171 a week ($743 a month).</p><table><thead><tr><th>Household</th><th>Groceries per week (our calculation)</th><th>Groceries per month (our calculation)</th></tr></thead><tbody><tr><th>Single person</th><td>about $65</td><td>about $282</td></tr><tr><th>Two people</th><td>about $120</td><td>about $521</td></tr><tr><th>Three people</th><td>about $149</td><td>about $644</td></tr><tr><th>Four people</th><td>about $171</td><td>about $743</td></tr><tr><th>All households (average 2.4 people)</th><td>about $125</td><td>about $541</td></tr></tbody></table><p>We divided the BLS annual averages by 52 for a week and by 12 for a month, rounded to the nearest dollar. They cover food at home only; eating out is extra. Grocery prices rose 1.8% in the 12 months to September 2026 (BLS), so today's bills are a little higher.</p>"
     },
     {
       "h2": "US grocery spending at a glance",

@@ -2,17 +2,19 @@
   "slug": "utility-bills-us",
   "keyword": "utility bills",
   "region": "US",
-  "regionalVersions": { "GB": "household-bills-uk" },
+  "regionalVersions": {
+    "GB": "household-bills-uk"
+  },
   "seo": {
-    "title": "Average Utility Bills per Month in the US (2026)",
-    "description": "US utilities average about $318 a month for one person, $473 for two and $570 for a family of four (BLS 2025): electricity, gas, water, phone, internet."
+    "title": "Average Utility Bills per Month in the US: $318–$570 (2025)",
+    "description": "In 2025, US utilities averaged about $318 a month for one person, $473 for two and $570 for a family of 4 (BLS): electricity, gas, water, phone, internet."
   },
   "h1": "Average utility bills per month in the US",
   "summary": "What US households pay each month for electricity, natural gas, water, internet and phone, by household size, from official EIA and BLS figures, and how to lower each bill.",
   "readMinutes": 9,
   "datePublished": "2026-11-05",
-  "dateModified": "2026-11-23",
-  "intro_html": "<p>After rent or a mortgage, utilities are one of the biggest monthly costs for most US households. They are also the bills that change the most: air conditioning in summer, heating in winter, a new phone plan, a rate increase from your power company.</p><p>This guide brings together the latest official figures from the U.S. Energy Information Administration (EIA) and the Bureau of Labor Statistics (BLS), shows them per month for a single person, a couple and a family of four, and explains how to lower each one.</p>",
+  "dateModified": "2026-12-07",
+  "intro_html": "<p><strong>The average US utility bill is about $318 a month for one person, $473 for two people and $570 for a family of four</strong>, counting electricity, natural gas, water and trash, phone and internet (our calculation from BLS 2025 data). Electricity alone averaged $150.68 a month in 2025 (EIA).</p><p>After rent or a mortgage, utilities are one of the biggest monthly costs for most US households. They are also the bills that change the most: air conditioning in summer, heating in winter, a new phone plan, a rate increase from your power company.</p><p>This guide brings together the latest official figures from the U.S. Energy Information Administration (EIA) and the Bureau of Labor Statistics (BLS), shows them per month for a single person, a couple and a family of four, and explains how to lower each one.</p>",
   "sections": [
     {
       "h2": "Quick answer: average US utility bills per month",
