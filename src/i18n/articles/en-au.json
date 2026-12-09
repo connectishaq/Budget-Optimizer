@@ -1,7 +1,7 @@
 {
   "locale": "en-au",
   "datePublished": "2026-10-20",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-10",
   "h1_html": "Household Budget Calculator <span class=\"text-emerald-700 dark:text-emerald-400\">for Australia</span>",
   "seo": {
     "title": "Free Household Budget Calculator Australia (A$) – Private",
@@ -50,7 +50,7 @@
     },
     "leak4": {
       "title_html": "<span class=\"num-badge\">4</span>Petrol, Rego and Insurance on Autopilot",
-      "body_html": "Petrol is one of the most changeable costs in a household budget, and habits drive it. Short, scattered trips burn far more fuel per kilometre because engines are least efficient when cold. Soft tyres, driving to work alone and filling up at the wrong point in the price cycle all add up. Insurance is the quieter twin of this leak. Car, home and contents premiums tend to creep up at every renewal, and households that never shop around can <strong>pay more than they need to</strong>.",
+      "body_html": "Petrol is one of the most changeable costs in a household budget, and habits drive it. Short, scattered trips burn far more fuel per kilometre because engines are least efficient when cold. Soft tyres, driving to work alone and filling up at the wrong point in the price cycle all add up. Insurance is the quieter twin of this leak. Car, home and contents premiums tend to creep up at every renewal, and households that never shop around can <strong>pay more than they need to</strong>. Saving a little each month for rego, the green slip and insurance in a <a href=\"/guides/sinking-funds/\">sinking fund</a> stops renewals landing as a shock.",
       "fix1_html": "<strong>Combine errands</strong> into one trip once or twice a week, and organise a <strong>carpool</strong> for school runs or commuting.",
       "fix2": "Check your tyre pressures monthly, and in cities with petrol price cycles, use a fuel price app to fill up near the bottom of the cycle.",
       "fix3": "Compare public transport fare caps and off-peak fares with what you spend on fuel and parking, and see if paying rego every 6 or 12 months suits you better than quarterly.",
@@ -66,7 +66,7 @@
     },
     "wealth": {
       "title": "Turn Plugged Leaks Into Real Wealth",
-      "p1_html": "Plugging leaks only matters if the money goes somewhere useful. The most powerful step is to <strong>automate the savings straight away</strong>. The same week you cut a bill, set up an automatic transfer for that exact amount into a high-interest savings account, your emergency fund, a mortgage offset account or a low-cost index fund. If the money never lands in your everyday account, it can't leak back out.",
+      "p1_html": "Plugging leaks only matters if the money goes somewhere useful. The most powerful step is to <strong>automate the savings straight away</strong>. The same week you cut a bill, set up an automatic transfer for that exact amount into a high-interest savings account, your emergency fund, a mortgage offset account or a low-cost index fund. If the money never lands in your everyday account, it can't leak back out. Not sure how much to put aside? See <a href=\"/guides/how-much-to-save-each-month/\">how much to save each month</a>.",
       "p2_html": "Small amounts become large ones over time. Putting $300 a month into an investment averaging 7% a year could grow to roughly <strong>$52,000 in ten years</strong> and about <strong>$156,000 in twenty</strong> (compounded monthly, before fees and taxes). Returns go up and down and are never guaranteed. Use the calculator above to try your own numbers, add only the ideas that fit your life, and switch on “Show in today’s money” to allow for rising prices.",
       "p3": "Start with one leak this week. Check your subscriptions tonight, compare your energy plan tomorrow, and plan next week's meals on Sunday. Each fix takes minutes, and the savings repeat every month."
     }
