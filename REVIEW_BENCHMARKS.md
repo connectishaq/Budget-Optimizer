@@ -442,7 +442,7 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 | Value | Current | Why it needs checking |
 |---|---|---|
 | `inflation` | 2.5 | Bank of Canada CPI page: total CPI 3.1% year over year in Oct 2026, CPI-trim 1.8%, CPI-median 2.0%; the target is 2%. 2.5% is a middle figure. |
-| `returns.savings` | 2.5 | Bank of Canada policy rate 2.50% (raised 28 Oct 2026; next decision 9 Dec 2026). Ongoing HISA rates ~1–3%, promotional rates higher (Finder; not re-checked). Estimate. |
+| `returns.savings` | 2.5 | Kept at 2.5%: this reflects typical savings account rates, not the policy rate. Ongoing HISA rates ~1–3%, promotional rates higher (Finder; not re-checked). For context, the Bank of Canada raised its policy rate by 25 bps to 2.75% on 9 Dec 2026 (from 2.50%); Bank Rate 3%, deposit rate 2.70%. Estimate. |
 | `returns.balanced` | 5 | Estimate between cash and shares. |
 | `returns.longTerm` | 8 | Rough long-run nominal total return for the S&P/TSX Composite; check a long-run source. |
 | `returns.shares` | 9.5 | Estimate for a mostly-equity portfolio; never guaranteed. |
@@ -584,7 +584,7 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 - [Statistics Canada: Survey of Household Spending, 2023 (The Daily)](https://www150.statcan.gc.ca/n1/daily-quotidien/250521/dq250521a-eng.htm): household spending totals
 - [Bank of Canada — Consumer price index (Oct 2026: total 3.1%, CPI-trim 1.8%, CPI-median 2.0%)](https://www.bankofcanada.ca/rates/price-indexes/cpi/): inflation
 - [Best high-interest savings accounts in Canada (Finder; comparison site)](https://www.finder.com/ca/savings-accounts/best-savings-accounts): savings return
-- [Bank of Canada — policy interest rate (2.50% from 28 Oct 2026 announcement)](https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/): savings return (context)
+- [Bank of Canada — Bank of Canada raises the policy rate by 25 basis points to 2¾% (9 Dec 2026: policy rate 2.75%, from 2.50%; Bank Rate 3%, deposit rate 2.70%)](https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/): savings return (context)
 
 ## DE · EUR · last reviewed 2026-10-19
 
