@@ -1,7 +1,7 @@
 {
   "locale": "en-us",
   "datePublished": "2026-10-20",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-10",
   "h1_html": "Household Budget Calculator <span class=\"text-emerald-700 dark:text-emerald-400\">for the United States</span>",
   "seo": {
     "title": "Free Monthly Budget Calculator for US Households ($)",
@@ -21,7 +21,7 @@
     },
     "eyebrow": "Money tips · 5 minute read",
     "title": "5 Hidden Household Expense Leaks (And How to Plug Them Today)",
-    "intro1_html": "Most households don't have a spending problem so much as a <strong>leak problem</strong>. The big, visible costs, such as rent, a mortgage or a car payment, get scrutinized constantly. Meanwhile, dozens of small, recurring charges quietly add up every month without anyone noticing. Because these leaks are automatic, spread out and individually small, they slip past even careful budgeters.",
+    "intro1_html": "Most households don't have a spending problem so much as a <strong>leak problem</strong>. The big, visible costs, such as rent, a mortgage or a car payment, get scrutinized constantly. If rent is the big one for you, see <a href=\"/guides/how-much-income-for-rent/\">how much of your income should go to rent</a>. Meanwhile, dozens of small, recurring charges quietly add up every month without anyone noticing. Because these leaks are automatic, spread out and individually small, they slip past even careful budgeters.",
     "intro2": "The good news? Leaks are usually the easiest money to recover. Unlike cutting back on things you love, plugging a leak typically means paying less for exactly the same lifestyle. Here are the five most common hidden household expense leaks, and the practical steps you can take today to stop each one.",
     "howToPlug": "How to plug it",
     "leak1": {
@@ -58,7 +58,7 @@
     },
     "leak5": {
       "title_html": "<span class=\"num-badge\">5</span>Impulse Spending and High-Interest Debt",
-      "body_html": "The daily coffee, the late-night online order, the \"it was on sale\" purchase: impulse spending is the hardest leak to see because it never arrives as one bill. One-click checkout and saved card details remove the brief pause that would normally stop an unplanned purchase. When those purchases sit on a credit card charging 20–30% interest a year (the APR), the leak grows: a $3,000 balance at 24% costs about <strong>$60 a month in interest alone</strong>.",
+      "body_html": "The daily coffee, the late-night online order, the \"it was on sale\" purchase: impulse spending is the hardest leak to see because it never arrives as one bill. One-click checkout and saved card details remove the brief pause that would normally stop an unplanned purchase. When those purchases sit on a credit card charging 20–30% interest a year (the APR), the leak grows: a $3,000 balance at 24% costs about <strong>$60 a month in interest alone</strong>. Thinking of moving it to a 0% offer? See <a href=\"/guides/is-a-balance-transfer-worth-it/\">whether a balance transfer card is worth it</a>.",
       "fix1_html": "<strong>Adopt the 24-Hour Rule:</strong> wait a full day before any non-essential purchase. Many urges fade by then.",
       "fix2": "Remove saved card details from shopping sites and turn off retailer notifications.",
       "fix3_html": "<strong>Pay the highest-interest loan first</strong>: pay the minimum on everything, and put every extra amount towards the debt with the highest interest rate.",

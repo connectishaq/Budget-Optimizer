@@ -1,7 +1,7 @@
 {
   "locale": "en-ca",
   "datePublished": "2026-10-20",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-10",
   "h1_html": "Household Budget Calculator <span class=\"text-emerald-700 dark:text-emerald-400\">for Canada</span>",
   "seo": {
     "title": "Free Canadian Household Budget Calculator (C$) – Private",
@@ -50,7 +50,7 @@
     },
     "leak4": {
       "title_html": "<span class=\"num-badge\">4</span>Gas, Transit and Insurance on Autopilot",
-      "body_html": "Gas is one of the most changeable costs in a household budget, and habits drive it. Short, scattered trips burn far more fuel per kilometre because engines are least efficient when cold, especially in winter. Underinflated tires, solo commuting and paying single fares all add up. Car insurance is the quieter twin of this leak, and in Canada it can be one of the biggest monthly bills. Premiums tend to creep up at renewal, so households that never compare quotes may <strong>pay more than they need to</strong>.",
+      "body_html": "Gas is one of the most changeable costs in a household budget, and habits drive it. Short, scattered trips burn far more fuel per kilometre because engines are least efficient when cold, especially in winter. Underinflated tires, solo commuting and paying single fares all add up. Car insurance is the quieter twin of this leak, and in Canada it can be one of the biggest monthly bills. Premiums tend to creep up at renewal, so households that never compare quotes may <strong>pay more than they need to</strong>. Saving a little each month for insurance, registration and winter tires in a <a href=\"/guides/sinking-funds/\">sinking fund</a> stops renewals landing as a shock.",
       "fix1_html": "<strong>Batch errands</strong> into a single loop once or twice a week, and organize a <strong>carpool</strong> for school runs or commuting.",
       "fix2": "Check tire pressure monthly, as cold weather lowers it. Ask your insurer whether winter tires earn a discount.",
       "fix3": "Compare a monthly transit pass with what you pay per ride, and check fare caps on your transit card.",
@@ -66,7 +66,7 @@
     },
     "wealth": {
       "title": "Turn Plugged Leaks Into Real Wealth",
-      "p1_html": "Plugging leaks only matters if the money goes somewhere useful. The most powerful step is to <strong>automate the savings right away</strong>. The same week you cut a bill, set up an automatic transfer for that exact amount into a high-interest savings account, your emergency fund, a TFSA or an RRSP. If the money never lands in your chequing account, it can't leak back out.",
+      "p1_html": "Plugging leaks only matters if the money goes somewhere useful. The most powerful step is to <strong>automate the savings right away</strong>. The same week you cut a bill, set up an automatic transfer for that exact amount into a high-interest savings account, your emergency fund, a TFSA or an RRSP. If the money never lands in your chequing account, it can't leak back out. Not sure how much to put aside? See <a href=\"/guides/how-much-to-save-each-month/\">how much to save each month</a>.",
       "p2_html": "Small amounts become large ones over time. Putting $300 a month into an investment averaging 7% a year could grow to roughly <strong>$52,000 in ten years</strong> and about <strong>$156,000 in twenty</strong> (compounded monthly, before fees and taxes). Returns go up and down and are never guaranteed. Use the calculator above to try your own numbers, add only the ideas that fit your life, and switch on “Show in today’s money” to allow for rising prices.",
       "p3": "Start with one leak this week. Check your subscriptions tonight, adjust the thermostat schedule tomorrow, and plan next week's meals on Sunday. Each fix takes minutes, and the savings repeat every month."
     }
