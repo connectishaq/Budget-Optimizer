@@ -1546,7 +1546,7 @@
         "fix1_html": "<strong>Aplica la regla de las 24 horas:</strong> espera un día entero antes de cualquier compra que no sea imprescindible. Para entonces, muchos antojos ya se han pasado.",
         "fix2": "Borra los datos de tarjeta guardados en las webs de compras y desactiva las notificaciones de las tiendas.",
         "fix3_html": "<strong>Paga primero la deuda con el interés más alto</strong>: paga el mínimo en todo y destina cada cantidad extra a la deuda con el tipo de interés más alto.",
-        "fix4": "Donde las ofrezcan, una tarjeta con traspaso de saldo al 0% puede ayudar: la comisión única (un porcentaje del saldo; compruébala antes de pedirla) a menudo se recupera en pocos meses gracias a los intereses que te ahorras."
+        "fix4": "Una tarjeta con traspaso de saldo al 0% puede ayudar, pero solo si puedes saldar la deuda antes de que termine el periodo al 0% y los intereses que te ahorras superan la comisión del traspaso."
       },
       "wealth": {
         "title": "Convierte las fugas tapadas en patrimonio real",
