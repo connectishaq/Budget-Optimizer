@@ -1,0 +1,106 @@
+{
+  "slug": "sui-gas-bill-pakistan",
+  "country": "PK",
+  "keyword": "Sui gas bill Pakistan",
+  "seo": {
+    "title": "Sui Gas Bill Pakistan: Slabs & Protected Status 2026",
+    "description": "How your Sui gas bill is worked out: OGRA gas slabs, protected vs non-protected, fixed charges, why winter bills jump, and 10 ways to use less gas."
+  },
+  "h1": "Sui gas bill in Pakistan explained: slabs, protected status and winter bills",
+  "summary": "How SNGPL and SSGC work out a domestic gas bill from OGRA's slabs, what makes a home protected or non-protected, why winter bills jump, a worked example and ten ways to use less gas.",
+  "readMinutes": 8,
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "intro_html": "<p><strong>Your Sui gas bill depends on three things: how much gas you used, which slab that puts you in, and whether your home is protected or non-protected.</strong> The prices are set by the Oil and Gas Regulatory Authority (OGRA) and are the same for SNGPL and SSGC customers. The current notification took effect on 1 July 2025, and OGRA's list of consumer gas prices still shows it as the latest (checked 13 December 2026).</p><p>Gas prices rise steeply from one slab to the next, and a home that uses more in winter can lose its protected status. That is why a bill that is small in summer can be several times higher in January. This guide explains how the bill is worked out, shows a worked example and gives ten practical ways to use less gas.</p>",
+  "sections": [
+    {
+      "h2": "Domestic gas prices at a glance",
+      "body_html": "<p>OGRA's domestic prices for SNGPL and SSGC, for standalone meters, effective 1 July 2025:</p><table><thead><tr><th>Gas used in a month</th><th>Protected (Rs per MMBTU)</th><th>Non-protected (Rs per MMBTU)</th></tr></thead><tbody><tr><th>Up to 0.25 hm³</th><td>200</td><td>500</td></tr><tr><th>Up to 0.5 hm³</th><td>250</td><td>–</td></tr><tr><th>Up to 0.6 hm³</th><td>300</td><td>850</td></tr><tr><th>Up to 0.9 hm³</th><td>350</td><td>–</td></tr><tr><th>Up to 1 hm³</th><td>–</td><td>1,250</td></tr><tr><th>Up to 1.5 hm³</th><td>–</td><td>1,450</td></tr><tr><th>Up to 2 hm³</th><td>–</td><td>1,900</td></tr><tr><th>Up to 3 hm³</th><td>–</td><td>3,300</td></tr><tr><th>Up to 4 hm³</th><td>–</td><td>3,800</td></tr><tr><th>Above 4 hm³</th><td>–</td><td>4,200</td></tr><tr><th>Fixed charge each month</th><td>Rs 600</td><td>Rs 1,500 up to 1.5 hm³; Rs 3,000 above 1.5 hm³</td></tr><tr><th>Meter rent each month</th><td>Rs 40</td><td>Rs 40</td></tr></tbody></table><p>A dash means that slab doesn't exist for that category. The notification also says there is <strong>one preceding slab benefit</strong> for domestic consumers, except those using more than 4 hm³, and that the minimum bill is worked out at the first slab of each category. Taxes are added on top, as shown on your bill.</p>"
+    },
+    {
+      "h2": "How your gas bill is worked out",
+      "body_html": "<ol><li><strong>Meter reading.</strong> SSGC explains that the black digits on your meter (the first five from the left) are the reading in cubic metres. The gas you used is this month's reading minus last month's.</li><li><strong>Volume in hm³.</strong> Slabs are set in hm³. One hm³ is a hundred cubic metres, so 85 cubic metres is 0.85 hm³.</li><li><strong>Volume to MMBTU.</strong> You pay per MMBTU, a measure of the heat in the gas. Your bill converts the volume using the gas's <em>gross calorific value</em> (GCV), which is printed on the bill. SSGC gives the formula: MMBTU = MCF × GCV ÷ 1,000, where MCF = standard cubic metres ÷ 28.17385. At a GCV of 990, the figure SSGC uses in an example, one hm³ is about 3.51 MMBTU (our calculation).</li><li><strong>Slab rate.</strong> The month's use decides your slab and its price per MMBTU. With the preceding slab benefit, part of your gas can be charged at the previous slab's lower rate.</li><li><strong>Fixed charge and meter rent.</strong> Rs 600 for protected homes; Rs 1,500 or Rs 3,000 for non-protected homes, depending on use; plus Rs 40 meter rent.</li><li><strong>Taxes.</strong> General sales tax and any other taxes are added as shown on your bill.</li></ol>"
+    },
+    {
+      "h2": "Protected vs non-protected",
+      "body_html": "<p>OGRA defines a <strong>protected</strong> consumer as a domestic consumer whose <strong>average use in the last four winter months, November to February, is 0.9 hm³ or less</strong>. Every other domestic consumer is <strong>non-protected</strong>.</p><p>The difference is large. In the first slab, protected homes pay Rs 200 per MMBTU and non-protected homes Rs 500. The fixed charge is Rs 600 against at least Rs 1,500. Because the test is your <em>winter</em> average, the months when you use the most gas also decide which prices you pay for the whole year.</p><p>Your bill shows your category. If you are close to 0.9 hm³ in winter, small savings can keep you protected.</p>"
+    },
+    {
+      "h2": "Why winter bills jump",
+      "body_html": "<ul><li><strong>More gas.</strong> Geysers work harder when the water is cold, and gas heaters run for hours.</li><li><strong>Higher slabs.</strong> Each slab costs more per MMBTU than the one before. For non-protected homes, the rate climbs from Rs 500 to Rs 4,200.</li><li><strong>A higher fixed charge.</strong> Non-protected homes pay Rs 3,000 instead of Rs 1,500 once they use more than 1.5 hm³ in a month.</li><li><strong>Protected status.</strong> A high winter average can move your home to non-protected prices.</li></ul><p>Plan for it: put a little aside in the summer months for the winter gas bills.</p>"
+    },
+    {
+      "h2": "Worked example",
+      "body_html": "<p><strong>Example – our own calculation, your bill will differ.</strong> It uses OGRA's prices above, a GCV of 990 and no pressure correction, and it leaves out taxes. Neither OGRA nor SSGC spells out the arithmetic of the preceding slab benefit, so we assume the gas up to the top of the previous slab is charged at that slab's rate and the rest at your slab's rate.</p><table><thead><tr><th></th><th>Protected, summer</th><th>Protected, January</th><th>Non-protected, January</th></tr></thead><tbody><tr><th>Gas used</th><td>0.4 hm³</td><td>0.85 hm³</td><td>0.85 hm³</td></tr><tr><th>In MMBTU</th><td>1.41</td><td>2.99</td><td>2.99</td></tr><tr><th>Slab rate</th><td>Rs 250</td><td>Rs 350</td><td>Rs 1,250</td></tr><tr><th>Gas charge</th><td>Rs 307</td><td>Rs 940</td><td>Rs 2,890</td></tr><tr><th>Fixed charge</th><td>Rs 600</td><td>Rs 600</td><td>Rs 1,500</td></tr><tr><th>Meter rent</th><td>Rs 40</td><td>Rs 40</td><td>Rs 40</td></tr><tr><th>Total before taxes</th><td>Rs 947</td><td>Rs 1,580</td><td>Rs 4,430</td></tr></tbody></table><p>The same 0.85 hm³ in January costs almost three times as much if the home is non-protected (our calculation). If all the gas were charged at the slab rate, without the preceding slab benefit, the three totals would be Rs 991, Rs 1,685 and Rs 5,274.</p>"
+    },
+    {
+      "h2": "10 ways to cut winter gas use",
+      "body_html": "<ol><li><strong>Watch your winter average.</strong> Read your meter every week from November to February. If your average is heading over 0.9 hm³, cut back early.</li><li><strong>Turn the geyser down.</strong> Lower the setting, and switch it off at night and when the house is empty.</li><li><strong>Insulate the geyser and hot water pipes</strong>, so less heat is lost on the way to the tap.</li><li><strong>Heat one room, not the whole house.</strong> Keep the family in one warm room and close the doors.</li><li><strong>Keep the warm air in.</strong> Close curtains at sunset and block gaps under doors and around windows.</li><li><strong>Cook with a lid and a pressure cooker</strong>, and keep the flame no wider than the pot.</li><li><strong>Keep hot water in a flask</strong> instead of boiling the kettle again and again.</li><li><strong>Clean burners and service the heater and geyser</strong> before winter, so they burn properly.</li><li><strong>Fix leaks.</strong> If you smell gas, turn off the supply, open windows and call your gas company's emergency number.</li><li><strong>Never sleep with a gas heater on</strong> in a closed room. It wastes gas and can cause carbon monoxide poisoning.</li></ol>"
+    },
+    {
+      "h2": "Reading your SNGPL or SSGC bill",
+      "body_html": "<p>Check these on every bill:</p><ul><li><strong>Previous and current readings.</strong> Compare the current reading with your own meter. If they don't match, contact your gas company.</li><li><strong>Gas used in hm³ and MMBTU</strong>, and the GCV used to convert it.</li><li><strong>Your category</strong>: protected or non-protected.</li><li><strong>Slab and rate</strong> charged per MMBTU.</li><li><strong>Fixed charge, meter rent and taxes.</strong></li><li><strong>Due date</strong>, and the amount payable by then.</li></ul><p>SSGC customers can download a bill with their 10-digit customer number on SSGC's bill site. SNGPL customers can use <em>Get Your Gas Bill</em> on the SNGPL website.</p>"
+    },
+    {
+      "h2": "Plan for gas in your budget",
+      "body_html": "<p>Add your gas bill with your other bills in our free <a href=\"/en-pk/#app\">budget calculator</a>. Use your average over a full year, or set aside more in summer for winter. To compare your spending with other households, see <a href=\"/guides/household-expenses-pakistan/\">average monthly household expenses in Pakistan</a>, and for electricity, our guide to <a href=\"/guides/cut-electricity-bill/\">cutting your electricity bill</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is my Sui gas bill calculated?",
+      "a": "Your gas use is converted from hm³ to MMBTU using the GCV on your bill, then charged at OGRA's rate for your slab. A fixed charge, Rs 40 meter rent and taxes are added."
+    },
+    {
+      "q": "What is a protected gas consumer?",
+      "a": "OGRA defines a protected consumer as a domestic consumer whose average use in the last four winter months, November to February, is 0.9 hm³ or less. Everyone else is non-protected and pays higher prices."
+    },
+    {
+      "q": "What is the fixed charge on a gas bill?",
+      "a": "Rs 600 a month for protected consumers. For non-protected consumers it is Rs 1,500 up to 1.5 hm³ and Rs 3,000 above that. Meter rent of Rs 40 is added in both cases."
+    },
+    {
+      "q": "Why is my gas bill so high in winter?",
+      "a": "You use more gas for heating and hot water, which pushes you into higher slabs where each MMBTU costs more. A high winter average can also make your home non-protected."
+    },
+    {
+      "q": "What is the preceding slab benefit?",
+      "a": "OGRA's notification gives domestic consumers the benefit of one preceding slab, except those using more than 4 hm³ a month, so part of your gas can be charged at the previous slab's lower rate. Your bill shows how it was applied."
+    },
+    {
+      "q": "Have gas prices changed since July 2025?",
+      "a": "OGRA's list of consumer gas price notifications still shows the one effective 1 July 2025 as the latest (checked 13 December 2026). Check OGRA's website or your bill for any newer change."
+    }
+  ],
+  "related": [
+    "household-expenses-pakistan",
+    "cut-electricity-bill",
+    "monthly-budget-plan-pakistan"
+  ],
+  "sources": [
+    {
+      "title": "OGRA: Gas sale price notification effective 1 July 2025 (No. OGRA-10-3(8)/2024, dated 29 June 2025; checked 13 Dec 2026)",
+      "url": "https://www.ogra.org.pk/download/12238"
+    },
+    {
+      "title": "OGRA: Consumer gas prices, list of notifications (checked 13 Dec 2026)",
+      "url": "https://www.ogra.org.pk/consumer-gas-prices"
+    },
+    {
+      "title": "SSGC: Domestic rates, effective 1 July 2025 (checked 13 Dec 2026)",
+      "url": "https://www.ssgc.com.pk/web/?page_id=103"
+    },
+    {
+      "title": "SSGC: Frequently asked questions, GCV and MMBTU conversion, preceding slab (checked 13 Dec 2026)",
+      "url": "https://www.ssgc.com.pk/web/?page_id=111824"
+    },
+    {
+      "title": "SSGC: Pay or download your gas bill (checked 13 Dec 2026)",
+      "url": "https://viewbill.ssgc.com.pk/"
+    },
+    {
+      "title": "SNGPL: Consumer gas prices (checked 13 Dec 2026)",
+      "url": "https://www.sngpl.com.pk/page.jsp?pgids=2205&pgname=PAGES_NAME_a&secs=ss7xa852op845&cats=ct456712337&artcl=artuyh709123465"
+    }
+  ]
+}

@@ -35,6 +35,7 @@ export const GUIDE_SLUGS = [
   'committee-vs-savings-pakistan',
   'save-for-wedding-hajj-umrah',
   'buy-now-pay-later-pakistan',
+  'sui-gas-bill-pakistan',
   // Country guides (English, en-GB / en-US)
   'grocery-budget-uk',
   'grocery-budget-us',
