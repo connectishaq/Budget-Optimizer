@@ -14,7 +14,7 @@
   "sections": [
     {
       "h2": "Step 1: Add up your take-home income",
-      "body_html": "<p>Start with what you can actually spend: your <strong>take-home pay</strong>, after tax, pension contributions and other deductions. Use the amount on your payslip or bank statement, not your salary before tax.</p><ul><li>If two people share the household bills, add both incomes, or only the part each person puts into the shared pot.</li><li>Include regular benefits, child support or other income you can rely on every month.</li><li>If your pay changes from month to month, use a cautious figure, such as your lowest month in the last six. Our guide to <a href=\"/guides/irregular-income/\">saving on irregular income</a> explains how.</li><li>Leave out bonuses, overtime and tax refunds you can't count on. Treat them as extra when they arrive.</li></ul><h3>In the calculator</h3><p>The first step, <em>Who lives in your home?</em>, sets your <strong>budget style</strong>: living alone, a couple, a family with children, or a shared or large household. It is chosen automatically from who you add, and you can change it. It decides which typical household your bills are compared with. The second step, <em>Your income</em>, takes your monthly take-home pay, and you can add extra income that comes only a few times a year.</p>"
+      "body_html": "<p>Start with what you can actually spend: your <strong>take-home pay</strong>, after tax, pension contributions and other deductions. Use the amount on your payslip or bank statement, not your salary before tax.</p><p>The US Federal Trade Commission suggests gathering your bills and pay stubs first, and offers a free printable <a href=\"https://consumer.gov/system/files/consumer_gov/pdf/1041A_BudgetWorksheet-Fillable.pdf\">budget worksheet</a> if you prefer working on paper.</p><ul><li>If two people share the household bills, add both incomes, or only the part each person puts into the shared pot.</li><li>Include regular benefits, child support or other income you can rely on every month.</li><li>If your pay changes from month to month, use a cautious figure, such as your lowest month in the last six. Our guide to <a href=\"/guides/irregular-income/\">saving on irregular income</a> explains how.</li><li>Leave out bonuses, overtime and tax refunds you can't count on. Treat them as extra when they arrive.</li></ul><h3>In the calculator</h3><p>The first step, <em>Who lives in your home?</em>, sets your <strong>budget style</strong>: living alone, a couple, a family with children, or a shared or large household. It is chosen automatically from who you add, and you can change it. It decides which typical household your bills are compared with. The second step, <em>Your income</em>, takes your monthly take-home pay, and you can add extra income that comes only a few times a year.</p>"
     },
     {
       "h2": "Steps 2 and 3: List fixed bills and estimate variable costs",
@@ -67,5 +67,11 @@
     "50-30-20-rule",
     "sinking-funds",
     "how-much-to-save-each-month"
+  ],
+  "sources": [
+    {
+      "title": "Federal Trade Commission (consumer.gov): Making a Budget (August 2024)",
+      "url": "https://consumer.gov/your-money/making-budget"
+    }
   ]
 }
