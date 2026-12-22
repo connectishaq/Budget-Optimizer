@@ -16,6 +16,7 @@ const OFFICIAL = new Set([
   'clevelandfed.org', // Federal Reserve Bank of Cleveland
   'bankofcanada.ca', // Bank of Canada (central bank)
   'centralbank.ae', // Central Bank of the UAE
+  'fca.org.uk', // UK Financial Conduct Authority (regulator)
   'sbp.org.pk', // State Bank of Pakistan (central bank)
   'bankofengland.co.uk', // Bank of England (central bank)
   'nepra.org.pk', // Pakistan's electricity regulator
