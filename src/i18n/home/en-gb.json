@@ -1,0 +1,23 @@
+{
+  "introTitle": "Budgeting in the UK",
+  "intro": [
+    "<p>This page is for UK households, with every amount in pounds. Alongside rent or the mortgage, a UK budget is shaped by <strong>council tax</strong>, gas and electricity on a tariff set against the <strong>Ofgem price cap</strong>, water, broadband and mobile, the TV licence, and the cost of getting to work by car, bus or train.</p>",
+    "<p>The calculator compares each bill with typical UK households of your size and points to changes such as checking your council tax band, claiming the single person discount or moving to a fixed energy deal. Use it for a first flat, a flat share, a couple or a family, or to free up money for an ISA. Your numbers stay in your browser.</p>"
+  ],
+  "glossaryTitle": "UK money terms, explained",
+  "glossary": [
+    { "term": "Council tax", "definition_html": "The local tax on your home, set by your council and based on the property's valuation band. Most councils collect it in 10 monthly instalments unless you ask for 12." },
+    { "term": "Single person discount", "definition_html": "A 25% cut in council tax when only one adult lives in the home. You apply for it on your council's website." },
+    { "term": "Energy price cap", "definition_html": "The limit Ofgem sets on the unit rates and standing charges of standard variable energy tariffs. It changes every January, April, July and October; it caps the rates, not your total bill." },
+    { "term": "Standard variable tariff", "definition_html": "The default energy tariff you are on if you haven't chosen a fixed deal. Its price moves with the price cap." },
+    { "term": "Direct Debit", "definition_html": "A standing permission for a company to take a bill from your current account. Energy suppliers usually charge less if you pay this way." },
+    { "term": "TV licence", "definition_html": "Needed to watch or record live TV on any channel, or to use BBC iPlayer. If you never do either, you don't need one." },
+    { "term": "Cash ISA", "definition_html": "A savings account where the interest is free of UK tax, up to a yearly allowance." },
+    { "term": "Social tariff", "definition_html": "A cheaper broadband or phone deal for people on Universal Credit and some other benefits. Ask your provider whether you qualify." }
+  ],
+  "guides": {
+    "title": "Guides for the UK",
+    "lead": "Written for UK households, with official UK figures.",
+    "slugs": ["household-bills-uk", "grocery-budget-uk"]
+  }
+}

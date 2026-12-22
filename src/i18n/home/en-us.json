@@ -1,0 +1,22 @@
+{
+  "introTitle": "Budgeting in the United States",
+  "intro": [
+    "<p>This page is for households in the United States, with every amount in dollars. Next to rent or the mortgage, the bills that most often decide an American budget are the <strong>health insurance premium</strong> taken from your paycheck or paid to a Marketplace plan, the <strong>car payment and car insurance</strong>, utilities such as electricity, natural gas and water, and interest on credit card balances.</p>",
+    "<p>The calculator compares each bill with typical US households of your size and suggests changes, such as comparing health plans at open enrollment or moving a card balance to a lower rate. It suits a first budget after a new job, a couple combining paychecks, or a family checking where a two-income month goes. Your numbers stay in your browser.</p>"
+  ],
+  "glossaryTitle": "US money terms, explained",
+  "glossary": [
+    { "term": "Take-home pay", "definition_html": "Your paycheck after federal and state income tax, Social Security and Medicare, and anything your employer takes out for health cover or a retirement plan." },
+    { "term": "Premium and deductible", "definition_html": "The premium is what you pay every month to keep a health or car policy. The deductible is what you pay yourself on a claim before the insurer starts paying." },
+    { "term": "Open enrollment", "definition_html": "The yearly window to choose or change a health plan at work or on the Marketplace. If you do nothing, you are often rolled into the same plan at the new price." },
+    { "term": "Health Insurance Marketplace", "definition_html": "The government exchange at HealthCare.gov (or your state's own site) where you can buy a health plan if you don't get one through work, with tax credits that depend on your income." },
+    { "term": "401(k)", "definition_html": "A retirement savings plan offered by many employers. Money goes in from your paycheck, usually before income tax, and some employers add a matching amount." },
+    { "term": "Utilities", "definition_html": "The everyday home services billed separately from rent in many US homes: electricity, natural gas, water, sewer and trash." },
+    { "term": "Credit card APR", "definition_html": "The yearly interest rate on a card balance you don't pay off in full. Paying the statement balance by the due date avoids interest on purchases." }
+  ],
+  "guides": {
+    "title": "Guides for the United States",
+    "lead": "Written for US households, with official US figures.",
+    "slugs": ["utility-bills-us", "grocery-budget-us"]
+  }
+}

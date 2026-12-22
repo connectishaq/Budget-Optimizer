@@ -1,0 +1,22 @@
+{
+  "introTitle": "Budgeting in Australia",
+  "intro": [
+    "<p>This page is for households in Australia, with every amount in Australian dollars. Next to rent or the mortgage, an Australian budget is shaped by power and gas plans, <strong>car rego</strong> and CTP insurance, petrol, <strong>private health cover</strong>, phone and internet, and the weekly grocery shop.</p>",
+    "<p>The calculator compares each bill with typical Australian households of your size and suggests changes such as comparing your electricity plan on Energy Made Easy or reviewing your health cover tier and extras. Yearly costs such as rego can be spread over the months. It suits renters, first-home buyers and families in any state or territory. Your numbers stay in your browser.</p>"
+  ],
+  "glossaryTitle": "Australian money terms, explained",
+  "glossary": [
+    { "term": "Rego", "definition_html": "Car registration, renewed every year (some states let you pay for a shorter term). Saving for it monthly stops the renewal landing as a shock." },
+    { "term": "CTP insurance (green slip)", "definition_html": "Compulsory third party insurance covers injuries to other people in a crash. In NSW it is bought separately and called a green slip; in some states it is included in rego." },
+    { "term": "Default Market Offer", "definition_html": "A reference electricity price set by the regulator in several states. Market offers from the same or other retailers are often cheaper." },
+    { "term": "Energy Made Easy", "definition_html": "The government's free site for comparing electricity and gas plans using your own bill. In Victoria, use Victorian Energy Compare." },
+    { "term": "Medicare levy surcharge", "definition_html": "An extra tax for people above an income threshold who don't hold an appropriate level of private hospital cover. It is why many people keep hospital cover." },
+    { "term": "Excess", "definition_html": "The amount you pay yourself when you claim on a car, home or health policy. A higher excess lowers the premium." },
+    { "term": "Super", "definition_html": "Superannuation: the retirement savings your employer pays into a fund for you. It is not part of your take-home pay, so leave it out of your income here." }
+  ],
+  "guides": {
+    "title": "Guides for Australia",
+    "lead": "We haven't written a guide only for Australia yet. These guides include examples for Australia.",
+    "slugs": ["emergency-fund", "sinking-funds"]
+  }
+}

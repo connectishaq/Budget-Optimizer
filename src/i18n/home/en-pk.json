@@ -1,0 +1,23 @@
+{
+  "introTitle": "Budgeting in Pakistan",
+  "intro": [
+    "<p>This page is for households in Pakistan, with amounts in rupees and large numbers in lakh and crore. After rent, a Pakistani budget is often decided by electricity billed in <strong>slabs</strong>, generator fuel and UPS batteries for <strong>load-shedding</strong>, the Sui gas bill in winter, school fees, household help, and committee (BC) payments.</p>",
+    "<p>The calculator compares each bill with typical Pakistani homes and suggests changes such as staying under the next slab, putting the geyser on a timer or swapping generator hours for solar. Money you send to family and religious giving each have their own line. It suits salaried families, people supporting parents, and anyone saving for a wedding, Hajj or Umrah. Your numbers stay in your browser.</p>"
+  ],
+  "glossaryTitle": "Pakistani money terms, explained",
+  "glossary": [
+    { "term": "Load-shedding", "definition_html": "Planned power cuts. Their real cost is often outside the electricity bill: petrol or diesel for a generator, and UPS batteries that wear out." },
+    { "term": "UPS", "definition_html": "A battery backup that keeps fans, lights and the router running during load-shedding. Old batteries charge slowly and waste power, so service them before summer." },
+    { "term": "Protected consumer", "definition_html": "Homes that stay at or under 200 units a month for six months in a row may pay a lower “protected” electricity rate. The rules can change, so check your bill or ask your electricity company." },
+    { "term": "Sui gas slabs", "definition_html": "The domestic gas bill from SNGPL or SSGC is worked out from OGRA's slabs, so heavy winter use can push a home into a much dearer rate." },
+    { "term": "Committee (BC)", "definition_html": "A rotating savings group where every member pays in each month and one member takes the whole pot each turn. It earns no profit and depends on everyone paying." },
+    { "term": "National Savings", "definition_html": "Government savings schemes run by the Central Directorate of National Savings, each with its own fixed profit rate, which the government revises from time to time." },
+    { "term": "Filer and non-filer", "definition_html": "Whether you are on FBR's Active Taxpayer List. Tax is deducted from bank and National Savings profit automatically, and non-filers pay a higher rate." },
+    { "term": "Zakat deduction", "definition_html": "Banks deduct zakat on 1 Ramazan from savings accounts with a balance at or above the nisab. If you file the exemption declaration with your bank, it isn't deducted. Ask a scholar how it applies to you." }
+  ],
+  "guides": {
+    "title": "Guides for Pakistan",
+    "lead": "Written for Pakistani households, in rupees.",
+    "slugs": ["household-expenses-pakistan", "monthly-budget-plan-pakistan", "sui-gas-bill-pakistan", "committee-vs-savings-pakistan", "save-for-wedding-hajj-umrah", "buy-now-pay-later-pakistan"]
+  }
+}

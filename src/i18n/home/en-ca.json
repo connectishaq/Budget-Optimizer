@@ -1,0 +1,22 @@
+{
+  "introTitle": "Budgeting in Canada",
+  "intro": [
+    "<p>This page is for households in Canada, with every amount in Canadian dollars. Besides rent or the mortgage, a Canadian budget is shaped by the <strong>hydro bill</strong> and winter heating, phone and internet plans from a few large carriers, car insurance, gas and transit, and saving into a <strong>TFSA</strong> or RRSP.</p>",
+    "<p>The calculator compares each bill with typical Canadian households of your size and suggests changes such as moving your phone plan to a lower-cost brand or using home energy rebates before winter. Yearly costs such as winter tires and car registration can be spread over the months. It suits renters, new homeowners and families in any province. Your numbers stay in your browser.</p>"
+  ],
+  "glossaryTitle": "Canadian money terms, explained",
+  "glossary": [
+    { "term": "Hydro bill", "definition_html": "In many provinces, people call the electricity bill the hydro bill, whether or not the power comes from hydroelectric dams." },
+    { "term": "Equal monthly billing", "definition_html": "An option many utilities offer to spread your yearly energy cost into equal payments, so winter bills don't come as a shock. It doesn't lower the total." },
+    { "term": "Flanker brands", "definition_html": "Lower-cost phone brands owned by the big three carriers and run on the same networks, often with much cheaper plans for the same data." },
+    { "term": "TFSA", "definition_html": "Tax-Free Savings Account: savings and investments inside it grow tax-free, and you can take money out without paying tax, within your contribution room." },
+    { "term": "RRSP", "definition_html": "Registered Retirement Savings Plan: contributions can be deducted from your taxable income, and you pay tax when you take the money out, usually in retirement." },
+    { "term": "FHSA", "definition_html": "First Home Savings Account: for saving towards your first home, with contributions you can deduct from your income and tax-free withdrawals for a qualifying home purchase." },
+    { "term": "Home energy rebates", "definition_html": "Money back from your province or gas utility for upgrades such as insulation, smart thermostats and heat pumps. Check what is on offer before you buy." }
+  ],
+  "guides": {
+    "title": "Guides for Canada",
+    "lead": "We haven't written a guide only for Canada yet. These guides include examples in Canadian dollars.",
+    "slugs": ["sinking-funds", "zero-based-budgeting-vs-50-30-20"]
+  }
+}

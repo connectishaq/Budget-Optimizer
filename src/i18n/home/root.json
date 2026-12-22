@@ -1,0 +1,35 @@
+{
+  "introTitle": "A budget calculator for any country",
+  "intro": [
+    "<p>SpendMath is a free household budget calculator that works wherever you live. Add what comes in each month and what goes out, and it shows where the money goes, which bills look high for a home like yours, and how much you could put aside.</p>",
+    "<p>It works in <strong>13 currencies</strong>: US dollars, pounds, euros, Indian and Pakistani rupees, UAE dirhams, Saudi riyals, Canadian and Australian dollars, Brazilian reais, Mexican pesos, Indonesian rupiah and Nigerian naira. Rupee amounts can be shown in lakh and crore. If your country isn't on the list, the calculator still works: it treats typical amounts as shares of your income.</p>",
+    "<p>Ten countries also have a page of their own, in English, Spanish, Hindi, Urdu or Arabic, with local bills and typical amounts for that country. Pick yours below, or stay here for the general version.</p>"
+  ],
+  "glossaryTitle": "Budget words that work in any currency",
+  "glossary": [
+    { "term": "Take-home pay", "definition_html": "What reaches your account after income tax, pension or social security and other deductions. Budget with this figure, not your salary before deductions." },
+    { "term": "Fixed and variable bills", "definition_html": "Fixed bills cost the same every month, like rent or a loan payment. Variable bills move with use or season, like power, fuel and food, so plan for the expensive months." },
+    { "term": "Sinking fund", "definition_html": "A small amount set aside every month for a cost you know is coming, such as a yearly insurance bill, school fees or a festival, so it doesn't land all at once." },
+    { "term": "Emergency fund", "definition_html": "Money kept only for shocks, such as losing income or an urgent repair. Many official guides suggest building it up to a few months of essential spending." },
+    { "term": "Real value (today's money)", "definition_html": "What a future amount would buy at today's prices. Turn on “Show in today’s money” in the calculator to see your savings after rising prices." },
+    { "term": "Interest rate (APR)", "definition_html": "The yearly cost of borrowing, as a percentage of what you owe. Clearing the debt with the highest rate first usually saves the most." },
+    { "term": "Lakh and crore", "definition_html": "The way large amounts are grouped in South Asia: one lakh is 100,000 and one crore is 10,000,000, written as 1,00,000 and 1,00,00,000." }
+  ],
+  "countries": {
+    "title": "Choose your country",
+    "lead": "Each page has its own currency, typical household amounts and local tips.",
+    "items": [
+      { "name": "United States", "currency": "US dollars", "links": [{ "href": "/en-us/", "label": "English" }] },
+      { "name": "United Kingdom", "currency": "pounds", "links": [{ "href": "/en-gb/", "label": "English" }] },
+      { "name": "Canada", "currency": "Canadian dollars", "links": [{ "href": "/en-ca/", "label": "English" }] },
+      { "name": "Australia", "currency": "Australian dollars", "links": [{ "href": "/en-au/", "label": "English" }] },
+      { "name": "India", "currency": "rupees", "links": [{ "href": "/en-in/", "label": "English" }, { "href": "/hi-in/", "label": "हिन्दी", "lang": "hi" }] },
+      { "name": "Pakistan", "currency": "rupees", "links": [{ "href": "/en-pk/", "label": "English" }, { "href": "/ur-pk/", "label": "اردو", "lang": "ur", "dir": "rtl" }] },
+      { "name": "United Arab Emirates", "currency": "dirhams", "links": [{ "href": "/en-ae/", "label": "English" }, { "href": "/ar-ae/", "label": "العربية", "lang": "ar", "dir": "rtl" }] },
+      { "name": "Saudi Arabia", "currency": "riyals", "links": [{ "href": "/ar-sa/", "label": "العربية", "lang": "ar", "dir": "rtl" }] },
+      { "name": "Spain", "currency": "euros", "links": [{ "href": "/es-es/", "label": "Español", "lang": "es" }] },
+      { "name": "Mexico", "currency": "pesos", "links": [{ "href": "/es-mx/", "label": "Español", "lang": "es" }] }
+    ],
+    "more_html": "Looking for reading rather than numbers? See all <a href=\"/guides/\" class=\"link\">money guides</a>."
+  }
+}
