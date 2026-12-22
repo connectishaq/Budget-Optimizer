@@ -1,15 +1,15 @@
 {
   "introTitle": "Budgeting in the UAE",
   "intro": [
-    "<p>This page is for households in the UAE, with every amount in dirhams. The biggest decisions in a UAE budget are usually the <strong>yearly rent</strong>, paid in post-dated cheques, the DEWA, ADDC or SEWA bill that climbs with summer air-conditioning, a separate <strong>district cooling (chiller)</strong> bill in some buildings, the municipality housing fee, Salik tolls and school fees.</p>",
+    "<p>This page is for households in the UAE, with every amount in dirhams. The biggest decisions in a UAE budget are usually the <strong>yearly rent</strong>, paid in post-dated cheques, the DEWA, TAQA Distribution (formerly ADDC) or SEWA bill that climbs with summer air-conditioning, a separate <strong>district cooling (chiller)</strong> bill in some buildings, the municipality housing fee, Salik tolls and school fees.</p>",
     "<p>Enter your rent as the yearly amount divided by 12. The calculator compares each bill with typical UAE homes and suggests changes such as offering fewer rent cheques, keeping electricity out of the higher slabs or using the Metro a few days a week. Money you send home to family has its own line. It suits families and single residents in any emirate. Your numbers stay in your browser.</p>"
   ],
   "glossaryTitle": "UAE money terms, explained",
   "glossary": [
     { "term": "Rent cheques", "definition_html": "Rent is agreed for a year and paid in 1 to 12 post-dated cheques. Landlords often accept a lower rent for fewer cheques." },
-    { "term": "DEWA, ADDC and SEWA", "definition_html": "The electricity and water providers in Dubai, Abu Dhabi and Sharjah. They charge more per unit as your monthly use moves into higher slabs, so summer months cost far more." },
+    { "term": "DEWA, TAQA Distribution and SEWA", "definition_html": "The electricity and water providers in Dubai, Abu Dhabi and Sharjah. They charge more per unit as your monthly use moves into higher slabs, so summer months cost far more." },
     { "term": "District cooling (chiller)", "definition_html": "Air-conditioning supplied to a whole building by a cooling company such as Empower or Emicool, billed separately from electricity. It may be included in your rent." },
-    { "term": "Housing fee", "definition_html": "The municipality fee renters pay, based on the yearly rent and collected in monthly instalments with the DEWA bill in Dubai, or with the ADDC bill in Abu Dhabi." },
+    { "term": "Housing fee", "definition_html": "The municipality fee renters pay, based on the yearly rent and collected in monthly instalments with the DEWA bill in Dubai, or with the TAQA Distribution bill in Abu Dhabi." },
     { "term": "Salik", "definition_html": "Dubai's road toll system. Each gate you pass is charged to your Salik account, with a higher rate at peak times." },
     { "term": "Nol card", "definition_html": "The smart card for Dubai's Metro, buses and trams. You top it up and tap it each trip." },
     { "term": "RERA rental index", "definition_html": "Dubai's official rent calculator. Check it before you renew: it shows whether your landlord can raise the rent." }

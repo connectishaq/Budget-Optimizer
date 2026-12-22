@@ -1,7 +1,7 @@
 {
   "locale": "en-ae",
   "datePublished": "2026-10-20",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-22",
   "h1_html": "Household Budget Calculator <span class=\"text-emerald-700 dark:text-emerald-400\">for the UAE</span>",
   "seo": {
     "title": "Free UAE Household Budget Calculator (AED) – DEWA, Rent",
@@ -26,11 +26,11 @@
     "howToPlug": "How to plug it",
     "leak1": {
       "title_html": "<span class=\"num-badge\">1</span>AC, Standby Power and Utility Slabs",
-      "body_html": "In the UAE, the air-conditioning is the bill. DEWA, ADDC and other providers charge more per kWh as your use moves into higher slabs, so summer costs far more per unit. Many homes also pay a separate <strong>district cooling (chiller) bill</strong> to a company such as Empower or Emicool. On top of that, the TV, router and chargers left on at the switch keep drawing power, and this standby load can be <strong>around 5–10% of a home's electricity use</strong> (<a href=\"https://standby.lbl.gov/\">Lawrence Berkeley National Laboratory</a>).",
+      "body_html": "In the UAE, the air-conditioning is the bill. DEWA, TAQA Distribution and other providers charge more per kWh as your use moves into higher slabs, so summer costs far more per unit. Many homes also pay a separate <strong>district cooling (chiller) bill</strong> to a company such as Empower or Emicool. On top of that, the TV, router and chargers left on at the switch keep drawing power, and this standby load can be <strong>around 5–10% of a home's electricity use</strong> (<a href=\"https://standby.lbl.gov/\">Lawrence Berkeley National Laboratory</a>).",
       "fix1_html": "<strong>Switch off at the socket</strong> or use a power strip for the TV, games console and home office so nothing sits on standby.",
       "fix2_html": "<strong>Set the AC to 24°C or higher</strong> and use timers so it isn't cooling empty rooms while you're at work or away for the summer. Get ducts and filters cleaned before the hot months.",
       "fix3_html": "<strong>Swap remaining bulbs for LEDs</strong>, which use far less energy and add less heat for the AC to remove.",
-      "fix4_html": "Compare your monthly kWh in the DEWA or ADDC app with the slab limits on your bill, and set the water heater timer, since summer tap water is often warm already."
+      "fix4_html": "Compare your monthly kWh in the DEWA or TAQA Distribution app with the slab limits on your bill, and set the water heater timer, since summer tap water is often warm already."
     },
     "leak2": {
       "title_html": "<span class=\"num-badge\">2</span>Subscription Creep",

@@ -2554,11 +2554,11 @@
     "AE": {
       "chillerFee": {
         "label": "District cooling (chiller) bill",
-        "help": "If your building’s air-conditioning comes from a district cooling company (for example Empower or Emicool), its monthly bill. This is separate from DEWA, ADDC or SEWA. Leave at 0 if cooling is included in your rent or comes from your own AC units."
+        "help": "If your building’s air-conditioning comes from a district cooling company (for example Empower or Emicool), its monthly bill. This is separate from DEWA, TAQA Distribution (formerly ADDC) or SEWA. Leave at 0 if cooling is included in your rent or comes from your own AC units."
       },
       "housingFee": {
         "label": "Municipality housing fee",
-        "help": "In Dubai, renters pay a housing fee of 5% of the yearly rent, added to the DEWA bill in monthly instalments. Other emirates charge similar fees (Abu Dhabi’s is collected with the ADDC bill). Enter what you pay each month."
+        "help": "In Dubai, renters pay a housing fee of 5% of the yearly rent, added to the DEWA bill in monthly instalments. Other emirates charge similar fees; in Abu Dhabi it is collected with the TAQA Distribution (formerly ADDC) bill. Enter what you pay each month."
       }
     },
     "AU": {
