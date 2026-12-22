@@ -237,6 +237,62 @@ export function fillFigures(doc, f) {
   }
 }
 
+/** The English homepage content for "root" (/) or "en-gb" etc. (src/i18n/home/<key>.json), or null. */
+export function loadHome(root, key) {
+  const file = path.join(root, 'src/i18n/home', `${key}.json`);
+  return fs.existsSync(file) ? readJson(file) : null;
+}
+
+const GLOSSARY_ROW = 'grid gap-1 py-4 sm:grid-cols-[12rem_1fr] sm:gap-6';
+const LIST = 'mt-6 divide-y divide-slate-200 border-y border-slate-200 dark:divide-slate-800 dark:border-slate-800';
+
+/**
+ * A page's own intro, word list and "Guides for …" block (src/i18n/home/README.md).
+ * Replaced parts lose their data-i18n keys so the browser keeps them as they are.
+ */
+export function applyHome(doc, home, { root }) {
+  // Intro: under the hero, above "How this tool works"
+  const hero = doc.querySelector('#top > div');
+  const paras = home.intro.map((p) => p.replace(/^<p>/, '<p class="mt-3 text-slate-700 dark:text-slate-300">')).join('');
+  hero.insertAdjacentHTML('afterend', `
+    <div id="homeIntro" class="mx-auto max-w-6xl px-4 pb-10 sm:px-6">
+      <div class="max-w-3xl">
+        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">${esc(home.introTitle)}</h2>${paras}
+      </div>
+    </div>`);
+
+  // Word list
+  const title = doc.querySelector('#glossaryTitle');
+  title.set_content(esc(home.glossaryTitle));
+  title.removeAttribute('data-i18n');
+  doc.querySelector('#glossary dl').set_content(home.glossary.map((g) => `
+        <div class="${GLOSSARY_ROW}"><dt class="font-medium text-slate-900 dark:text-white">${esc(g.term)}</dt><dd class="text-sm muted">${g.definition_html}</dd></div>`).join('') + '\n      ');
+
+  // "Guides for …", or on / the country pages
+  const block = home.guides || home.countries;
+  let items;
+  if (home.guides) {
+    items = home.guides.slugs.map((slug) => {
+      const g = readJson(path.join(root, 'src/i18n/guides/en', `${slug}.json`));
+      return `<li class="py-4"><a href="/guides/${slug}/" class="link font-medium">${esc(g.h1)}</a><p class="mt-1 text-sm muted">${esc(g.summary)}</p></li>`;
+    });
+  } else {
+    items = home.countries.items.map((c) => {
+      const links = c.links.map((l) => `<a href="${l.href}" class="link"${l.lang ? ` lang="${l.lang}"` : ''}${l.dir ? ` dir="${l.dir}"` : ''}>${esc(l.label)}</a>`).join('<span class="text-slate-400" aria-hidden="true">·</span>');
+      return `<li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3"><span><span class="font-medium text-slate-900 dark:text-white">${esc(c.name)}</span> <span class="text-sm muted">${esc(c.currency)}</span></span><span class="flex items-baseline gap-2">${links}</span></li>`;
+    });
+  }
+  doc.querySelector('#glossary').insertAdjacentHTML('afterend', `
+  <section id="countryGuides" class="border-t border-slate-200 dark:border-slate-800" aria-labelledby="countryGuidesTitle">
+    <div class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+      <h2 id="countryGuidesTitle" class="h-section">${esc(block.title)}</h2>
+      <p class="mt-2 text-sm muted">${esc(block.lead)}</p>
+      <ul class="${LIST}">${items.join('')}</ul>${block.more_html ? `
+      <p class="mt-6 text-sm muted">${block.more_html}</p>` : ''}
+    </div>
+  </section>`);
+}
+
 /**
  * Writes <outDir>/<page>/index.html for every locale page. `figures` maps
  * "<lang>-<country>" to example figures. Returns the list of pages written.
@@ -295,6 +351,10 @@ export function prerenderLocales({ root, outDir, siteUrl, figures = {} }) {
 
     // ---- The country's example budget, so the figures aren't 0 before scripts run
     if (figures?.[`${page.lang}-${page.country}`]) fillFigures(doc, figures[`${page.lang}-${page.country}`]);
+
+    // ---- English pages: their own intro, word list and guides (src/i18n/home)
+    const homeContent = page.lang === 'en' ? loadHome(root, page.path) : null;
+    if (homeContent) applyHome(doc, homeContent, { root });
 
     // ---- Links stay on this page and in its language (see localizeLinks)
     localizeLinks(doc, { home: `/${page.path}/`, lang: page.lang, guidesBase: page.lang === 'en' ? null : GUIDE_BASES[page.lang] });

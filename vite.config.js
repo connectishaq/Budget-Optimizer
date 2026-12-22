@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'node-html-parser';
-import { prerenderLocales, alternateLinks, sitemapXml, fillFigures } from './scripts/prerender-locales.mjs';
+import { prerenderLocales, alternateLinks, sitemapXml, fillFigures, loadHome, applyHome } from './scripts/prerender-locales.mjs';
 import { LOCALE_PAGES, bcp47 } from './src/i18n/locale-pages.js';
 import { buildGuides, renderGuides, guideSitemapPages } from './scripts/build-guides.mjs';
 import { GUIDE_BASES } from './src/i18n/guide-langs.js';
@@ -127,6 +127,14 @@ function siteConfig(env) {
       // One static page per language + country, same design (/en-gb/, /ar-ae/…)
       const locales = prerenderLocales({ root: __dirname, outDir, siteUrl, figures });
       console.log(`✓ ${locales.length} language/country pages: /${locales.join('/, /')}/`);
+      // The home page's international intro, word list and country links, added
+      // after the language pages, which start from the shared home page
+      const intl = loadHome(__dirname, 'root');
+      if (intl) {
+        const doc = parse(fs.readFileSync(homeFile, 'utf8'), { comment: true });
+        applyHome(doc, intl, { root: __dirname });
+        fs.writeFileSync(homeFile, doc.toString());
+      }
       // Money guides (/guides/…, /ur-pk/guides/…), built from src/i18n/guides
       const guides = buildGuides({ root: __dirname, outDir, siteUrl });
       console.log(`✓ ${guides.length} guide pages`);

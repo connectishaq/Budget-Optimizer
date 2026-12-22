@@ -59,6 +59,37 @@ for (const page of LOCALE_PAGES.filter((p) => p.path !== 'en-us')) {
 }
 
 console.log(`articles check (English reference: ${words(Object.values(ref).join(' '))} words)\n${report.join('\n')}`);
+
+// The English homepages' own intro, word list and guides (src/i18n/home/README.md)
+const homeReport = [];
+const seenTerms = new Map();
+const homeKeys = ['root', ...LOCALE_PAGES.filter((p) => p.lang === 'en').map((p) => p.path)];
+for (const key of homeKeys) {
+  const file = path.join(root, 'src/i18n/home', `${key}.json`);
+  if (!fs.existsSync(file)) { errors.push(`home/${key}: missing ${path.relative(root, file)}`); continue; }
+  let h;
+  try { h = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { errors.push(`home/${key}: invalid JSON (${e.message})`); continue; }
+  const intro = h.intro || [];
+  if (!h.introTitle || intro.length < 2 || intro.length > 3) errors.push(`home/${key}: needs introTitle and 2–3 intro paragraphs`);
+  for (const p of intro) {
+    if (!/^<p>[\s\S]*<\/p>$/.test(p)) errors.push(`home/${key}: each intro paragraph must be one <p>…</p>`);
+    for (const tg of tags(p.replace(/^<p>|<\/p>$/g, ''))) if (!ALLOWED.test(tg)) errors.push(`home/${key}: intro has a tag not allowed: ${tg}`);
+  }
+  const gl = h.glossary || [];
+  if (!h.glossaryTitle || gl.length < 6 || gl.length > 8) errors.push(`home/${key}: needs glossaryTitle and 6–8 terms (has ${gl.length})`);
+  for (const g of gl) {
+    if (!g.term || !g.definition_html) errors.push(`home/${key}: every term needs term and definition_html`);
+    const seen = seenTerms.get(g.definition_html);
+    if (seen) errors.push(`home/${key}: definition of "${g.term}" is the same as on home/${seen}`);
+    seenTerms.set(g.definition_html, key);
+  }
+  if (h.guides) {
+    if (!h.guides.title || !h.guides.lead || !h.guides.slugs?.length) errors.push(`home/${key}: guides needs title, lead and slugs`);
+    for (const s of h.guides.slugs || []) if (!fs.existsSync(path.join(root, 'src/i18n/guides/en', `${s}.json`))) errors.push(`home/${key}: no English guide "${s}"`);
+  } else if (!h.countries?.items?.length) errors.push(`home/${key}: needs guides (or countries on root)`);
+  homeReport.push(`  ${key}: ${words(intro.join(' '))} intro words, ${gl.length} terms, ${(h.guides?.slugs || h.countries?.items || []).length} ${h.guides ? 'guides' : 'countries'}`);
+}
+console.log(`\nhomepages check\n${homeReport.join('\n')}`);
 // The money guides (src/i18n/guides) are checked here too
 const guides = checkGuides(root);
 errors.push(...guides.errors);
