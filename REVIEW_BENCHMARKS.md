@@ -1876,7 +1876,7 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 | Value | Current | Why it needs checking |
 |---|---|---|
 | `inflation` | 10 | PBS: CPI 9.6% year on year in Oct 2026 (10.3% Sep, 11.7% May peak; Monthly Review on Price Indices, Oct 2026). SBP aims to bring inflation within its 5–7% target range over the medium term (MPS, 26 Oct 2026). 10% is a middle-of-the-road planning figure. |
-| `returns.savings` | 12 | Planning assumption, within the CDNS range w.e.f. 18 Nov 2026 (Special Savings 11.8%, 12.8% last profit; Regular Income 12.12%; Behbood 12.96%), checked 22 Dec 2026. |
+| `returns.savings` | 12 | Planning assumption, within the CDNS range w.e.f. 18 Nov 2026 (Special Savings 11.8%, 12.8% last profit; Regular Income 12.12%; Behbood 12.96%), checked 22 Dec 2026. Before withholding tax (CDNS: filer 15%, non-filer 30%). |
 | `returns.balanced` | 12.5 | Blend of ~12% National Savings (CDNS, w.e.f. 18 Nov 2026) and ~14% equity, allowing for tax on profit; judgement. |
 | `returns.shares` | 16 | KSE-100 has averaged ~21–22% a year over 10–20 years (arithmetic, nominal) but compounds nearer 14% over 30 years; 16% is a cautious middle figure. |
 | `defaults.loanApr` | 22 | From the v1 PKR personal-loan sample; with the SBP policy rate at 12% (from 27 Oct 2026) bank personal loans are typically KIBOR + 6–10%. |
