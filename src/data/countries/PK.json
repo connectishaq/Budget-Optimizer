@@ -13,7 +13,7 @@
     "savings": {
       "value": 12,
       "verify": true,
-      "note": "National Savings rates raised from 21 Oct 2026: Special Savings Certificates 12% (first five payments), Regular Income Certificates 12.12%, ordinary Savings Account 10% (Dawn, 21 Oct 2026; newspaper report, not checked on the CDNS site, which fails TLS). Before 15% withholding tax for filers."
+      "note": "National Savings rates w.e.f. 18 Nov 2026 (CDNS summary of profit rates, checked 22 Dec 2026): Special Savings Certificate/Account 11.8% per year for profit no. 1 to 5 and 12.8% per year for profit no. 6 (last), Regular Income Certificate 12.12%, Saving Account 10.50%. Before 15% withholding tax for filers."
     },
     "balanced": {
       "value": 12.5,
@@ -1188,8 +1188,8 @@
       "usedFor": "inflation (context), loan rate (context)"
     },
     {
-      "title": "Dawn — National Savings profit rates raised from 21 Oct 2026: Special Savings Certificates 12%, Regular Income Certificates 12.12% (newspaper report, 21 Oct 2026)",
-      "url": "https://www.dawn.com/news/2038739",
+      "title": "Central Directorate of National Savings — Summary of NSS profit rates w.e.f. 18 Nov 2026: Special Savings Certificate/Account 11.8% (profit no. 1 to 5), 12.8% (profit no. 6, last); Regular Income Certificate 12.12%; Saving Account 10.50% (checked 22 Dec 2026)",
+      "url": "https://savings.gov.pk/latest-profit-rates/",
       "usedFor": "returns.savings (estimate)"
     },
     {

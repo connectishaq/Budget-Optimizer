@@ -1876,7 +1876,7 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 | Value | Current | Why it needs checking |
 |---|---|---|
 | `inflation` | 10 | PBS: CPI 9.6% year on year in Oct 2026 (10.3% Sep, 11.7% May peak; Monthly Review on Price Indices, Oct 2026). SBP aims to bring inflation within its 5–7% target range over the medium term (MPS, 26 Oct 2026). 10% is a middle-of-the-road planning figure. |
-| `returns.savings` | 12 | National Savings rates raised from 21 Oct 2026: Special Savings Certificates 12% (first five payments), Regular Income Certificates 12.12%, ordinary Savings Account 10% (Dawn, 21 Oct 2026; newspaper report, not checked on the CDNS site, which fails TLS). Before 15% withholding tax for filers. |
+| `returns.savings` | 12 | National Savings rates w.e.f. 18 Nov 2026 (CDNS summary of profit rates, checked 22 Dec 2026): Special Savings Certificate/Account 11.8% per year for profit no. 1 to 5 and 12.8% per year for profit no. 6 (last), Regular Income Certificate 12.12%, Saving Account 10.50%. Before 15% withholding tax for filers. |
 | `returns.balanced` | 12.5 | Blend of ~12% National Savings (Oct 2026) and ~14% equity, allowing for tax on profit; judgement. |
 | `returns.shares` | 16 | KSE-100 has averaged ~21–22% a year over 10–20 years (arithmetic, nominal) but compounds nearer 14% over 30 years; 16% is a cautious middle figure. |
 | `defaults.loanApr` | 22 | From the v1 PKR personal-loan sample; with the SBP policy rate at 12% (from 27 Oct 2026) bank personal loans are typically KIBOR + 6–10%. |
@@ -1985,7 +1985,7 @@ source, then remove its `"verify": true` wrapper (keep the plain number) and upd
 
 - [v1 PKR benchmark set (src/engine/profiles.js, commit ee4576a)](git:ee4576a:src/engine/profiles.js): values still marked verify: true (ported unchanged from v1)
 - [State Bank of Pakistan — Monetary Policy Statement, 26 Oct 2026 (policy rate raised to 12% from 27 Oct 2026; inflation target 5–7%)](https://www.sbp.org.pk/assets/documents/press-release/PR-26-Oct-2026-Eng.pdf): inflation (context), loan rate (context)
-- [Dawn — National Savings profit rates raised from 21 Oct 2026: Special Savings Certificates 12%, Regular Income Certificates 12.12% (newspaper report, 21 Oct 2026)](https://www.dawn.com/news/2038739): returns.savings (estimate)
+- [Central Directorate of National Savings — Summary of NSS profit rates w.e.f. 18 Nov 2026: Special Savings Certificate/Account 11.8% (profit no. 1 to 5), 12.8% (profit no. 6, last); Regular Income Certificate 12.12%; Saving Account 10.50% (checked 22 Dec 2026)](https://savings.gov.pk/latest-profit-rates/): returns.savings (estimate)
 - [KSE-100 posts ~14% compounded annual growth over 30 years — Business Recorder](https://www.brecorder.com/news/amp/40110781): returns.longTerm
 - [PSX returns 2025 (avg annual gains ~22% over 10 years, 21% over 20) — Nukta](https://nukta.com/psx-returns-2025): returns.shares (context)
 - [MCB credit card summary box Jul–Dec 2026 (APR up to 44%)](https://www.mcb.com.pk/assets/documents/Credit-card-Summary-Box-1-July-to-Dec-16-Sep-2026-Font-11-English.pdf): defaults.cardApr (38% sits inside the 34–44% range)
