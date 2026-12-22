@@ -21,6 +21,7 @@ const OFFICIAL = new Set([
   'bankofengland.co.uk', // Bank of England (central bank)
   'nepra.org.pk', // Pakistan's electricity regulator
   'ogra.org.pk', // Pakistan's oil and gas regulator
+  'dpc.org.pk', // Deposit Protection Corporation (SBP subsidiary)
   'canada.ca', // Government of Canada (main federal domain)
   'esmap.org' // World Bank energy programme
 ]);
