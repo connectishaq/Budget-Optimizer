@@ -15,7 +15,11 @@ const OFFICIAL = new Set([
   'stlouisfed.org', // Federal Reserve Bank of St. Louis (FRED)
   'clevelandfed.org', // Federal Reserve Bank of Cleveland
   'centralbank.ae', // Central Bank of the UAE
+  'sbp.org.pk', // State Bank of Pakistan (central bank)
+  'bankofengland.co.uk', // Bank of England (central bank)
   'nepra.org.pk', // Pakistan's electricity regulator
+  'ogra.org.pk', // Pakistan's oil and gas regulator
+  'canada.ca', // Government of Canada (main federal domain)
   'esmap.org' // World Bank energy programme
 ]);
 
