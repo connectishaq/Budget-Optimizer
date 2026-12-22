@@ -9,7 +9,7 @@
   "summary": "When your pay changes from month to month, a normal budget can feel impossible. Here is a simple system to cover the basics, build a buffer and save a little from every good month.",
   "readMinutes": 7,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-10-20",
+  "dateModified": "2026-12-22",
   "intro_html": "<p>If you drive a taxi, run a small shop, work on commission, sell online, do daily-wage or seasonal work, or freelance, you know the feeling. One month is good. The next is thin. Bills, rent and school fees arrive on the same day every month, but your money does not.</p><p>Most budgeting advice assumes a fixed salary. This guide is for everyone else. You will learn how to plan around your lowest months, smooth out the ups and downs, and save money on irregular income, even when the amounts are small. You do not need a finance background. You just need a few clear rules you can repeat every month.</p>",
   "sections": [
     {
@@ -60,5 +60,11 @@
     }
   ],
   "related": ["emergency-fund", "50-30-20-rule", "family-grocery-budget"],
-  "sources": []
+  "sources": [
+    { "title": "Office of the Superintendent of Bankruptcy Canada: Making your budget (irregular or variable income; checked 22 Dec 2026)", "url": "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/making-your-budget" },
+    { "title": "Consumer Financial Protection Bureau: An essential guide to building an emergency fund (irregular income, recurring transfers; checked 22 Dec 2026)", "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/" },
+    { "title": "Financial Consumer Agency of Canada: Setting up an emergency fund (3 to 6 months of regular expenses; checked 22 Dec 2026)", "url": "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/setting-up-emergency-funds.html" },
+    { "title": "IRS: Estimated taxes (last reviewed 23 Nov 2026; checked 22 Dec 2026)", "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" },
+    { "title": "GOV.UK (HMRC): Estimate your Self Assessment tax bill if you are self-employed (checked 22 Dec 2026)", "url": "https://www.gov.uk/self-assessment-ready-reckoner" }
+  ]
 }

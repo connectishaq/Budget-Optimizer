@@ -14,6 +14,7 @@ const OFFICIAL = new Set([
   'inegi.org.mx', // Mexican national statistics institute
   'stlouisfed.org', // Federal Reserve Bank of St. Louis (FRED)
   'clevelandfed.org', // Federal Reserve Bank of Cleveland
+  'bankofcanada.ca', // Bank of Canada (central bank)
   'centralbank.ae', // Central Bank of the UAE
   'sbp.org.pk', // State Bank of Pakistan (central bank)
   'bankofengland.co.uk', // Bank of England (central bank)

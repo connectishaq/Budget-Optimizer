@@ -9,7 +9,7 @@
   "summary": "Living on a grant, an allowance or a part-time job? A simple student budget helps your money last until the next payment and keeps you out of debt.",
   "readMinutes": 6,
   "datePublished": "2026-10-20",
-  "dateModified": "2026-10-20",
+  "dateModified": "2026-12-22",
   "intro_html": "<p>Being a student often means living on very little. Your money might come from family, a scholarship, a government grant or loan, a part-time job, or a mix of all of these. It may arrive once a month, once a term or whenever someone can send it. And it has to stretch across rent, food, travel, books and a social life.</p><p>A student budget does not have to be complicated. It is simply a plan for how your money will last until the next payment arrives. This guide shows you how to build one in a few simple steps, with tips that work whether you study in Lahore, Delhi, London, Dubai, Riyadh, Madrid, Mexico City or anywhere else.</p>",
   "sections": [
     {
@@ -60,5 +60,11 @@
     "subscription-audit",
     "irregular-income"
   ],
-  "sources": []
+  "sources": [
+    { "title": "GOV.UK: Student finance for undergraduates, extra financial help (Maintenance Loan paid at the start of each term; hardship funds; checked 22 Dec 2026)", "url": "https://www.gov.uk/student-finance/extra-help" },
+    { "title": "GOV.UK: Immigration Rules, Appendix Student, work conditions (updated 10 Dec 2026; checked 22 Dec 2026)", "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student" },
+    { "title": "GOV.UK: Repaying your student loan (depends on your repayment plan; checked 22 Dec 2026)", "url": "https://www.gov.uk/repaying-your-student-loan" },
+    { "title": "Consumer Financial Protection Bureau: What is a Buy Now, Pay Later (BNPL) loan? (last reviewed 21 May 2024; checked 22 Dec 2026)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119/" },
+    { "title": "Consumer Financial Protection Bureau: What is a grace period for a credit card? (last reviewed 20 Nov 2026; checked 22 Dec 2026)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/" }
+  ]
 }

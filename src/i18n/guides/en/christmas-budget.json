@@ -9,7 +9,7 @@
   "summary": "What Christmas is expected to cost in the UK and US in 2026, how to set your own number, how much to save each week, and how to avoid a January debt hangover.",
   "readMinutes": 7,
   "datePublished": "2026-11-23",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-22",
   "intro_html": "<p>Christmas 2026 is expected to cost a UK household about <strong>£1,681</strong> and a US household about <strong>$1,654</strong>, according to estimates from MoneySuperMarket and Deloitte. This guide shows you how to set your own Christmas budget, save for it week by week, and pay for it without going into debt.</p><p>Those figures are estimates from surveys, not official statistics, and they vary a lot depending on what is counted. Some include food, travel and energy bills; others count only presents. Your own number matters far more than any average.</p>",
   "sections": [
     {
@@ -68,6 +68,10 @@
     { "title": "MoneySuperMarket: The true cost of Christmas: How much are UK families expected to spend? (2026 Christmas Shopping List, updated 16 September 2026)", "url": "https://www.moneysupermarket.com/news/get-organised-for-christmas-now/" },
     { "title": "Deloitte: 2026 Holiday Retail Survey", "url": "https://www.deloitte.com/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html" },
     { "title": "Deloitte: Holiday spending set to increase 4% while shoppers focus on value (press release, October 2026)", "url": "https://www.prnewswire.com/news-releases/deloitte-holiday-spending-set-to-increase-4-while-shoppers-focus-on-value-302909264.html" },
-    { "title": "National Retail Federation: NRF forecasts 2026 holiday sales growth as consumers remain resilient (15 October 2026)", "url": "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient" }
+    { "title": "National Retail Federation: NRF forecasts 2026 holiday sales growth as consumers remain resilient (15 October 2026)", "url": "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient" },
+    { "title": "Consumer Financial Protection Bureau: A five-step spending plan to avoid holiday debt (archived blog, November 2017; checked 22 Dec 2026)", "url": "https://www.consumerfinance.gov/archive/blog/five-step-spending-plan-avoid-holiday-debt/" },
+    { "title": "Consumer Financial Protection Bureau: What is a grace period for a credit card? (last reviewed 20 Nov 2026; checked 22 Dec 2026)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/" },
+    { "title": "Consumer Financial Protection Bureau: What is a Buy Now, Pay Later (BNPL) loan? (last reviewed 21 May 2024; checked 22 Dec 2026)", "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119/" },
+    { "title": "Financial Conduct Authority: Buy Now Pay Later (regulated from 15 July 2026; last updated 6 Aug 2026; checked 22 Dec 2026)", "url": "https://www.fca.org.uk/consumers/buy-now-pay-later" }
   ]
 }
