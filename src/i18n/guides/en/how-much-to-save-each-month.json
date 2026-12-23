@@ -9,7 +9,7 @@
   "summary": "A practical savings target: 20% of take-home pay as a starting point, what to do if that isn't possible, how big an emergency fund to aim for, and national averages for comparison.",
   "readMinutes": 7,
   "datePublished": "2026-12-03",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-23",
   "intro_html": "<p><strong>A good starting point is to save 20% of your take-home pay each month, the savings share in the 50/30/20 rule.</strong> It is a guideline, not a rule: if 20% isn't possible yet, save a smaller amount regularly and build an emergency fund first.</p><p>For the emergency fund, our <a href=\"/#app\">budget calculator</a> aims for <strong>3 months of essential bills</strong> first, then <strong>6 months</strong>. Essential bills are the costs you can't easily stop, such as rent, food, utilities, transport and minimum loan payments.</p><p>This guide explains where the 20% comes from, what to do when it doesn't fit, how to work out your own numbers, and how much households in the US, UK and Pakistan save on average.</p>",
   "sections": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "h2": "How much do households actually save?",
-      "body_html": "<p>These are <strong>national averages, not targets</strong>. They are measured in different ways in each country, so they can't be compared directly with each other or with your own savings rate.</p><ul><li><strong>United States:</strong> the personal saving rate, personal saving as a percentage of disposable (after-tax) personal income, was <strong>4.1% in October 2026</strong>, according to the Bureau of Economic Analysis (Personal Income and Outlays, released 25 November 2026).</li><li><strong>United Kingdom:</strong> the Office for National Statistics (ONS) reported that the household saving ratio increased by 0.2 percentage points to <strong>8.8% in April to June 2026</strong>, driven by a rise in non-pension saving (quarterly national accounts, released 30 September 2026).</li><li><strong>Pakistan:</strong> the Pakistan Economic Survey 2025-26 (Finance Division) reports national savings of <strong>14.13% of GDP in FY 2026</strong>, compared with 14.89% in FY 2025, while domestic savings moderated to 7.03% of GDP from 7.87%.</li></ul><p><strong>National savings is not household savings.</strong> Pakistan's figure covers the whole economy, including businesses and government, and is measured against GDP, not against a family's take-home pay. It tells you about the country's ability to fund investment, not how much a typical household puts aside.</p><p>The US and UK averages are well below 20%. Many households save less than the guideline, which is one reason to start with what you can manage rather than give up.</p>"
+      "body_html": "<p>These are <strong>national averages, not targets</strong>. They are measured in different ways in each country, so they can't be compared directly with each other or with your own savings rate.</p><ul><li><strong>United States:</strong> the personal saving rate, personal saving as a percentage of disposable (after-tax) personal income, was <strong>4.2% in November 2026</strong>, according to the Bureau of Economic Analysis (Personal Income and Outlays, released 23 December 2026).</li><li><strong>United Kingdom:</strong> the Office for National Statistics (ONS) reported that the household saving ratio increased by 0.2 percentage points to <strong>8.8% in April to June 2026</strong>, driven by a rise in non-pension saving (quarterly national accounts, released 30 September 2026).</li><li><strong>Pakistan:</strong> the Pakistan Economic Survey 2025-26 (Finance Division) reports national savings of <strong>14.13% of GDP in FY 2026</strong>, compared with 14.89% in FY 2025, while domestic savings moderated to 7.03% of GDP from 7.87%.</li></ul><p><strong>National savings is not household savings.</strong> Pakistan's figure covers the whole economy, including businesses and government, and is measured against GDP, not against a family's take-home pay. It tells you about the country's ability to fund investment, not how much a typical household puts aside.</p><p>The US and UK averages are well below 20%. Many households save less than the guideline, which is one reason to start with what you can manage rather than give up.</p>"
     },
     {
       "h2": "Plan for irregular costs with sinking funds",
@@ -78,8 +78,8 @@
       "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     },
     {
-      "title": "US Bureau of Economic Analysis: Personal Income and Outlays, October 2026 (released 25 November 2026)",
-      "url": "https://www.bea.gov/data/income-saving/personal-income"
+      "title": "US Bureau of Economic Analysis: Personal Income and Outlays, November 2026 (released 23 December 2026, checked 23 Dec 2026)",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
     },
     {
       "title": "Office for National Statistics: GDP quarterly national accounts, UK: April to June 2026 (released 30 September 2026)",
