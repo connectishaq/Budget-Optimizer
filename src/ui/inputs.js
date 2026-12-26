@@ -5,7 +5,7 @@
 
 import { getState, setState, replaceState, hasData } from '../state.js';
 import { PROFILES, sampleFor, newId, benchmarkFor, groupLabel } from '../engine/profiles.js';
-import { LIMITS, REFERENCE, normalizeHousehold, profileFor, householdStyle, shownHousehold, fieldsNotApplying, CHILD_PRESETS, whoLabel } from '../engine/household.js';
+import { LIMITS, REFERENCE, normalizeHousehold, profileFor, householdStyle, shownHousehold, autoHousehold, fieldsNotApplying, CHILD_PRESETS, whoLabel } from '../engine/household.js';
 import { countryData } from '../engine/countries.js';
 import { PAY_FREQUENCIES, toMonthly, fromMonthly, localFields, hiddenFields, CUSTOM_CATEGORY } from '../engine/calculate.js';
 import { CURRENCIES, parseAmount, decimalSeparator, moneyNice } from '../utils/format.js';
@@ -595,7 +595,7 @@ function householdSummary(h) {
 let styleOpen = false; // the budget style dropdown, shown after "Change"
 
 /** True when the budget style is the one the counters picked (not changed by hand). */
-const autoStyle = (s) => !!s.household && s.profile === profileFor(s.household);
+const autoStyle = (s) => !!autoHousehold(s, freshBudget(s));
 
 /**
  * The dropdown: "Automatic: Couple" first when the household is known, then
@@ -604,16 +604,18 @@ const autoStyle = (s) => !!s.household && s.profile === profileFor(s.household);
 function syncProfileSelect(s) {
   const sel = $('profile');
   const auto = sel.querySelector('option[value="auto"]');
-  auto.hidden = !s.household;
-  auto.disabled = !s.household;
-  if (s.household) setText(auto, t('inputs.household.styleAuto', { style: t(`inputs.household.styles.${householdStyle(s.household)}`) }));
+  const h = s.household || autoHousehold(s, freshBudget(s));
+  auto.hidden = !h;
+  auto.disabled = !h;
+  if (h) setText(auto, t('inputs.household.styleAuto', { style: t(`inputs.household.styles.${householdStyle(h)}`) }));
   const value = autoStyle(s) ? 'auto' : s.profile;
   if (sel.value !== value) sel.value = value;
 }
 
 /** "Budget style: Shared or large household · Change", and the dropdown when asked for. */
 function renderStyle(state) {
-  const name = autoStyle(state) ? t(`inputs.household.styles.${householdStyle(state.household)}`) : PROFILES[state.profile].name;
+  const auto = autoHousehold(state, freshBudget(state));
+  const name = auto ? t(`inputs.household.styles.${householdStyle(auto)}`) : PROFILES[state.profile].name;
   setHTML($('hhStyle'), t('inputs.household.styleLine_html', { style: esc(name) }));
   setText($('hhStyleChange'), t(styleOpen ? 'inputs.household.styleHide' : 'inputs.household.styleChange'));
   setAttr($('hhStyleChange'), 'aria-expanded', String(styleOpen));
@@ -791,6 +793,8 @@ export function initInputs() {
   // Settings card
   // "Automatic" goes back to the style the counters picked
   $('profile').addEventListener('change', (e) => setState((st) => {
+    // A new budget's counters are confirmed as shown, so a style picked by hand sticks
+    if (!st.household && freshBudget(st)) st.household = normalizeHousehold(shownHousehold(st, true));
     st.profile = e.target.value === 'auto' && st.household ? profileFor(st.household) : PROFILES[e.target.value] ? e.target.value : st.profile;
   }));
   $('hhStyleChange').addEventListener('click', () => {

@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import {
   normalizeHousehold, equivalence, profileFor, fieldsNotApplying, fieldFactor, perPerson,
-  householdPhrase, whoLabel, shownHousehold, householdStyle, STYLE_PROFILE
+  householdPhrase, whoLabel, shownHousehold, householdStyle, STYLE_PROFILE, autoHousehold
 } from './household.js';
 import { benchmarkFor, groupLabel } from './profiles.js';
 import { computeBudget } from './calculate.js';
@@ -212,5 +212,30 @@ describe('household: saved budgets and share links', () => {
   it('starts new budgets on the household step', () => {
     expect(defaultState().ui.step).toBe(0);
     expect(normalizeState({ ui: { step: 0 } }).ui.step).toBe(0);
+  });
+});
+
+describe('household: budget style before earners are set', () => {
+  it('picks the style from adults and children alone when earners is unset', () => {
+    // New budget: nothing tapped yet, the default type is the family of four
+    const fresh = { household: null, profile: 'suburban' };
+    expect(householdStyle(autoHousehold(fresh, true))).toBe('alone');
+    // Counters tapped, earners still unset (–)
+    const cases = [
+      [{ adults: 1, children: 0, earners: null }, 'alone'],
+      [{ adults: 2, children: 0, earners: null }, 'couple'],
+      [{ adults: 1, children: 2, earners: null }, 'family'],
+      [{ adults: 3, children: 0, earners: null }, 'shared']
+    ];
+    for (const [h, style] of cases) {
+      const st = { household: h, profile: profileFor(h) };
+      expect(householdStyle(autoHousehold(st, false))).toBe(style);
+      // Adding an earner doesn't change it
+      expect(householdStyle({ ...h, earners: 1 })).toBe(style);
+    }
+  });
+  it('keeps a style picked by hand, and an old budget its type', () => {
+    expect(autoHousehold({ household: { adults: 1, children: 0, earners: null }, profile: 'suburban' }, false)).toBeNull();
+    expect(autoHousehold({ household: null, profile: 'suburban' }, false)).toBeNull();
   });
 });

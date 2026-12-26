@@ -70,6 +70,17 @@ export function shownHousehold(state, fresh) {
   return { ...ref, earners: null };
 }
 
+/**
+ * The household the automatic budget style is picked from, or null when the
+ * style was picked by hand (or an old budget keeps its type). Before the
+ * household is set, a new budget follows the adults and children the counters
+ * show: how many people earn never changes the style.
+ */
+export function autoHousehold(state, fresh) {
+  if (state.household) return state.profile === profileFor(state.household) ? state.household : null;
+  return fresh ? shownHousehold(state, true) : null;
+}
+
 // How each typical amount changes with the household:
 //  'scale'  needs grow with the people in the home (official figures by size, else OECD)
 //  'child'  school fees and childcare: per child, from the family-of-four figures
