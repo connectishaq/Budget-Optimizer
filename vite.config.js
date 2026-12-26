@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'node-html-parser';
+import { isolateYearRangesInDist } from './scripts/bidi-years.mjs';
 import { prerenderLocales, alternateLinks, sitemapXml, fillFigures, loadHome, applyHome } from './scripts/prerender-locales.mjs';
 import { LOCALE_PAGES, bcp47 } from './src/i18n/locale-pages.js';
 import { buildGuides, renderGuides, guideSitemapPages } from './scripts/build-guides.mjs';
@@ -138,6 +139,9 @@ function siteConfig(env) {
       // Money guides (/guides/…, /ur-pk/guides/…), built from src/i18n/guides
       const guides = buildGuides({ root: __dirname, outDir, siteUrl });
       console.log(`✓ ${guides.length} guide pages`);
+      // Year ranges on right-to-left pages stay in reading order ("2026-27", not "27-2026")
+      const bidi = isolateYearRangesInDist(outDir);
+      console.log(`✓ year ranges isolated on ${bidi.length} right-to-left pages (${bidi.reduce((n, p) => n + p.count, 0)} ranges)`);
       // llms.txt (llmstxt.org): absolute links with SITE_URL, else site-relative ones
       if (fs.existsSync(llms)) fs.writeFileSync(llms, fs.readFileSync(llms, 'utf8').replace(/__SITE_URL__/g, siteUrl));
       if (siteUrl) {
