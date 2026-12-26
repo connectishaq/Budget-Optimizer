@@ -27,7 +27,7 @@
     },
     {
       "h2": "How your bill is worked out",
-      "body_html": "<ol><li><strong>Gas used.</strong> This month's meter reading minus last month's, in cubic metres. Divide by 100 to get hm³.</li><li><strong>Convert to MMBTU.</strong> You pay per MMBTU, a measure of the heat in the gas. <strong>MMBTU = hm³ × GCV ÷ 281.7385</strong>. The GCV (gross calorific value) is printed on your bill.</li><li><strong>Gas charge.</strong> MMBTU × the rate for your slab.</li><li><strong>Add the fixed charge and the Rs 40 meter rent.</strong></li><li><strong>Add taxes</strong>, as shown on your bill.</li></ol><p>The formula is SSGC's, MMBTU = MCF × GCV ÷ 1,000 with MCF = cubic metres ÷ 28.17385, written for hm³.</p>"
+      "body_html": "<ol><li><strong>Gas used.</strong> This month's meter reading minus last month's, in cubic metres. Divide by 100 to get hm³.</li><li><strong>Convert to MMBTU.</strong> You pay per MMBTU, a measure of the heat in the gas. <strong>MMBTU = hm³ × GCV ÷ 281.7385</strong>. The GCV (gross calorific value) is printed on your bill.</li><li><strong>Gas charge.</strong> MMBTU × the rate for your slab.</li><li><strong>Add the fixed charge and the Rs 40 meter rent.</strong></li><li><strong>Add taxes</strong>, as shown on your bill.</li></ol><p>This is SSGC's formula (MMBTU = MCF × GCV ÷ 1,000, where MCF = cubic metres ÷ 28.17385), rewritten for hm³. Both give the same result.</p>"
     },
     {
       "h2": "Worked examples",
@@ -95,7 +95,7 @@
       "url": "https://www.ssgc.com.pk/web/?page_id=111824"
     },
     {
-      "title": "SNGPL: Get Your Gas Bill (checked 26 Dec 2026)",
+      "title": "SNGPL (official website; checked 26 Dec 2026)",
       "url": "https://www.sngpl.com.pk"
     }
   ]
