@@ -147,7 +147,8 @@ function jsonLd(t, page, currency, pageUrl, siteUrl, article, home = null) {
   // The article below the calculator, by the About page's Person (as on the guides)
   const post = articleLd({ siteUrl, path: `/${page.path}/`, lang: bcp47(page.path), mainEntity: false, ...article });
   // English pages link to the article as a guide instead (home.leaks), so they have no Article node
-  return [app, faq, siteGraph(siteUrl, bcp47(page.path)), ...(home?.leaks ? [] : [post])].map(ldScript).join('\n  ');
+  // A page that leaves out its FAQ (FAQ_ON) has no FAQPage node either
+  return [app, ...(FAQ_ON[page.path] ? [] : [faq]), siteGraph(siteUrl, bcp47(page.path)), ...(home?.leaks ? [] : [post])].map(ldScript).join('\n  ');
 }
 
 // The "Example" badge on pre-rendered results (same look as the hero card's);
@@ -249,6 +250,8 @@ export function loadHome(root, key) {
 
 /** Pages that share another page's language and word list: the list is shown only there. */
 export const GLOSSARY_ON = { 'es-mx': 'es-es', 'ar-ae': 'ar-sa' };
+/** Pages whose translated FAQ would be the same as another page's: the FAQ is shown only there. */
+export const FAQ_ON = { 'es-mx': 'es-es', 'ar-ae': 'ar-sa' };
 
 /** The guide the home pages' "5 hidden leaks" summary links to. */
 export const LEAKS_GUIDE = 'household-expense-leaks';
@@ -405,6 +408,13 @@ export function prerenderLocales({ root, outDir, siteUrl, figures = {} }) {
     if (GLOSSARY_ON[page.path]) {
       doc.querySelector('#glossary')?.remove();
       for (const a of doc.querySelectorAll(`a[href="/${page.path}/#glossary"]`)) a.setAttribute('href', `/${GLOSSARY_ON[page.path]}/#glossary`);
+    }
+    // ---- The same for the FAQ: the article's contents list drops its FAQ
+    // entry and the footer's FAQ link goes to that page's FAQ
+    if (FAQ_ON[page.path]) {
+      doc.querySelector('#faq')?.remove();
+      for (const a of doc.querySelectorAll('a[href="#faq"]')) (a.closest('li') ?? a).remove();
+      for (const a of doc.querySelectorAll(`a[href="/${page.path}/#faq"]`)) a.setAttribute('href', `/${FAQ_ON[page.path]}/#faq`);
     }
 
     // ---- The page's language, direction and country (read by the inline head script and main.js)
