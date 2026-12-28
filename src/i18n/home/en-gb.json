@@ -19,5 +19,38 @@
     "title": "Guides for the UK",
     "lead": "Written for UK households, with official UK figures.",
     "slugs": ["household-bills-uk", "grocery-budget-uk"]
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "In a UK home, money often leaks through an energy tariff left on the price cap, subscriptions that renewed without anyone checking, food thrown away, insurance that rolled over at renewal, and impulse buys on a card.",
+      "Our guide goes through all five leaks and how to plug each one."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
+  },
+  "faq": {
+    "title": "Questions about budgeting in the UK",
+    "items": [
+      {
+        "q": "Can I pay less council tax?",
+        "a_html": "Check that your home is in the right valuation band, and if only one adult lives there, apply on your council's website for the single person discount, a 25% cut. Most councils collect council tax in 10 monthly instalments, but you can ask for 12."
+      },
+      {
+        "q": "Does the Ofgem price cap limit my energy bill?",
+        "a_html": "No. It limits the unit rates and standing charges of standard variable tariffs, not your total bill, so using more still costs more. The cap changes every January, April, July and October, and if you haven't chosen a fixed deal, your price moves with it."
+      },
+      {
+        "q": "Do I need a TV licence?",
+        "a_html": "Only if you watch or record live TV on any channel, or use BBC iPlayer. If you never do either, you don't need one, and you can leave it out of your bills."
+      },
+      {
+        "q": "Is there a cheaper broadband deal if I'm on benefits?",
+        "a_html": "Many providers offer a social tariff, a cheaper broadband or phone deal for people on Universal Credit and some other benefits. Ask your provider whether you qualify."
+      },
+      {
+        "q": "Where do the UK figures come from?",
+        "a_html": "From the sources listed for the United Kingdom on our <a href=\"/methodology/\" class=\"link\">methodology page</a>, including the Office for National Statistics, Ofgem, gov.uk and the Bank of England. The UK figures were last reviewed on 26 November 2026."
+      }
+    ]
   }
 }

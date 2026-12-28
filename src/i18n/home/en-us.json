@@ -18,5 +18,38 @@
     "title": "Guides for the United States",
     "lead": "Written for US households, with official US figures.",
     "slugs": ["utility-bills-us", "grocery-budget-us"]
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "In a US budget, the leaks are often a thermostat heating or cooling an empty house, streaming and app subscriptions that renewed quietly, takeout, a car insurance policy nobody has compared in years, and a card balance charging interest.",
+      "Our guide explains each of the five leaks and the steps to plug them."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
+  },
+  "faq": {
+    "title": "Questions about budgeting in the US",
+    "items": [
+      {
+        "q": "What counts as take-home pay?",
+        "a_html": "Your paycheck after federal and state income tax, Social Security and Medicare, and anything your employer takes out for health cover or a retirement plan such as a 401(k). Enter that amount as your income."
+      },
+      {
+        "q": "When can I change my health plan?",
+        "a_html": "During open enrollment, the yearly window to choose or change a plan at work or on the Health Insurance Marketplace (HealthCare.gov or your state's own site). If you do nothing, you are often kept on the same plan at the new price."
+      },
+      {
+        "q": "Which utilities should I add?",
+        "a_html": "In many US homes, electricity, natural gas, water, sewer and trash are billed separately from the rent. Add each one you pay, so the calculator can compare them with typical US homes of your size."
+      },
+      {
+        "q": "How do I avoid credit card interest?",
+        "a_html": "The APR is the yearly interest on any balance you don't pay off in full. Paying the statement balance by the due date avoids interest on purchases. If you already carry a balance, see <a href=\"/guides/pay-off-credit-card-debt/\" class=\"link\">how to pay off credit card debt</a>."
+      },
+      {
+        "q": "Where do the US figures come from?",
+        "a_html": "From the sources listed for the United States on our <a href=\"/methodology/\" class=\"link\">methodology page</a>, including the Bureau of Labor Statistics, the Census Bureau, the Energy Information Administration, the Federal Reserve and the FDIC. The US figures were last reviewed on 24 November 2026."
+      }
+    ]
   }
 }

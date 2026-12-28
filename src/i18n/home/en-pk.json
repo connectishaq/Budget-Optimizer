@@ -19,5 +19,38 @@
     "title": "Guides for Pakistan",
     "lead": "Written for Pakistani households, in rupees.",
     "slugs": ["household-expenses-pakistan", "monthly-budget-plan-pakistan", "sui-gas-bill-pakistan", "committee-vs-savings-pakistan", "save-for-wedding-hajj-umrah", "buy-now-pay-later-pakistan"]
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "In Pakistani homes, leaks often hide in electricity units that tip the bill into the next slab, a geyser running for hours in winter, unused subscriptions, food waste and impulse buys on a card.",
+      "Our guide explains the five most common leaks and practical ways to plug them."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
+  },
+  "faq": {
+    "title": "Questions about budgeting in Pakistan",
+    "items": [
+      {
+        "q": "What is a protected electricity consumer?",
+        "a_html": "A home that stays at or under 200 units a month for six months in a row may pay a lower “protected” electricity rate. The rules can change, so check your bill or ask your electricity company."
+      },
+      {
+        "q": "Why is my gas bill so high in winter?",
+        "a_html": "SNGPL and SSGC work out the domestic gas bill from OGRA's slabs, so heavy winter use can push a home into a much dearer rate. See <a href=\"/guides/sui-gas-bill-pakistan/\" class=\"link\">the Sui gas bill explained</a> for the slabs and a worked example."
+      },
+      {
+        "q": "What does load-shedding really cost?",
+        "a_html": "Often more than the electricity bill shows: petrol or diesel for a generator, and UPS batteries that wear out. Old batteries charge slowly and waste power, so service them before summer."
+      },
+      {
+        "q": "Is a committee better than National Savings?",
+        "a_html": "A committee (BC) earns no profit and depends on everyone paying. National Savings schemes are run by the Central Directorate of National Savings, each with its own fixed profit rate, which the government revises from time to time. See <a href=\"/guides/committee-vs-savings-pakistan/\" class=\"link\">committee vs savings</a>."
+      },
+      {
+        "q": "Are tax and zakat taken from my savings?",
+        "a_html": "Tax is deducted from bank and National Savings profit automatically, and non-filers, who are not on FBR's Active Taxpayer List, pay a higher rate. Banks deduct zakat on 1 Ramazan from savings accounts at or above the nisab, unless you have filed the exemption declaration with your bank."
+      }
+    ]
   }
 }

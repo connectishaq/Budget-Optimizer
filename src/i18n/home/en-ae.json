@@ -18,5 +18,38 @@
     "title": "Guides for the UAE",
     "lead": "We haven't written a guide only for the UAE yet. These guides include examples and tips for the UAE.",
     "slugs": ["50-30-20-rule", "cut-electricity-bill", "family-grocery-budget"]
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "In the UAE, the biggest leak is often air-conditioning cooling empty rooms, which pushes the summer electricity bill into higher slabs.",
+      "Unused subscriptions, takeaway meals, insurance that renews without a comparison and impulse buys add to it. Our guide goes through all five leaks and how to plug them."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
+  },
+  "faq": {
+    "title": "Questions about budgeting in the UAE",
+    "items": [
+      {
+        "q": "How do I enter my rent?",
+        "a_html": "Enter the yearly rent divided by 12. Rent is agreed for a year and paid in 1 to 12 post-dated cheques, and landlords often accept a lower rent for fewer cheques."
+      },
+      {
+        "q": "Why is my summer electricity bill so high?",
+        "a_html": "DEWA in Dubai, TAQA Distribution in Abu Dhabi and SEWA in Sharjah charge more per unit as your monthly use moves into higher slabs, so the air-conditioning months cost far more."
+      },
+      {
+        "q": "What is the district cooling bill?",
+        "a_html": "In some buildings, air-conditioning is supplied to the whole building by a cooling company and billed separately from electricity. It may be included in your rent, so check your contract before you add it."
+      },
+      {
+        "q": "What is the housing fee?",
+        "a_html": "A municipality fee that renters pay, based on the yearly rent. It is collected in monthly instalments with the DEWA bill in Dubai, or with the TAQA Distribution bill in Abu Dhabi."
+      },
+      {
+        "q": "Can my landlord raise the rent?",
+        "a_html": "In Dubai, check the RERA rental index before you renew. It is the official rent calculator and shows whether your landlord can raise the rent."
+      }
+    ]
   }
 }

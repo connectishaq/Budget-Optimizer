@@ -87,7 +87,27 @@ for (const key of homeKeys) {
     if (!h.guides.title || !h.guides.lead || !h.guides.slugs?.length) errors.push(`home/${key}: guides needs title, lead and slugs`);
     for (const s of h.guides.slugs || []) if (!fs.existsSync(path.join(root, 'src/i18n/guides/en', `${s}.json`))) errors.push(`home/${key}: no English guide "${s}"`);
   } else if (!h.countries?.items?.length) errors.push(`home/${key}: needs guides (or countries on root)`);
-  homeReport.push(`  ${key}: ${words(intro.join(' '))} intro words, ${gl.length} terms, ${(h.guides?.slugs || h.countries?.items || []).length} ${h.guides ? 'guides' : 'countries'}`);
+  // The "5 hidden leaks" summary (the article itself is a guide now) and, except on /, the page's own FAQ
+  const leaks = h.leaks;
+  if (!leaks?.title || !leaks.link || !Array.isArray(leaks.summary) || leaks.summary.length < 1 || leaks.summary.length > 2) errors.push(`home/${key}: needs leaks with title, link and a 1–2 paragraph summary`);
+  else {
+    const n = leaks.summary.join(' ').split(/(?<=[.!?])\s+/).filter(Boolean).length;
+    if (n < 2 || n > 3) errors.push(`home/${key}: the leaks summary should be 2–3 sentences (has ${n})`);
+    for (const p of leaks.summary) for (const tg of tags(p)) if (!ALLOWED.test(tg)) errors.push(`home/${key}: leaks summary has a tag not allowed: ${tg}`);
+    const seen = seenTerms.get(leaks.summary.join(' '));
+    if (seen) errors.push(`home/${key}: leaks summary is the same as on home/${seen}`);
+    seenTerms.set(leaks.summary.join(' '), key);
+  }
+  const faq = h.faq?.items || [];
+  if (key === 'root' ? h.faq : (!h.faq?.title || faq.length < 4 || faq.length > 5)) errors.push(key === 'root' ? 'home/root: keeps the shared FAQ, so no faq here' : `home/${key}: needs faq with a title and 4–5 questions (has ${faq.length})`);
+  for (const f of faq) {
+    if (!f.q || !f.a_html) errors.push(`home/${key}: every FAQ entry needs q and a_html`);
+    for (const tg of tags(f.a_html || '')) if (!ALLOWED.test(tg)) errors.push(`home/${key}: FAQ answer has a tag not allowed: ${tg}`);
+    const seen = seenTerms.get(f.a_html);
+    if (seen) errors.push(`home/${key}: FAQ answer to "${f.q}" is the same as on home/${seen}`);
+    seenTerms.set(f.a_html, key);
+  }
+  homeReport.push(`  ${key}: ${words(intro.join(' '))} intro words, ${gl.length} terms, ${(h.guides?.slugs || h.countries?.items || []).length} ${h.guides ? 'guides' : 'countries'}, ${faq.length || 'shared'} FAQ`);
 }
 console.log(`\nhomepages check\n${homeReport.join('\n')}`);
 // The money guides (src/i18n/guides) are checked here too

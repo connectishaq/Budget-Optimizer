@@ -67,7 +67,7 @@ export function localizeLinks(doc, { home, lang, guidesBase }) {
     if (href === '/') a.setAttribute('href', home);
     else if (href.startsWith('/#')) a.setAttribute('href', `${home}${href.slice(1)}`);
     else if (guidesBase && href.startsWith('/guides/')) a.setAttribute('href', `${guidesBase}${href.slice('/guides/'.length)}`);
-    else if (/^\/(privacy-policy|terms-of-use|contact|about|methodology)\//.test(href)) {
+    else if (/^\/(privacy-policy|terms-of-use|contact|about|methodology|editorial-policy)\//.test(href)) {
       a.setAttribute('href', `${href.split('#')[0]}#lang=${lang}`);
     }
   }
@@ -115,7 +115,7 @@ ${[
 `;
 }
 
-function jsonLd(t, page, currency, pageUrl, siteUrl, article) {
+function jsonLd(t, page, currency, pageUrl, siteUrl, article, home = null) {
   const app = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
@@ -135,15 +135,19 @@ function jsonLd(t, page, currency, pageUrl, siteUrl, article) {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     inLanguage: bcp47(page.path),
-    mainEntity: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({
-      '@type': 'Question',
-      name: t(`seo.faq.q${i}`),
-      acceptedAnswer: { '@type': 'Answer', text: t(`seo.faq.a${i}`) }
-    }))
+    // The page's own questions (src/i18n/home) when it has them, as shown on the page
+    mainEntity: home?.faq
+      ? home.faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plainText(f.a_html) } }))
+      : [1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => ({
+        '@type': 'Question',
+        name: t(`seo.faq.q${i}`),
+        acceptedAnswer: { '@type': 'Answer', text: t(`seo.faq.a${i}`) }
+      }))
   };
   // The article below the calculator, by the About page's Person (as on the guides)
   const post = articleLd({ siteUrl, path: `/${page.path}/`, lang: bcp47(page.path), mainEntity: false, ...article });
-  return [app, faq, siteGraph(siteUrl, bcp47(page.path)), post].map(ldScript).join('\n  ');
+  // English pages link to the article as a guide instead (home.leaks), so they have no Article node
+  return [app, faq, siteGraph(siteUrl, bcp47(page.path)), ...(home?.leaks ? [] : [post])].map(ldScript).join('\n  ');
 }
 
 // The "Example" badge on pre-rendered results (same look as the hero card's);
@@ -243,6 +247,13 @@ export function loadHome(root, key) {
   return fs.existsSync(file) ? readJson(file) : null;
 }
 
+/** Pages that share another page's language and word list: the list is shown only there. */
+export const GLOSSARY_ON = { 'es-mx': 'es-es', 'ar-ae': 'ar-sa' };
+
+/** The guide the home pages' "5 hidden leaks" summary links to. */
+export const LEAKS_GUIDE = 'household-expense-leaks';
+const FAQ_SUMMARY = 'flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-3 font-medium text-slate-900 dark:text-white [&::-webkit-details-marker]:hidden';
+
 const GLOSSARY_ROW = 'grid gap-1 py-4 sm:grid-cols-[12rem_1fr] sm:gap-6';
 const LIST = 'mt-6 divide-y divide-slate-200 border-y border-slate-200 dark:divide-slate-800 dark:border-slate-800';
 
@@ -267,6 +278,36 @@ export function applyHome(doc, home, { root }) {
   title.removeAttribute('data-i18n');
   doc.querySelector('#glossary dl').set_content(home.glossary.map((g) => `
         <div class="${GLOSSARY_ROW}"><dt class="font-medium text-slate-900 dark:text-white">${esc(g.term)}</dt><dd class="text-sm muted">${g.definition_html}</dd></div>`).join('') + '\n      ');
+
+  // The "5 hidden leaks" article: a short summary and a link to the guide.
+  // The FAQ stays: the shared one on / (home.faq absent), the page's own elsewhere.
+  if (home.leaks) {
+    const guide = doc.querySelector('#guide');
+    const shared = doc.querySelector('#faq');
+    const faq = home.faq
+      ? `
+        <section id="faq" class="mt-14" aria-labelledby="faqTitle">
+          <h3 id="faqTitle" class="!mt-0">${esc(home.faq.title)}</h3>
+          <div class="border-t border-slate-200 dark:border-slate-800">${home.faq.items.map((f) => `
+            <details class="group border-b border-slate-200 dark:border-slate-800">
+              <summary class="${FAQ_SUMMARY}"><span>${esc(f.q)}</span><svg class="icon chev group-open:rotate-180" aria-hidden="true"><use href="#i-chevron-down"></use></svg></summary>
+              <p class="pb-4">${f.a_html}</p>
+            </details>`).join('')}
+          </div>
+        </section>`
+      : shared.toString();
+    guide.replaceWith(`<section id="guide" class="border-t border-slate-200 dark:border-slate-800" aria-labelledby="guideTitle">
+    <div class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+      <article class="prose-guide">
+        <h2 id="guideTitle" class="h-section">${esc(home.leaks.title)}</h2>
+        ${home.leaks.summary.map((p) => `<p class="mt-3 text-slate-700 dark:text-slate-300">${p}</p>`).join('')}
+        <p class="mt-4"><a href="/guides/${LEAKS_GUIDE}/" class="link font-medium">${esc(home.leaks.link)}</a></p>${faq}
+      </article>
+    </div>
+  </section>`);
+    // Its Article JSON-LD goes with it (/ has it in the HTML; language pages get theirs later)
+    for (const sc of doc.querySelectorAll('script[type="application/ld+json"]')) if (/"@type":\s*"Article"/.test(sc.text)) sc.remove();
+  }
 
   // "Guides for …", or on / the country pages
   const block = home.guides || home.countries;
@@ -359,6 +400,13 @@ export function prerenderLocales({ root, outDir, siteUrl, figures = {} }) {
     // ---- Links stay on this page and in its language (see localizeLinks)
     localizeLinks(doc, { home: `/${page.path}/`, lang: page.lang, guidesBase: page.lang === 'en' ? null : GUIDE_BASES[page.lang] });
 
+    // ---- Pages whose word list would be the same as another page's leave it
+    // out, and the footer's "Money words" link goes to that page's list
+    if (GLOSSARY_ON[page.path]) {
+      doc.querySelector('#glossary')?.remove();
+      for (const a of doc.querySelectorAll(`a[href="/${page.path}/#glossary"]`)) a.setAttribute('href', `/${GLOSSARY_ON[page.path]}/#glossary`);
+    }
+
     // ---- The page's language, direction and country (read by the inline head script and main.js)
     const html = doc.querySelector('html');
     html.setAttribute('lang', bcp47(page.path));
@@ -384,7 +432,7 @@ export function prerenderLocales({ root, outDir, siteUrl, figures = {} }) {
     for (const el of head.querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang], meta[property="og:url"], script[type="application/ld+json"]')) el.remove();
     const tags = [];
     if (pageUrl) tags.push(`<link rel="canonical" href="${pageUrl}">`, `<meta property="og:url" content="${pageUrl}">`, alternateLinks(siteUrl));
-    tags.push(jsonLd(t, page, country.currency, pageUrl, siteUrl, articleInfo));
+    tags.push(jsonLd(t, page, country.currency, pageUrl, siteUrl, articleInfo, homeContent));
     head.insertAdjacentHTML('beforeend', `  ${tags.join('\n  ')}\n`);
 
     const dir = path.join(outDir, page.path);
