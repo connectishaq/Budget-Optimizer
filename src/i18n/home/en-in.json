@@ -19,5 +19,38 @@
     "title": "Guides for India",
     "lead": "We haven't written a guide only for India yet. These guides include examples and tips for India.",
     "slugs": ["50-30-20-rule", "cut-electricity-bill", "family-grocery-budget", "emergency-fund"]
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "In Indian homes, money often slips away through standby power that pushes the electricity bill into a higher slab, OTT and app subscriptions paid twice, food waste, insurance that renews unchecked, and quick UPI or card purchases.",
+      "Our guide explains each of the five leaks and how to plug it."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
+  },
+  "faq": {
+    "title": "Questions about budgeting in India",
+    "items": [
+      {
+        "q": "How do electricity slabs work?",
+        "a_html": "Most DISCOMs charge by slabs: units above each step cost more, so the last units you use in a month are the dearest. Check the units on your bill to see how close you are to the next slab."
+      },
+      {
+        "q": "Should I add money I send to my parents?",
+        "a_html": "Yes. Money you send to parents or relatives every month counts as a regular bill, so add it with your other monthly payments."
+      },
+      {
+        "q": "What is the difference between LPG and PNG?",
+        "a_html": "LPG comes in cylinders that you book as refills, while piped natural gas (PNG) is billed by use. Linking your LPG connection to Aadhaar and your bank lets any subsidy reach your account."
+      },
+      {
+        "q": "Is a chit fund safe?",
+        "a_html": "Registered chit funds run under the Chit Funds Act, 1982, with a foreman who takes a fee. Informal kitties have no such rules and are only as safe as the group."
+      },
+      {
+        "q": "How do lakh and crore work in the calculator?",
+        "a_html": "One lakh is 1,00,000 (a hundred thousand) and one crore is 1,00,00,000 (ten million). The calculator can show your amounts this way."
+      }
+    ]
   }
 }

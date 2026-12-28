@@ -18,5 +18,38 @@
     "title": "Guides for Canada",
     "lead": "We haven't written a guide only for Canada yet. These guides include examples in Canadian dollars.",
     "slugs": ["sinking-funds", "zero-based-budgeting-vs-50-30-20"]
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "For Canadian households, common leaks include heating an empty house in winter, phone and streaming plans that cost more than they need to, groceries that go to waste, car insurance that renews without a comparison, and interest on card balances.",
+      "Our guide explains the five leaks and simple ways to plug them."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
+  },
+  "faq": {
+    "title": "Questions about budgeting in Canada",
+    "items": [
+      {
+        "q": "Why is it called the hydro bill?",
+        "a_html": "In many provinces, people call the electricity bill the hydro bill, whether or not the power comes from hydroelectric dams. Enter it with your other home energy bills."
+      },
+      {
+        "q": "How can I stop winter energy bills coming as a shock?",
+        "a_html": "Many utilities offer equal monthly billing, which spreads your yearly energy cost into equal payments. It doesn't lower the total. Before winter, check whether your province or gas utility offers home energy rebates for upgrades such as insulation, smart thermostats and heat pumps."
+      },
+      {
+        "q": "How can I pay less for my phone plan?",
+        "a_html": "Look at the flanker brands: lower-cost phone brands owned by the big three carriers and run on the same networks, often with much cheaper plans for the same data."
+      },
+      {
+        "q": "Should I save in a TFSA, an RRSP or an FHSA?",
+        "a_html": "In a TFSA, savings grow tax-free and you can take money out without paying tax, within your contribution room. RRSP contributions can be deducted from your taxable income, and you pay tax when you take the money out, usually in retirement. An FHSA is for saving towards your first home."
+      },
+      {
+        "q": "Where do the Canadian figures come from?",
+        "a_html": "From the sources listed for Canada on our <a href=\"/methodology/\" class=\"link\">methodology page</a>, including Statistics Canada and the Bank of Canada. The Canadian figures were last reviewed on 24 November 2026."
+      }
+    ]
   }
 }

@@ -31,5 +31,13 @@
       { "name": "Mexico", "currency": "pesos", "links": [{ "href": "/es-mx/", "label": "Español", "lang": "es" }] }
     ],
     "more_html": "Looking for reading rather than numbers? See all <a href=\"/guides/\" class=\"link\">money guides</a>."
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "Most households lose money to small, repeating costs rather than big ones: standby power, subscriptions nobody uses, wasted food, insurance left to renew on its own, and impulse buys on a credit card.",
+      "Each one is easy to miss and usually quick to fix. Our guide goes through the five leaks one by one, with practical steps to plug each of them."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
   }
 }

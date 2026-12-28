@@ -2190,7 +2190,8 @@
         "label": "Company",
         "choices": "Privacy choices",
         "about": "About us",
-        "methodology": "Methodology & sources"
+        "methodology": "Methodology & sources",
+        "editorial": "Editorial policy"
       },
       "disclaimer": {
         "title": "Financial disclaimer",

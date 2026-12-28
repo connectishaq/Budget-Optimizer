@@ -14,7 +14,7 @@ import { sourceRel } from './scripts/official-sources.mjs';
 import { HOME_ARTICLE, articleLd, ldScript, plainText, updatedTime } from './scripts/structured-data.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PAGES = ['privacy-policy', 'terms-of-use', 'contact', 'about', 'methodology', 'guides'];
+const PAGES = ['privacy-policy', 'terms-of-use', 'contact', 'about', 'methodology', 'editorial-policy', 'guides'];
 
 /**
  * Injects site-specific values (domain, AdSense, contact email) into index.html
@@ -150,6 +150,7 @@ function siteConfig(env) {
           { path: 'contact', priority: '0.5' },
           { path: 'about', priority: '0.5' },
           { path: 'methodology', priority: '0.5' },
+          { path: 'editorial-policy', priority: '0.5' },
           { path: 'privacy-policy', priority: '0.3' },
           { path: 'terms-of-use', priority: '0.3' },
           ...guideSitemapPages(__dirname)

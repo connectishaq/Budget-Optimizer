@@ -18,5 +18,38 @@
     "title": "Guides for Australia",
     "lead": "We haven't written a guide only for Australia yet. These guides include examples for Australia.",
     "slugs": ["emergency-fund", "sinking-funds"]
+  },
+  "leaks": {
+    "title": "5 hidden household expense leaks",
+    "summary": [
+      "Australian households often leak money through a power plan nobody has compared, subscriptions they've stopped using, food waste, insurance that renews automatically, and impulse buys on a credit card.",
+      "Our guide covers all five leaks, with steps you can take this week."
+    ],
+    "link": "Read: 5 hidden household expense leaks"
+  },
+  "faq": {
+    "title": "Questions about budgeting in Australia",
+    "items": [
+      {
+        "q": "How do I budget for rego and CTP?",
+        "a_html": "Rego is renewed every year, though some states let you pay for a shorter term. CTP insurance covers injuries to other people in a crash: in NSW it is bought separately as a green slip, and in some states it is included in rego. Add the yearly cost to the calculator's once-a-year costs, so it is spread over the months."
+      },
+      {
+        "q": "Am I paying too much for electricity?",
+        "a_html": "In several states the regulator sets a Default Market Offer, a reference price. Market offers from the same or other retailers are often cheaper. Compare plans with your own bill on Energy Made Easy, or on Victorian Energy Compare in Victoria."
+      },
+      {
+        "q": "Why do people keep private hospital cover?",
+        "a_html": "People above an income threshold who don't hold an appropriate level of private hospital cover pay the Medicare levy surcharge, an extra tax. Review your cover tier and extras each year to check they still fit."
+      },
+      {
+        "q": "Should I include super in my income?",
+        "a_html": "No. Super is the retirement savings your employer pays into a fund for you. It isn't part of your take-home pay, so leave it out of your income here."
+      },
+      {
+        "q": "Where do the Australian figures come from?",
+        "a_html": "From the sources listed for Australia on our <a href=\"/methodology/\" class=\"link\">methodology page</a>, including the Australian Bureau of Statistics, the Australian Energy Regulator and the Reserve Bank of Australia. The Australian figures were last reviewed on 26 November 2026."
+      }
+    ]
   }
 }

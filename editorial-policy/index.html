@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Editorial Policy: How We Check Figures | SpendMath</title>
+  <meta name="description" content="Who writes SpendMath, how figures are checked against official sources, how examples are labelled, how often pages are reviewed and how mistakes are corrected.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="color-scheme" content="light dark">
+  <!--SITE_URL_TAGS-->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SpendMath">
+  <meta property="og:title" content="Editorial Policy: How We Check Figures | SpendMath">
+  <meta property="og:description" content="How SpendMath checks figures against official sources, labels its own calculations, reviews pages and corrects mistakes.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      // Non-English visitors: hide the page until it's translated (max 2s), and set direction early
+      var L = __LIVE_LANGUAGES__, l = null; // filled in from src/i18n/enabled.js at build time
+      // #lang=xx (links from a language/country page; old links: ?lang=xx) wins for this visit, without being saved
+      var q = (/[#&]lang=([a-z]{2})(?:&|$)/.exec(location.hash) || /[?&]lang=([a-z]{2})(?:&|$)/.exec(location.search) || [])[1];
+      try { l = L.indexOf(q) > -1 ? q : localStorage.getItem('hbo:lang'); } catch (e) { l = q; }
+      if (L.indexOf(l) < 0) {
+        l = 'en';
+        var ls = navigator.languages || [navigator.language];
+        for (var i = 0; i < ls.length; i++) { var b = String(ls[i] || '').toLowerCase().split('-')[0]; if (L.indexOf(b) > -1) { l = b; break; } }
+      }
+      if (l !== 'en') {
+        d.classList.add('i18n-pending'); d.lang = l; if (l === 'ar' || l === 'ur') d.dir = 'rtl';
+        setTimeout(function () { d.classList.remove('i18n-pending'); }, 2000);
+      }
+      try { t = localStorage.getItem('hbo:theme'); } catch (e) {}
+      if (t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches) d.classList.add('dark');
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Editorial Policy",
+        "description": "Who writes SpendMath, how figures are checked against official sources, how examples are labelled, how often pages are reviewed and how mistakes are corrected.",
+        "inLanguage": "en",
+        "dateModified": "2026-12-28",
+        "url": "__SITE_URL__editorial-policy/",
+        "isPartOf": { "@type": "WebSite", "@id": "__SITE_URL__#website", "name": "SpendMath", "url": "__SITE_URL__" },
+        "publisher": { "@type": "Organization", "name": "SpendMath", "url": "__SITE_URL__", "logo": { "@type": "ImageObject", "url": "__SITE_URL__brand/logo-icon.svg" } }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "__SITE_URL__" },
+          { "@type": "ListItem", "position": 2, "name": "Editorial Policy", "item": "__SITE_URL__editorial-policy/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<!--SITE_HEADER-->
+
+  <main id="main" class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <nav aria-label="Breadcrumb" class="text-sm muted"><a href="/" class="hover:text-slate-900 dark:hover:text-white">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Editorial policy</span></nav>
+
+    <div class="mt-4 lg:grid lg:grid-cols-[220px_1fr] lg:gap-12">
+      <aside class="hidden lg:block">
+        <nav aria-label="On this page" class="sticky top-24 text-sm">
+          <p class="font-semibold text-slate-900 dark:text-white">On this page</p>
+          <ol class="mt-3 space-y-2 muted">
+            <li><a href="#who" class="hover:text-slate-900 dark:hover:text-white">Who writes SpendMath</a></li>
+            <li><a href="#sources" class="hover:text-slate-900 dark:hover:text-white">How figures are checked</a></li>
+            <li><a href="#examples" class="hover:text-slate-900 dark:hover:text-white">Examples and our calculations</a></li>
+            <li><a href="#reviews" class="hover:text-slate-900 dark:hover:text-white">How often pages are reviewed</a></li>
+            <li><a href="#corrections" class="hover:text-slate-900 dark:hover:text-white">Corrections</a></li>
+            <li><a href="#not-advice" class="hover:text-slate-900 dark:hover:text-white">Not financial advice</a></li>
+            <li><a href="#independence" class="hover:text-slate-900 dark:hover:text-white">Independence</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <article class="legal min-w-0 max-w-3xl">
+        <h1>Editorial policy</h1>
+        <p class="lead">How the guides and the calculator’s figures are written, checked, dated and corrected.</p>
+        <p class="meta">Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
+
+        <section id="who" aria-labelledby="whoTitle">
+          <h2 id="whoTitle">Who writes SpendMath</h2>
+          <p>SpendMath is written and maintained by Muhammad Ishaq, a UI/UX designer based in Karachi, Pakistan, who also runs the site. Every guide carries his byline and the date it was last updated. There is no separate editorial team, and pages are not reviewed by a financial adviser. You can read more on the <a href="/about/">About page</a>.</p>
+        </section>
+
+        <section id="sources" aria-labelledby="sourcesTitle">
+          <h2 id="sourcesTitle">How figures are checked</h2>
+          <ul>
+            <li><strong>Official sources first.</strong> Figures come from statistics offices, central banks, regulators and government departments, such as a national statistics office’s survey or a regulator’s tariff notification.</li>
+            <li><strong>Checked on the source page itself.</strong> A figure is used only after it has been found on the official page or document, not taken from a news story, a comparison site or another calculator.</li>
+            <li><strong>Dated.</strong> Sources show when they were published or when we checked them, for example “checked 26 Dec 2026”.</li>
+            <li><strong>Labelled when it isn’t official.</strong> Where no official figure exists, such as asking rents on property websites, the source is named and marked as private data or an estimate.</li>
+            <li><strong>Not invented.</strong> If a figure can’t be matched to a source, it is left out or the sentence is reworded.</li>
+          </ul>
+          <p>Every source behind the calculator’s typical amounts is listed by country on the <a href="/methodology/">methodology page</a>, and each guide lists its own sources at the end.</p>
+        </section>
+
+        <section id="examples" aria-labelledby="examplesTitle">
+          <h2 id="examplesTitle">Examples and our calculations</h2>
+          <p>Worked examples that we calculate ourselves are labelled “Example” or “our calculation”, and say what they leave out, such as taxes or fees. Rough estimates are marked as estimates. Typical amounts that the calculator scales to your household size are marked as estimates too, and the method is explained on the methodology page.</p>
+        </section>
+
+        <section id="reviews" aria-labelledby="reviewsTitle">
+          <h2 id="reviewsTitle">How often pages are reviewed</h2>
+          <p>When an official source publishes new figures, such as a new energy price cap, gas tariff or savings rate, the pages that use them are checked and updated, and their “Last updated” date changes. Each country’s figures show the date they were last reviewed on the methodology page, and every country is reviewed at least once a year. The date on a page changes only when its text changes.</p>
+        </section>
+
+        <section id="corrections" aria-labelledby="correctionsTitle">
+          <h2 id="correctionsTitle">Corrections</h2>
+          <p>If you find a mistake, a figure that looks wrong or out of date, or a broken link, please <a href="/contact/?topic=bug">tell us</a>. It is checked against the source, corrected, and the page’s date is updated. Corrections to figures are listed on the <a href="/about/#corrections">About page</a>.</p>
+        </section>
+
+        <section id="not-advice" aria-labelledby="adviceTitle">
+          <h2 id="adviceTitle">Not financial advice</h2>
+          <p>SpendMath is for education and planning. It doesn’t give personal financial, investment, tax or legal advice. Before a significant financial decision, speak with a qualified, licensed adviser. See our <a href="/terms-of-use/">Terms of Use</a>.</p>
+        </section>
+
+        <section id="independence" aria-labelledby="independenceTitle">
+          <h2 id="independenceTitle">Independence</h2>
+          <p>SpendMath isn’t owned by, or affiliated with, any bank, lender, insurer or financial company. There are no paid placements: no company pays to be mentioned or to have its product recommended, and the guides don’t recommend particular banks, cards or financial products. The site may show ads from Google AdSense to cover its running costs. Ads never change the calculator’s results or what the guides say.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+<!--SITE_FOOTER-->
+  <div id="toastRegion" class="pointer-events-none fixed inset-x-0 bottom-6 z-50 flex flex-col items-center gap-2 px-4" aria-live="polite"></div>
+  <script type="module" src="/src/page.js"></script>
+</body>
+</html>
