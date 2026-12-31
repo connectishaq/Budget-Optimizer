@@ -3236,7 +3236,7 @@
     "sections": {
       "who": {
         "title": "Quién está detrás de SpendMath",
-        "p1": "SpendMath lo diseña y lo gestiona Muhammad Ishaq, diseñador UI/UX que vive en Karachi (Pakistán). Me dedico a diseñar apps y webs, y creé SpendMath porque la mayoría de las herramientas de presupuesto piden demasiado: una cuenta, una suscripción o acceso a tu banco. Quería algo más sencillo: escribes tus facturas, ves el panorama completo en un minuto y recibes ideas claras que puedes aplicar hoy mismo.",
+        "p1": "SpendMath lo diseña y lo gestiona Muhammad Ishaq, diseñador y desarrollador de producto que vive en Karachi (Pakistán). Me dedico a diseñar y desarrollar apps y webs, y creé SpendMath porque la mayoría de las herramientas de presupuesto piden demasiado: una cuenta, una suscripción o acceso a tu banco. Quería algo más sencillo: escribes tus facturas, ves el panorama completo en un minuto y recibes ideas claras que puedes aplicar hoy mismo.",
         "p2_html": "Diseño y mantengo la calculadora, reviso las cifras de cada país con las fuentes oficiales que aparecen en la <a href=\"/methodology/\">página de metodología</a> y actualizo las guías cuando cambian las cifras o las normas."
       },
       "independent": {

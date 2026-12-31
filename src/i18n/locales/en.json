@@ -3185,7 +3185,7 @@
     "sections": {
       "who": {
         "title": "Who runs SpendMath",
-        "p1": "SpendMath is designed and run by Muhammad Ishaq, a UI/UX designer based in Karachi, Pakistan. I design apps and websites for a living, and I built SpendMath because most budgeting tools ask for too much: an account, a subscription, or access to your bank. I wanted something simpler: type in your bills, see the full picture in a minute, and get clear ideas you can act on today.",
+        "p1": "SpendMath is designed and run by Muhammad Ishaq, a Product Designer and Developer based in Karachi, Pakistan. I design and build apps and websites for a living, and I built SpendMath because most budgeting tools ask for too much: an account, a subscription, or access to your bank. I wanted something simpler: type in your bills, see the full picture in a minute, and get clear ideas you can act on today.",
         "p2_html": "I design and maintain the calculator, keep the country figures checked against the official sources listed on the <a href=\"/methodology/\">methodology page</a>, and update the guides when figures or rules change."
       },
       "independent": {

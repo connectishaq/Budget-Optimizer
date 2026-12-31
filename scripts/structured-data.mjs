@@ -5,7 +5,7 @@
 
 /** The guides' author, as on the About page (about/index.html). */
 export const AUTHOR_NAME = 'Muhammad Ishaq';
-export const AUTHOR_JOB_TITLE = 'UI/UX Designer';
+export const AUTHOR_JOB_TITLE = 'Product designer and developer';
 export const SITE_EMAIL = 'hello@spendmath.com';
 
 /** The site as publisher: name, home page, logo and email (absolute URLs need SITE_URL). */
